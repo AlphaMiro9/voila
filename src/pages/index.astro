@@ -1,1 +1,12 @@
-<html><body>todo</body></html>
+---
+import { copy } from "../i18n";
+import Site from "../layouts/Site.astro";
+import Hero from "../components/Hero.astro";
+import Stage from "../components/Stage.astro";
+const t = copy.en;
+---
+
+<Site t={t}>
+  <Hero t={t} />
+  <Stage t={t} />
+</Site>

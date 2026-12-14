@@ -1,0 +1,56 @@
+---
+import type { Copy } from "../i18n";
+import { LATEST } from "../lib/release";
+import font from "../assets/voila-flex.woff2?url";
+import "../styles.css";
+interface Props {
+  t: Copy;
+}
+const { t } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const home = { en: `${base}/`, de: `${base}/de/` };
+const url = (p: string) => new URL(p, Astro.site).href;
+---
+
+<!doctype html>
+<html lang={t.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{t.title}</title>
+    <meta name="description" content={t.description} />
+    <meta name="theme-color" content="#0d0706" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="canonical" href={url(home[t.lang as "de" | "en"])} />
+    <link rel="alternate" hreflang="en" href={url(home.en)} />
+    <link rel="alternate" hreflang="de" href={url(home.de)} />
+    <link rel="alternate" hreflang="x-default" href={url(home.en)} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/icon.svg`} />
+    <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    {
+      t.lang === "en" && (
+        <script is:inline define:vars={{ de: home.de }}>
+          // first visit: the browser's language; afterwards the visitor's own choice
+          try {
+            const own = localStorage.getItem("voila-lang");
+            if (own === "de" || (!own && /^de\b/i.test(navigator.language))) location.replace(de + location.hash);
+          } catch {}
+        </script>
+      )
+    }
+  </head>
+  <body data-latest={LATEST}>
+    <div class="sky" aria-hidden="true"><canvas></canvas></div>
+    <header>
+      <a class="name" href={home[t.lang as "de" | "en"]}><img src={`${base}/icon.svg`} width="36" height="36" alt="" />Voilà Speech</a>
+      <nav aria-label={t.switchLabel}>
+        <a href={home.de} hreflang="de" lang="de" data-lang="de" aria-current={t.lang === "de" ? "page" : undefined}>Deutsch</a>
+        <a href={home.en} hreflang="en" lang="en" data-lang="en" aria-current={t.lang === "en" ? "page" : undefined}>English</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <script>
+      import "../scripts/main";
+    </script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+---
+// The microphone: a canvas, and the app's icon for browsers without scripts.
+interface Props {
+  class?: string;
+}
+---
+
+<span class:list={["orb", Astro.props.class]}>
+  <noscript><img src={`${import.meta.env.BASE_URL}/icon.svg`} alt="" /></noscript>
+  <canvas aria-hidden="true"></canvas>
+</span>

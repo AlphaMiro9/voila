@@ -1,0 +1,42 @@
+---
+import type { Copy } from "../i18n";
+import Downloads from "./Downloads.astro";
+import Orb from "./Orb.astro";
+interface Props {
+  t: Copy;
+}
+const { t } = Astro.props;
+const s = t.stage;
+---
+
+<section class="stage" id="stage" data-state="idle" data-sw={`${import.meta.env.BASE_URL}/sw.js`}>
+  <div class="words">
+    <h2 data-on="idle loading">{s.title.split(/(?<=\.) /).map((sentence) => <span>{sentence} </span>)}</h2>
+    <div class="page" data-page data-on="listening demo result" hidden><p data-text></p></div>
+  </div>
+
+  <p class="status" data-status role="status"></p>
+
+  <button class="talk" type="button" data-orb>
+    <Orb />
+    <span data-label>{s.start}</span>
+  </button>
+
+  <div class="foot">
+    <div data-on="idle" class="ask">
+      <p data-note>{s.consent.replace("{size}", "35")}</p>
+      <div class="choices">
+        <fieldset>
+          <legend>{s.speakIn}</legend>
+          <label><input type="radio" name="speak" value="de" checked={t.lang === "de"} /><span>Deutsch</span></label>
+          <label><input type="radio" name="speak" value="en" checked={t.lang === "en"} /><span>English</span></label>
+        </fieldset>
+        <button type="button" class="quiet" data-watch>{s.watch}</button>
+      </div>
+    </div>
+    <div data-on="result" hidden><Downloads t={t} /></div>
+  </div>
+
+  <script type="application/json" id="stage-texts" is:inline set:html={JSON.stringify(s)} />
+  <script type="application/json" id="stage-script" is:inline set:html={JSON.stringify(t.script)} />
+</section>

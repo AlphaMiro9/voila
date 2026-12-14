@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { chromium } from "playwright";
 const url = process.argv[2] ?? "http://localhost:4322/voila";
 const check = (ok, what) => { console.log(ok ? "ok  " : "FAIL", what); if (!ok) process.exitCode = 1; };
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL });
 const API = "**/api.github.com/**";
 const open = async (path, options = {}, api = null) => {
   const ctx = await browser.newContext({ locale: "en", viewport: { width: 1440, height: 900 }, ...options });

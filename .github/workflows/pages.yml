@@ -31,8 +31,9 @@ jobs:
         working-directory: public/engine
       - run: npm run check
       - run: npm run build
-      - run: npx playwright install --with-deps --only-shell chromium
       - name: Test the built site
+        env:
+          BROWSER_CHANNEL: chrome # already on the runner
         run: |
           npm run preview -- --port 4322 &
           timeout 30 sh -c 'until curl -sf http://localhost:4322/voila/ >/dev/null; do sleep 0.5; done'

@@ -1,0 +1,68 @@
+---
+// The bare page behind step 1 of the plan: live recognition in German and English, with numbers. Development only.
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voilà Labor</title>
+    <style>
+      body { font: 18px/1.5 system-ui; margin: 1.2rem; max-width: 46rem; color-scheme: dark; background: #15100c; color: #f7f3ef }
+      button { font: inherit; padding: .8rem 1.2rem; border-radius: 1rem; border: 0; background: #ffb780; color: #2a1605 }
+      #text { font-size: 1.6rem; min-height: 6rem } #open { opacity: .55 } pre { white-space: pre-wrap; font-size: .9rem }
+    </style>
+  </head>
+  <body>
+    <h1>Erkennung testen</h1>
+    <p><button data-lang="de">Deutsch sprechen</button> <button data-lang="en">Speak English</button> <button id="stop" hidden>Stopp</button></p>
+    <p id="state">Einmalig rund 35 MB laden. Deine Stimme bleibt in diesem Browser.</p>
+    <p id="text"><span id="done"></span> <span id="open"></span></p>
+    <pre id="stats"></pre>
+    <script>
+      import { Recognizer, joinWords, supported, type Stats } from "../src/engine/recognizer";
+      import { openMic, type Mic } from "../src/engine/mic";
+      import type { Lang } from "../src/engine/types";
+      const $ = (id: string) => document.getElementById(id)!;
+      const ready: Partial<Record<Lang, Recognizer>> = {};
+      let mic: Mic | null = null, current: Recognizer | null = null;
+      async function get(lang: Lang, threads?: number) {
+        const t = performance.now();
+        const progress = (p: number) => ($("state").textContent = `Laden: ${Math.round(p * 100)} %`);
+        const r = ready[lang] ?? (await Recognizer.create(lang, progress, new AbortController().signal, threads));
+        ready[lang] = r;
+        $("state").textContent = `Bereit nach ${((performance.now() - t) / 1000).toFixed(1)} s (Modell ${Math.round(r.loadMs)} ms)`;
+        return r;
+      }
+      const show = (r: Recognizer) => (t: any, s: Stats) => {
+        $("done").textContent = joinWords(t.done); $("open").textContent = joinWords(t.open);
+        $("stats").textContent = `Gehört: ${s.heard.toFixed(1)} s\nRechenzeit: ${(s.load * 100).toFixed(0)} % (unter 100 % hält es mit)\nRückstand: ${s.behind.toFixed(2)} s\nLängster Schritt: ${s.worst.toFixed(0)} ms\nKerne: ${r.threads} von ${navigator.hardwareConcurrency}`;
+      };
+      document.querySelectorAll<HTMLButtonElement>("[data-lang]").forEach((b) => (b.onclick = async () => {
+        try {
+          if (!supported()) throw new Error("Dieser Browser kann es nicht.");
+          const r = (current = await get(b.dataset.lang as Lang));
+          r.onTranscript = show(r); r.onError = (e) => ($("state").textContent = e);
+          r.start(); mic = await openMic((s) => r.push(s));
+          $("state").textContent = "Ich höre zu …"; $("stop").hidden = false;
+        } catch (e) { $("state").textContent = String(e); }
+      }));
+      $("stop").onclick = async () => { mic?.stop(); await current?.stop(); $("state").textContent = "Fertig."; $("stop").hidden = true; };
+      // for tests/bench.mjs: a recording pushed in 40 ms pieces, at talking speed or as fast as it goes
+      (window as any).bench = async (lang: Lang, url: string, live: boolean, threads = 4, saveCpu = false) => {
+        const r = await get(lang, threads);
+        const ac = new OfflineAudioContext(1, 16000, 16000);
+        const x = (await ac.decodeAudioData(await (await fetch(url)).arrayBuffer())).getChannelData(0);
+        let stats!: Stats, text = "", first = 0, behind = 0; const t0 = performance.now();
+        r.onTranscript = (t, s) => { stats = s; behind = Math.max(behind, s.behind); text = joinWords([...t.done, ...t.open]); if (text && !first) first = performance.now() - t0; show(r)(t, s); };
+        r.start(saveCpu);
+        for (let i = 0, n = 0; i < x.length; i += 640, n++) {
+          if (live) await new Promise((go) => setTimeout(go, Math.max(0, t0 + n * 40 - performance.now())));
+          r.push(x.slice(i, i + 640));
+        }
+        const end = performance.now(); await r.stop();
+        return { text, sec: x.length / 16000, load: stats.load, worst: stats.worst, behind, first, finish: performance.now() - end, loadMs: r.loadMs, threads: r.threads };
+      };
+    </script>
+  </body>
+</html>

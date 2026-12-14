@@ -1,0 +1,49 @@
+---
+import type { Copy } from "../i18n";
+import languages from "../data/languages.json";
+interface Props {
+  t: Copy;
+}
+const { t } = Astro.props;
+const rtl = new Set(["ar", "fa", "he", "ur"]);
+const own: Record<string, string> = { "zh-CN": "zh-Hans", "zh-HK": "yue" };
+const list = languages.map(({ code, text }) => {
+  const tag = own[code] ?? code;
+  const name = new Intl.DisplayNames([tag], { type: "language" }).of(tag)!;
+  const here = new Intl.DisplayNames([t.lang], { type: "language" }).of(tag)!;
+  // *marked* is what the phone does: set heavy, as in the headline
+  const parts = text.replace("\n", /^(zh|ja)/.test(code) ? "" : " ").split("*");
+  return { tag, name: name[0].toLocaleUpperCase(tag) + name.slice(1), here, parts, dir: rtl.has(code) ? "rtl" : "ltr" };
+});
+const rows = 5;
+const row = (r: number) => list.filter((_, i) => i % rows === r);
+const first = list.find((l) => l.tag === (t.lang === "de" ? "it" : "es"))!;
+---
+
+<section class="world">
+  <div class="top">
+    <h2>{t.world.title}</h2>
+    <p class="big" data-big lang={first.tag} dir={first.dir} aria-live="polite">
+      <span data-phrase>{first.parts.map((p, i) => (i % 2 ? <b>{p}</b> : p))}</span>
+      <small data-name lang={t.lang} dir="ltr">{first.here}</small>
+    </p>
+  </div>
+  <div class="wall" data-wall>
+    {
+      Array.from({ length: rows }, (_, r) => (
+        <div class="row" style={`--r:${r}`}>
+          <ul>
+            {row(r).map((l) => (
+              <li>
+                <button type="button" lang={l.tag} dir={l.dir} data-here={l.here} aria-label={`${l.here}: ${l.parts.join("")}`}>
+                  {l.parts.map((p, i) => (i % 2 ? <b>{p}</b> : p))}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+  <p class="tip">{t.world.hint}</p>
+</section>

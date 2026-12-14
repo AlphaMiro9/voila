@@ -1,0 +1,41 @@
+---
+import QRCode from "qrcode";
+import type { Copy } from "../i18n";
+import { latestRelease } from "../lib/release";
+import Downloads from "./Downloads.astro";
+interface Props {
+  t: Copy;
+}
+const { t } = Astro.props;
+const s = t.setup;
+const release = await latestRelease();
+const KEY = "57:9A:BF:7B:F9:53:19:1C:29:05:6A:6E:C4:92:87:50:27:6A:8E:1B:8D:5E:3C:FE:DD:8E:10:9C:35:67:D6:E7";
+const here = new URL(`${import.meta.env.BASE_URL.replace(/\/$/, "")}/${t.lang === "de" ? "de/" : ""}`, Astro.site).href;
+const qr = QRCode.create(here, { errorCorrectionLevel: "M" }).modules;
+let dots = "";
+for (let y = 0; y < qr.size; y++) for (let x = 0; x < qr.size; x++) if (qr.get(y, x)) dots += `M${x} ${y}h1v1h-1z`;
+---
+
+<section class="setup" id="install">
+  <h2>{s.title}</h2>
+  <ol>
+    {s.steps.map((q) => <li><h3>{q.title}</h3><p>{q.body}</p></li>)}
+  </ol>
+  <div class="get">
+    <Downloads t={t} />
+    <div class="qr">
+      <svg viewBox={`-3 -3 ${qr.size + 6} ${qr.size + 6}`} role="img" aria-label={s.qrAlt} shape-rendering="crispEdges"><path d={dots} /></svg>
+      <p>{s.qr}</p>
+    </div>
+  </div>
+  <details>
+    <summary>{s.apk.title}</summary>
+    <p>{s.apk.intro}</p>
+    <dl>
+      <dt data-sum={s.apk.sum}>{s.apk.sum.replace("{version}", release.version)}</dt>
+      <dd data-sha>{release.sha256}</dd>
+      <dt>{s.apk.key}</dt>
+      <dd>{KEY}</dd>
+    </dl>
+  </details>
+</section>

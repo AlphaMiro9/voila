@@ -1,0 +1,263 @@
+{
+  "lang": "de",
+  "title": "Voilà Speech: Spracherkennung für Android, ganz ohne Internet",
+  "description": "Die Sprach-Tastatur für Android, die ohne Internet schreibt. Kostenlos, ohne Konto, in 65 Sprachen. Probier sie direkt im Browser aus.",
+  "switchLabel": "Sprache der Seite",
+  "speak": "Du sprichst.",
+  "write": "Es schreibt.",
+  "lead": "Die Sprach-Tastatur für Android, die kein Internet braucht. Kostenlos, ohne Konto, in 65 Sprachen.",
+  "tryOrb": "Hier ausprobieren, direkt im Browser",
+  "tryHint": "Hier ausprobieren",
+  "zapstore": "Voilà Speech im Zapstore",
+  "apk": "APK herunterladen",
+  "apkShort": "APK laden",
+  "apkMeta": "v{version}, {size} MB",
+  "stage": {
+    "title": "Glaub uns nicht. Sprich.",
+    "consent": "Lädt einmalig {size} MB von GitHub. Deine Stimme bleibt in diesem Browser.",
+    "stored": "Schon geladen. Deine Stimme bleibt in diesem Browser.",
+    "speakIn": "Ich spreche",
+    "start": "Mikrofon einschalten",
+    "stop": "Fertig",
+    "again": "Nochmal sprechen",
+    "cancel": "Abbrechen",
+    "watch": "Lieber nur zusehen",
+    "loading": "{done} von {size} MB geladen",
+    "preparing": "Gleich geht’s los",
+    "listening": "Ich höre zu. Sag etwas.",
+    "dare": "Jetzt schalte dein Internet aus. Und sprich weiter.",
+    "offline": "Kein Internet. Es schreibt weiter.",
+    "loud": "Was du laut sagst, wird fett.",
+    "slow": "Dein Browser kommt kaum hinterher. Die App rechnet ohne den Umweg über den Browser.",
+    "demo": "Vorführung, dein Mikrofon ist aus",
+    "demoEnd": "Vorführung beenden",
+    "result": "So schreibt Voilà auf deinem Telefon. In jedem Textfeld.",
+    "resultOffline": "Es ging auch ohne Internet. Auf deinem Telefon ist das immer so.",
+    "nothing": "Da kam nichts an. Sprich etwas lauter oder prüfe, ob das richtige Mikrofon gewählt ist.",
+    "denied": "Das Mikrofon ist für diese Seite gesperrt. Erlaube es über das Symbol neben der Adresse und tippe noch einmal.",
+    "noMic": "Hier ist kein Mikrofon angeschlossen. Die Vorführung zeigt dir, wie es aussieht.",
+    "failed": "Der Download ist abgebrochen. Prüfe deine Verbindung und tippe noch einmal.",
+    "broken": "Die Erkennung ist stehen geblieben. Tippe noch einmal, um neu zu starten.",
+    "unsupported": "Dieser Browser kann die Erkennung nicht ausführen. Die Vorführung zeigt dir, wie es aussieht."
+  },
+  "script": [
+    [
+      "Schreib",
+      0.5
+    ],
+    [
+      "Oma,",
+      0.75
+    ],
+    [
+      "dass",
+      0.35
+    ],
+    [
+      "wir",
+      0.35
+    ],
+    [
+      "am",
+      0.3
+    ],
+    [
+      "Sonntag",
+      0.85
+    ],
+    [
+      "kommen.",
+      0.55
+    ],
+    [
+      "|",
+      0
+    ],
+    [
+      "Und",
+      0.35
+    ],
+    [
+      "ja,",
+      0.6
+    ],
+    [
+      "wir",
+      0.4
+    ],
+    [
+      "bringen",
+      0.5
+    ],
+    [
+      "den",
+      0.3
+    ],
+    [
+      "Kuchen",
+      0.8
+    ],
+    [
+      "mit.",
+      0.45
+    ],
+    [
+      "|",
+      0
+    ],
+    [
+      "Den",
+      0.4
+    ],
+    [
+      "GROSSEN.",
+      1
+    ]
+  ],
+  "phone": {
+    "title": "Überall, wo du tippst.",
+    "stories": [
+      {
+        "shot": "keyboard",
+        "alt": "Die Sprach-Tastatur unter einer Notiz, gerade hört sie zu",
+        "title": "Eine Tastatur zum Sprechen",
+        "body": "Sie hört sofort zu und schreibt live in jedes Textfeld. Löschen und neue Zeilen gehen nebenbei, das Zuhören läuft weiter."
+      },
+      {
+        "shot": "emoji",
+        "alt": "Die Emoji-Auswahl der Sprach-Tastatur",
+        "title": "Emojis sind auch dabei",
+        "body": "Enter gedrückt halten, eins aussuchen, weitersprechen. Das Diktat wartet so lange."
+      },
+      {
+        "shot": "everywhere",
+        "alt": "Das Diktierfenster liegt über einer Notiz-App",
+        "title": "Für Apps mit Mikrofon-Knopf",
+        "body": "Voilà legt sich über die App, hört zu und gibt ihr den Text. Dazu gibt es eine Kachel in den Schnelleinstellungen: diktieren, dann überall einfügen."
+      },
+      {
+        "shot": "languages",
+        "alt": "Die Sprachenliste in der App mit geladenen Sprachen",
+        "title": "Mehrere Sprachen gleichzeitig",
+        "body": "Lade die Sprachen, die du sprichst. Voilà kann selbst erkennen, welche davon gerade dran ist."
+      }
+    ]
+  },
+  "private": {
+    "title": "Deine Stimme geht nirgendwohin.",
+    "edge": "Hier ist Schluss.",
+    "picture": "Eine Stimme läuft als Welle in ein Telefon, wird dort zu Text und verlässt es nicht.",
+    "points": [
+      {
+        "title": "Keine Cloud, kein Konto, kein Tracking.",
+        "body": "Die Erkennung rechnet auf deinem Telefon. Es gibt keinen Server, der zuhören könnte."
+      },
+      {
+        "title": "Das Mikrofon ist nur beim Diktieren an.",
+        "body": "Ins Netz geht die App nur, um Sprachpakete und neue Versionen zu suchen und zu laden."
+      },
+      {
+        "title": "Du musst uns nicht glauben.",
+        "body": "Der ganze Quellcode ist offen.",
+        "link": "Quellcode auf GitHub ansehen"
+      }
+    ]
+  },
+  "world": {
+    "title": "65 Sprachen. Finde deine.",
+    "hint": "Antippen macht sie groß."
+  },
+  "setup": {
+    "title": "Drei Schritte, dann sprichst du.",
+    "steps": [
+      {
+        "title": "Installieren",
+        "body": "Über den Zapstore oder direkt als APK. Du brauchst Android 10 oder neuer."
+      },
+      {
+        "title": "Einrichten",
+        "body": "Die App führt dich durch: Mikrofon erlauben, deine Sprache laden, Voilà als Tastatur einschalten."
+      },
+      {
+        "title": "Sprechen",
+        "body": "Tippe in ein Textfeld, wechsle zur Sprach-Tastatur und rede los."
+      }
+    ],
+    "qr": "Du bist am Computer? Scanne den Code mit deinem Telefon.",
+    "qrAlt": "QR-Code zu dieser Seite",
+    "apk": {
+      "title": "APK direkt installieren und prüfen",
+      "intro": "Beim ersten Mal fragt Android, ob dein Browser Apps installieren darf. Das ist bei jeder App so, die nicht aus einem Store kommt. Du kannst die Erlaubnis danach wieder ausschalten.",
+      "sum": "SHA-256-Prüfsumme der Datei, Version {version}",
+      "key": "SHA-256-Fingerabdruck des Schlüssels, mit dem die App signiert ist"
+    }
+  },
+  "faq": {
+    "title": "Fragen",
+    "items": [
+      [
+        "Kostet das etwas?",
+        "Nein. Es gibt keine Werbung, kein Abo und keine Bezahlversion. Wer mag, spendet etwas."
+      ],
+      [
+        "Geht das wirklich ohne Internet?",
+        "Ja. Nur das Sprachpaket lädst du einmal herunter, je nach Sprache etwa 30 bis 40 MB. Danach arbeitet die Erkennung ohne Netz."
+      ],
+      [
+        "Versteht es mich immer richtig?",
+        "Nein, Fehler kommen vor, vor allem bei Namen, seltenen Wörtern und Lärm. Auf der Bühne oben kannst du es auf Deutsch und Englisch mit deiner eigenen Stimme testen. Noch nicht alle 65 Sprachen sind auf einem Telefon ausprobiert, und viele Übersetzungen der App sind maschinell entstanden."
+      ],
+      [
+        "Auf welchen Telefonen läuft es?",
+        "Auf Android 10 und neuer. Getestet wird es auf einem SHIFTphone 8."
+      ],
+      [
+        "Gibt es Voilà im Play Store oder fürs iPhone?",
+        "Nein. Du bekommst es im Zapstore oder direkt als APK von GitHub."
+      ],
+      [
+        "Wer steckt dahinter?",
+        "Ein kleines offenes Projekt unter der Lizenz GPL-3.0. Die Erkennung selbst stammt von tinyasr, das ebenfalls offen ist."
+      ]
+    ]
+  },
+  "give": {
+    "title": "Gefällt’s dir?",
+    "body": "Voilà kostet nichts. Ein Kaffee hilft, dass es weitergeht.",
+    "button": "Einen Kaffee spendieren"
+  },
+  "foot": {
+    "source": "Quellcode",
+    "site": "Quellcode dieser Seite",
+    "privacy": "Datenschutz",
+    "bug": "Fehler melden",
+    "license": "Freie Software unter GPL-3.0"
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "back": "Zurück zur Seite",
+    "description": "Was diese Seite speichert und lädt: keine Cookies, keine Statistik, und deine Stimme bleibt im Browser.",
+    "parts": [
+      [
+        "Deine Stimme",
+        "Wenn du die Erkennung auf dieser Seite startest, verarbeitet dein Browser den Ton auf deinem Gerät. Der Ton wird nicht übertragen und nicht gespeichert. Auch der Text bleibt nur so lange, wie die Seite offen ist."
+      ],
+      [
+        "Was geladen wird",
+        "Die Seite liegt bei GitHub Pages. GitHub erhält dabei technisch notwendige Daten wie deine IP-Adresse. Beim Öffnen fragt die Seite bei GitHub nach der neuesten Version der App. Startest du die Erkennung, lädt sie das Sprachmodell von GitHub. Andere Anbieter werden nicht angesprochen."
+      ],
+      [
+        "Was in deinem Browser bleibt",
+        "Keine Cookies und keine Statistik. Wählst du eine Sprache für die Seite, merkt sich der Browser das. Startest du die Erkennung, behält er das Sprachmodell und die Seite selbst, damit beides auch ohne Internet funktioniert. Löschen kannst du das in den Einstellungen deines Browsers unter „Websitedaten“."
+      ],
+      [
+        "Links",
+        "Zapstore, GitHub und Buy Me a Coffee sind eigene Angebote. Dort gelten deren Regeln, aber erst, wenn du den Link öffnest."
+      ],
+      [
+        "Die App",
+        "Die App erkennt Sprache auf deinem Telefon. Ins Netz geht sie, um Sprachpakete und neue Versionen zu suchen und zu laden."
+      ]
+    ]
+  }
+}

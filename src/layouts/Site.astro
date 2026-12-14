@@ -1,0 +1,78 @@
+---
+import type { Copy } from "../i18n";
+import { LATEST } from "../lib/release";
+import font from "../assets/voila-flex.woff2?url";
+import "../styles.css";
+import Foot from "../components/Foot.astro";
+interface Props {
+  t: Copy;
+  title: string;
+  description: string;
+  /** This page in both languages, relative to the base. */
+  paths: { en: string; de: string };
+  /** Sends a first-time visitor to the German page if the browser speaks German. */
+  detect?: boolean;
+}
+const { t, title, description, paths, detect } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const home = { en: `${base}/${paths.en}`, de: `${base}/${paths.de}` };
+const start = t.lang === "de" ? `${base}/de/` : `${base}/`;
+const url = (p: string) => new URL(p, Astro.site).href;
+---
+
+<!doctype html>
+<html lang={t.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0d0706" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="canonical" href={url(home[t.lang as "de" | "en"])} />
+    <link rel="alternate" hreflang="en" href={url(home.en)} />
+    <link rel="alternate" hreflang="de" href={url(home.de)} />
+    <link rel="alternate" hreflang="x-default" href={url(home.en)} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/icon.svg`} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url(home[t.lang as "de" | "en"])} />
+    <meta property="og:image" content={url(`${base}/og-${t.lang}.jpg`)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>document.documentElement.classList.add("js");</script>
+    <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    {
+      detect && t.lang === "en" && (
+        <script is:inline define:vars={{ de: home.de }}>
+          // first visit: the browser's language; afterwards the visitor's own choice
+          try {
+            const own = localStorage.getItem("voila-lang");
+            if (own === "de" || (!own && /^de\b/i.test(navigator.language))) location.replace(de + location.hash);
+          } catch {}
+        </script>
+      )
+    }
+  </head>
+  <body data-latest={LATEST}>
+    <div class="sky" aria-hidden="true"><canvas></canvas></div>
+    <header>
+      <a class="name" href={start}><img src={`${base}/icon.svg`} width="36" height="36" alt="" />Voilà Speech</a>
+      <nav aria-label={t.switchLabel}>
+        <a href={home.de} hreflang="de" lang="de" data-lang="de" aria-current={t.lang === "de" ? "page" : undefined}>Deutsch</a>
+        <a href={home.en} hreflang="en" lang="en" data-lang="en" aria-current={t.lang === "en" ? "page" : undefined}>English</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <Foot t={t} />
+    <script is:inline>
+      // remembers the language a visitor picks for this site
+      for (const a of document.querySelectorAll("a[data-lang]"))
+        a.addEventListener("click", () => {
+          try {
+            localStorage.setItem("voila-lang", a.dataset.lang);
+          } catch {}
+        });
+    </script>
+  </body>
+</html>

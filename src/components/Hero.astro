@@ -1,0 +1,28 @@
+---
+import type { Copy } from "../i18n";
+import Downloads from "./Downloads.astro";
+import Orb from "./Orb.astro";
+interface Props {
+  t: Copy;
+}
+const { t } = Astro.props;
+// spoken: every letter in the weight of a voice that rises and falls; written: one even hand
+const spoken = [...t.speak];
+const weight = (i: number) => Math.round(200 + 800 * Math.sin((Math.PI * (i + 0.9)) / (spoken.length + 0.7)) ** 1.5);
+---
+
+<section class="hero">
+  <h1>
+    <span class="sr">{t.speak} {t.write}</span>
+    <span class="speak" aria-hidden="true">{spoken.map((c, i) => <i style={`--w:${weight(i)};--i:${i}`}>{c}</i>)}</span>
+    <span class="write" aria-hidden="true">{[...t.write].map((c, i) => <i style={`--i:${i}`}>{c}</i>)}<b class="caret"></b></span>
+  </h1>
+  <a class="try" href="#stage" data-try aria-label={t.tryOrb}>
+    <Orb />
+    <span class="hint">{t.tryHint}</span>
+  </a>
+  <div class="pitch">
+    <p>{t.lead}</p>
+    <Downloads t={t} />
+  </div>
+</section>

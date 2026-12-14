@@ -23,6 +23,14 @@ export interface Stats {
 export const joinWords = (words: Word[]) =>
   words.reduce((s, w, i) => s + (i && !w.join && !/^\n/.test(w.text) && !s.endsWith("\n") ? " " : "") + w.text, "");
 
+/** The library adds a full stop of its own after sentence marks it does not know, such as "。". */
+function tidy(words: Word[], before?: Word): Word[] {
+  const END = "[。！？।۔።។။]";
+  return words
+    .map((w) => ({ ...w, text: w.text.replace(new RegExp(`(${END})\\.+$`), "$1") }))
+    .filter((w, i, all) => !(/^\.+$/.test(w.text) && new RegExp(`${END}$`).test((all[i - 1] ?? before)?.text ?? "")));
+}
+
 export function supported(): boolean {
   return (
     typeof WebAssembly === "object" &&
@@ -120,8 +128,9 @@ export class Recognizer {
       else if (e.type === "replace") (this.done = [...e.words]), (this.open = []);
       else if (e.type === "partial") this.open = [...e.open, ...e.tail];
     }
+    const done = tidy(this.done);
     this.onTranscript(
-      { done: this.done, open: this.open },
+      { done, open: tidy(this.open, done.at(-1)) },
       {
         heard: this.heard,
         behind: this.sent - this.heard,

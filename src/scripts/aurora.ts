@@ -70,14 +70,27 @@ export class Aurora {
   private drawn = 0;
   private frame = 0;
 
+  // Without a proper graphics chip the lights would slow the whole page down. After a second of stutter they get
+  // coarser, after another one they end and the still picture stays. "?lights" keeps them on, for taking pictures.
+  private coarse = 1;
+  private slow = 0;
+  private keep = new URLSearchParams(location.search).has("lights");
+
+  private spare(gap: number) {
+    this.slow = gap > 85 ? this.slow + gap : 0;
+    if (this.slow < 1000 || this.keep) return;
+    this.slow = 0;
+    if (this.coarse === 1) {
+      this.coarse = 0.4;
+      this.fit();
+    } else {
+      this.gl = null;
+      this.canvas.classList.remove("on");
+    }
+  }
+
   constructor(private canvas: HTMLCanvasElement) {
-    // without a graphics chip the lights would slow the whole page down: then the still picture stays
-    this.gl = canvas.getContext("webgl", {
-      alpha: false,
-      antialias: false,
-      powerPreference: "low-power",
-      failIfMajorPerformanceCaveat: !new URLSearchParams(location.search).has("lights"),
-    });
+    this.gl = canvas.getContext("webgl", { alpha: false, antialias: false, powerPreference: "low-power" });
     const gl = this.gl;
     if (!gl) return;
     const program = gl.createProgram()!;
@@ -119,7 +132,7 @@ export class Aurora {
 
   private fit() {
     // curtains are soft: a moderate resolution looks the same and spares phones
-    const k = Math.min(1, 1100 / Math.max(this.canvas.clientWidth, this.canvas.clientHeight));
+    const k = this.coarse * Math.min(1, 1100 / Math.max(this.canvas.clientWidth, this.canvas.clientHeight));
     this.canvas.width = Math.round(this.canvas.clientWidth * k);
     this.canvas.height = Math.round(this.canvas.clientHeight * k);
     this.drawn = 0;
@@ -131,6 +144,8 @@ export class Aurora {
     const gl = this.gl;
     if (!gl) return;
     const calm = still.matches;
+    if (!calm && this.drawn) this.spare(now - this.last);
+    if (!this.gl) return;
     if (now - this.drawn > 30) {
       const dt = this.drawn ? Math.min(0.1, (now - this.last) / 1000) : 0.033;
       this.last = this.drawn = now;

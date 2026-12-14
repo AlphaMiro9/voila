@@ -581,7 +581,8 @@ h1 i {
 .private,
 .world,
 .setup,
-.faq {
+.faq,
+.give {
   padding: clamp(70px, 13vh, 150px) var(--edge);
 }
 main > section:not(.stage) > h2 {
@@ -871,6 +872,26 @@ dd {
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   gap: 36px 56px;
 }
+.give {
+  text-align: center;
+}
+.give p {
+  font-size: 1.35rem;
+  margin: 0.8em 0 1.3em;
+}
+.give a {
+  display: inline-block;
+  padding: 0.8em 1.5em;
+  border-radius: 14px;
+  background: var(--amber);
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+.give a:hover {
+  background: #ffc89d;
+}
 footer {
   display: flex;
   flex-wrap: wrap;
@@ -884,10 +905,6 @@ footer nav {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 28px;
-}
-footer .coffee {
-  color: var(--amber);
-  font-weight: 650;
 }
 footer a {
   padding: 0.45em 0;

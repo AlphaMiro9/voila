@@ -69,7 +69,7 @@ for (const [lang, path] of [["en", "/"], ["de", "/de/"], ["ar", "/ar/"], ["ta", 
   const bar = () => page.evaluate(() => document.querySelector("[data-bar]").classList.contains("on"));
   const to = async (s) => { await page.evaluate((q) => document.querySelector(q).scrollIntoView({ behavior: "instant" }), s); await page.waitForTimeout(500); };
   const states = [await bar()];
-  for (const s of [".phone", ".world", ".setup .get"]) await to(s), states.push(await bar());
+  for (const s of [".stories h2", ".world", ".setup .get"]) await to(s), states.push(await bar());
   check(states.join() === "false,true,true,false", `the bar on phones shows only where the buttons are away: ${states}`);
   await to(".world");
   const wall = await page.locator(".wall ul:not([aria-hidden]) a").evaluateAll((a) => a.map((x) => x.dataset.lang));

@@ -7,11 +7,11 @@ const { t } = Astro.props;
 ---
 
 <footer>
+  <p>{t.free}{!["de", "en"].includes(t.code) && <><br />{t.machine}</>}</p>
   <nav>
-    <a class="coffee" href="https://buymeacoffee.com/alphamiro">{t.coffee}</a>
     <a href="https://github.com/AlphaMiro9/Voila-Speech">{t.source}</a>
+    <a href="https://github.com/AlphaMiro9/voila">{t.site}</a>
     <a href="https://github.com/AlphaMiro9/Voila-Speech/issues">{t.bug}</a>
     <a href={privacy(t.code)}>{t.privacy}</a>
   </nav>
-  <p>GPL-3.0{!["de", "en"].includes(t.code) && `. ${t.machine}`}</p>
 </footer>

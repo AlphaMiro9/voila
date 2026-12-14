@@ -1,0 +1,13 @@
+---
+import type { Copy } from "../i18n";
+interface Props {
+  t: Copy;
+}
+const { t } = Astro.props;
+---
+
+<section class="give">
+  <h2>{t.like}</h2>
+  <p>{t.help}</p>
+  <a href="https://buymeacoffee.com/alphamiro">{t.coffee}</a>
+</section>

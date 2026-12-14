@@ -473,12 +473,12 @@ h1 i {
     padding-top: 84px;
     padding-bottom: 22px;
   }
+  /* the headline in one piece, then the microphone, then where to get it */
+  .speak,
   .write {
-    order: 2;
-    align-self: flex-end;
+    line-height: 1.1;
   }
   .try {
-    order: 1;
     flex: 1 1 0;
     display: grid;
     place-items: center;
@@ -488,21 +488,43 @@ h1 i {
     margin: 0;
   }
   .try .orb {
-    width: min(56cqh, 56cqw);
+    width: min(62cqh, 60cqw);
   }
   .pitch {
-    order: 3;
     align-self: stretch;
     flex-direction: column;
     align-items: stretch;
     gap: 18px;
-    padding-top: 20px;
+    padding-top: 12px;
   }
   .pitch p {
     flex: none;
+    font-size: 1.15rem;
+  }
+  /* the globe alone says enough */
+  .pick {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    justify-content: flex-end;
+  }
+  .pick svg {
+    width: 26px;
+  }
+  .pick select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    opacity: 0;
+  }
+  .pick:focus-within {
+    outline: 2px solid var(--amber);
+    border-radius: 12px;
   }
   .downloads {
-    --h: 54px;
+    --h: min(54px, 12.6vw);
     gap: 10px;
   }
   .apk {
@@ -547,10 +569,6 @@ h1 i {
 @media (max-width: 379px) {
   .name {
     font-size: 1.05rem;
-  }
-  .pick select {
-    width: 6.5em;
-    max-width: 6.5em;
   }
 }
 
@@ -909,7 +927,7 @@ footer a {
     transform: none;
   }
   .bar .downloads {
-    --h: 48px;
+    --h: min(48px, 12.6vw);
   }
   .bar .apk {
     max-width: none;
@@ -932,7 +950,26 @@ footer a {
   }
   .private svg {
     width: 100%;
-    height: 280px;
+    height: 240px;
+  }
+  /* the three headings say it; the details are for larger screens */
+  .points {
+    gap: 22px;
+  }
+  .points div:not(:last-child) p {
+    display: none;
+  }
+  .setup ol {
+    gap: 26px;
+  }
+  .setup li {
+    display: grid;
+    grid-template-columns: 3.2rem 1fr;
+    column-gap: 14px;
+  }
+  .setup li::before {
+    grid-row: 1 / 3;
+    font-size: 4rem;
   }
 }
 
@@ -1025,4 +1062,11 @@ html:not(.js) .try {
 }
 [dir="rtl"] .private svg {
   transform: scaleX(-1);
+}
+
+/* "On a computer? Scan this" is for computers only. */
+@media (max-width: 760px), (pointer: coarse) {
+  .qr {
+    display: none !important;
+  }
 }

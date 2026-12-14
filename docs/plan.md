@@ -55,3 +55,11 @@ Am Telefon bleibt beim Scrollen eine schmale Leiste mit beiden Knöpfen sichtbar
 - **Aussehen:** 360, 768, 1440 und 1920 Pixel Breite, beide Sprachen, ohne JavaScript, mit reduzierter Bewegung, nur per Tastatur.
 - **Tempo:** Lighthouse mobil mindestens 95 in allen Bereichen, erster Aufruf unter 500 KB. Die 32 MB laden ausschließlich nach Zustimmung.
 - **Privatsphäre:** Netzwerkprotokoll beim Sprechen zeigt keine Übertragung von Ton.
+
+## Nachtrag (15.12.2026): alle Sprachen, ruhigere Seite
+
+- Die Seite gibt es in allen 65 Sprachen der App, die Bühne erkennt 74. Texte, Bilder und Modelle kommen aus der App
+  (`tools/texts.py`), nur `src/i18n/page.json` gehört allein der Seite.
+- Je Ansicht eine Handlung und wenig Text. Die Wand der Sprachen läuft weiter und führt zur Seite in der Sprache.
+- Auf schmalen Bildschirmen: Überschrift, Mikrofon, ein Satz, zwei Knöpfe. Der QR-Code steht nur am Computer.
+- `tests/overlap.mjs` sucht in jeder Sprache und 16 Größen nach Text, der anderen Text verdeckt oder hinausragt.

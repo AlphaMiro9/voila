@@ -25,7 +25,7 @@ export const codes = Object.keys(app) as Code[];
 export const copy = Object.fromEntries(
   codes.map((code) => [
     code,
-    { ...app[code], ...((page as Record<string, Page>)[code] ?? page.en), code, tag: tagOf(code), dir: RTL.has(code) ? "rtl" : "ltr", latin: LATIN.has(code) },
+    { ...app[code], ...((page as unknown as Record<string, Page>)[code] ?? page.en), code, tag: tagOf(code), dir: RTL.has(code) ? "rtl" : "ltr", latin: LATIN.has(code) },
   ]),
 ) as unknown as Record<Code, Copy>;
 

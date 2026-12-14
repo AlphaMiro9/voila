@@ -17,12 +17,12 @@
   "check": "Install and check the APK directly",
   "install": "The first time, Android asks whether your browser may install apps. It does that for every app that doesn’t come from a store. You can turn the permission off again afterwards.",
   "faq": "Questions",
-  "q1": "What does it cost?",
-  "a1": "Nothing. No ads, no subscription.",
-  "q2": "Does it always understand me?",
-  "a2": "No. Names, rare words and noise cause mistakes. Not every language has been tested on a phone yet. Try yours above.",
+  "q1": "Does it cost anything?",
+  "a1": "No. There are no ads, no subscription and no paid version. If you like, you can donate.",
+  "q2": "Does it always get me right?",
+  "a2": "No, mistakes happen, mostly with names, rare words and noise. On the stage above you can test it with your own voice. Not all 65 languages have been tried on a phone yet, and many of the app’s translations were made by machine.",
   "q3": "Which phones does it run on?",
-  "a3": "Android 10 or newer. There is no iPhone version.",
+  "a3": "Android 10 and newer. It is tested on a SHIFTphone 8.",
   "coffee": "Buy us a coffee",
   "source": "Source code",
   "privacy": "Privacy",
@@ -47,7 +47,13 @@
   "s2": "Set up",
   "s3": "Speak",
   "b3": "Tap into a text field, switch to the voice keyboard and start talking.",
-  "b2": "The app guides you: allow the microphone, download your language, turn on Voilà as a keyboard."
+  "b2": "The app guides you: allow the microphone, download your language, turn on Voilà as a keyboard.",
+  "q4": "Does it really work without the internet?",
+  "a4": "Yes. You download a language pack once, about 30 to 40 MB depending on the language. After that, recognition needs no connection.",
+  "q5": "Is Voilà on the Play Store or on iPhone?",
+  "a5": "No. Get it from Zapstore or as an APK straight from GitHub.",
+  "q6": "Who is behind it?",
+  "a6": "A small open project under the GPL-3.0 license. The recognition itself comes from tinyasr, which is open too."
  },
  "de": {
   "speak": "Du sprichst.",
@@ -69,12 +75,12 @@
   "check": "APK direkt installieren und prüfen",
   "install": "Beim ersten Mal fragt Android, ob dein Browser Apps installieren darf. Das ist bei jeder App so, die nicht aus einem Store kommt. Du kannst die Erlaubnis danach wieder ausschalten.",
   "faq": "Fragen",
-  "q1": "Was kostet das?",
-  "a1": "Nichts. Keine Werbung, kein Abo.",
-  "q2": "Versteht es mich immer?",
-  "a2": "Nein. Namen, seltene Wörter und Lärm führen zu Fehlern. Noch nicht jede Sprache ist auf einem Handy getestet. Probier deine oben aus.",
-  "q3": "Auf welchen Handys läuft es?",
-  "a3": "Android 10 oder neuer. Fürs iPhone gibt es keine Version.",
+  "q1": "Kostet das etwas?",
+  "a1": "Nein. Es gibt keine Werbung, kein Abo und keine Bezahlversion. Wer mag, spendet etwas.",
+  "q2": "Versteht es mich immer richtig?",
+  "a2": "Nein, Fehler kommen vor, vor allem bei Namen, seltenen Wörtern und Lärm. Auf der Bühne oben kannst du es mit deiner eigenen Stimme testen. Noch nicht alle 65 Sprachen sind auf einem Telefon ausprobiert, und viele Übersetzungen der App sind maschinell entstanden.",
+  "q3": "Auf welchen Telefonen läuft es?",
+  "a3": "Auf Android 10 und neuer. Getestet wird es auf einem SHIFTphone 8.",
   "coffee": "Spendier uns einen Kaffee",
   "source": "Quellcode",
   "privacy": "Datenschutz",
@@ -99,7 +105,13 @@
   "s2": "Einrichten",
   "s3": "Sprechen",
   "b3": "Tippe in ein Textfeld, wechsle zur Sprach-Tastatur und rede los.",
-  "b2": "Die App führt dich durch: Mikrofon erlauben, deine Sprache laden, Voilà als Tastatur einschalten."
+  "b2": "Die App führt dich durch: Mikrofon erlauben, deine Sprache laden, Voilà als Tastatur einschalten.",
+  "q4": "Geht das wirklich ohne Internet?",
+  "a4": "Ja. Nur das Sprachpaket lädst du einmal herunter, je nach Sprache etwa 30 bis 40 MB. Danach arbeitet die Erkennung ohne Netz.",
+  "q5": "Gibt es Voilà im Play Store oder fürs iPhone?",
+  "a5": "Nein. Du bekommst es im Zapstore oder direkt als APK von GitHub.",
+  "q6": "Wer steckt dahinter?",
+  "a6": "Ein kleines offenes Projekt unter der Lizenz GPL-3.0. Die Erkennung selbst stammt von tinyasr, das ebenfalls offen ist."
  },
  "fr": {
   "lead": "Le clavier vocal gratuit pour Android. Fonctionne sans Internet.",
@@ -145,7 +157,13 @@
   "s2": "Configurer",
   "s3": "Parler",
   "b3": "Touchez un champ de texte, passez au clavier vocal et parlez.",
-  "b2": "Autoriser le micro. Télécharger une langue. Faire de Voilà Speech votre clavier."
+  "b2": "Autoriser le micro. Télécharger une langue. Faire de Voilà Speech votre clavier.",
+  "q4": "Ça marche vraiment sans Internet ?",
+  "a4": "Oui. Vous téléchargez votre langue une seule fois, environ 30 à 40 Mo. Ensuite, tout fonctionne hors ligne.",
+  "q5": "Est-ce sur le Play Store ?",
+  "a5": "Non. Vous le trouvez sur Zapstore ou directement en APK sur GitHub.",
+  "q6": "Qui est derrière ?",
+  "a6": "Un petit projet ouvert sous licence GPL-3.0. La reconnaissance vient de tinyasr, ouvert lui aussi."
  },
  "es": {
   "lead": "El teclado de voz gratuito para Android. Funciona sin internet.",
@@ -191,7 +209,13 @@
   "s2": "Configurar",
   "s3": "Hablar",
   "b3": "Toca un campo de texto, cambia al teclado de voz y habla.",
-  "b2": "Permitir el micrófono. Descargar un idioma. Haz de Voilà Speech tu teclado."
+  "b2": "Permitir el micrófono. Descargar un idioma. Haz de Voilà Speech tu teclado.",
+  "q4": "¿De verdad funciona sin internet?",
+  "a4": "Sí. Descargas tu idioma una sola vez, unos 30 a 40 MB. Después todo funciona sin conexión.",
+  "q5": "¿Está en Play Store?",
+  "a5": "No. Lo encuentras en Zapstore o directamente como APK en GitHub.",
+  "q6": "¿Quién está detrás?",
+  "a6": "Un pequeño proyecto abierto con licencia GPL-3.0. El reconocimiento es de tinyasr, que también es abierto."
  },
  "it": {
   "lead": "La tastiera vocale gratuita per Android. Funziona senza internet.",
@@ -237,7 +261,13 @@
   "s2": "Configura",
   "s3": "Parla",
   "b3": "Tocca un campo di testo, passa alla tastiera vocale e parla.",
-  "b2": "Consenti il microfono. Scarica una lingua. Usa Voilà Speech come tastiera."
+  "b2": "Consenti il microfono. Scarica una lingua. Usa Voilà Speech come tastiera.",
+  "q4": "Funziona davvero senza internet?",
+  "a4": "Sì. Scarichi la tua lingua una sola volta, circa 30-40 MB. Poi tutto funziona offline.",
+  "q5": "È sul Play Store?",
+  "a5": "No. Lo trovi su Zapstore o direttamente come APK su GitHub.",
+  "q6": "Chi c’è dietro?",
+  "a6": "Un piccolo progetto aperto con licenza GPL-3.0. Il riconoscimento è di tinyasr, anch’esso aperto."
  },
  "pt": {
   "lead": "O teclado de voz gratuito para Android. Funciona sem internet.",
@@ -283,7 +313,13 @@
   "s2": "Configurar",
   "s3": "Falar",
   "b3": "Toque em um campo de texto, mude para o teclado de voz e fale.",
-  "b2": "Permitir o microfone. Baixar um idioma. Use o Voilà Speech como teclado."
+  "b2": "Permitir o microfone. Baixar um idioma. Use o Voilà Speech como teclado.",
+  "q4": "Funciona mesmo sem internet?",
+  "a4": "Sim. Você baixa seu idioma uma única vez, cerca de 30 a 40 MB. Depois tudo funciona offline.",
+  "q5": "Está na Play Store?",
+  "a5": "Não. Você encontra na Zapstore ou direto como APK no GitHub.",
+  "q6": "Quem está por trás?",
+  "a6": "Um pequeno projeto aberto com licença GPL-3.0. O reconhecimento é do tinyasr, que também é aberto."
  },
  "ro": {
   "lead": "Tastatura vocală gratuită pentru Android. Funcționează fără internet.",
@@ -329,7 +365,13 @@
   "s2": "Configurează",
   "s3": "Vorbește",
   "b3": "Atinge un câmp de text, treci la tastatura vocală și vorbește.",
-  "b2": "Permite microfonul. Descarcă o limbă. Setează Voilà Speech ca tastatură."
+  "b2": "Permite microfonul. Descarcă o limbă. Setează Voilà Speech ca tastatură.",
+  "q4": "Chiar funcționează fără internet?",
+  "a4": "Da. Îți descarci limba o singură dată, circa 30–40 MB. Apoi totul merge offline.",
+  "q5": "Este în Play Store?",
+  "a5": "Nu. Îl găsești în Zapstore sau direct ca APK pe GitHub.",
+  "q6": "Cine este în spate?",
+  "a6": "Un mic proiect deschis, sub licența GPL-3.0. Recunoașterea vine de la tinyasr, tot deschis."
  },
  "nl": {
   "lead": "Het gratis spraaktoetsenbord voor Android. Werkt zonder internet.",
@@ -375,7 +417,13 @@
   "s2": "Instellen",
   "s3": "Praten",
   "b3": "Tik in een tekstveld, schakel naar het spraaktoetsenbord en praat.",
-  "b2": "Microfoon toestaan. Taal downloaden. Maak van Voilà Speech je toetsenbord."
+  "b2": "Microfoon toestaan. Taal downloaden. Maak van Voilà Speech je toetsenbord.",
+  "q4": "Werkt het echt zonder internet?",
+  "a4": "Ja. Je downloadt je taal één keer, ongeveer 30 tot 40 MB. Daarna werkt alles offline.",
+  "q5": "Staat het in de Play Store?",
+  "a5": "Nee. Je vindt het in Zapstore of direct als APK op GitHub.",
+  "q6": "Wie zit erachter?",
+  "a6": "Een klein open project onder de GPL-3.0-licentie. De herkenning komt van tinyasr, dat ook open is."
  },
  "af": {
   "lead": "Die gratis stemsleutelbord vir Android. Werk sonder internet.",
@@ -421,7 +469,13 @@
   "s2": "Stel op",
   "s3": "Praat",
   "b3": "Tik in ’n teksveld, skakel oor na die stemsleutelbord en praat.",
-  "b2": "Laat die mikrofoon toe. Laai ’n taal af. Maak Voilà Speech jou sleutelbord."
+  "b2": "Laat die mikrofoon toe. Laai ’n taal af. Maak Voilà Speech jou sleutelbord.",
+  "q4": "Werk dit regtig sonder internet?",
+  "a4": "Ja. Jy laai jou taal een keer af, omtrent 30 tot 40 MB. Daarna werk alles vanlyn.",
+  "q5": "Is dit in die Play Store?",
+  "a5": "Nee. Jy kry dit by Zapstore of direk as APK op GitHub.",
+  "q6": "Wie is daaragter?",
+  "a6": "’n Klein oop projek onder die GPL-3.0-lisensie. Die herkenning kom van tinyasr, wat ook oop is."
  },
  "sv": {
   "lead": "Det gratis rösttangentbordet för Android. Fungerar utan internet.",
@@ -467,7 +521,13 @@
   "s2": "Ställ in",
   "s3": "Prata",
   "b3": "Tryck i ett textfält, byt till rösttangentbordet och prata.",
-  "b2": "Tillåt mikrofonen. Ladda ner ett språk. Gör Voilà Speech till ditt tangentbord."
+  "b2": "Tillåt mikrofonen. Ladda ner ett språk. Gör Voilà Speech till ditt tangentbord.",
+  "q4": "Fungerar den verkligen utan internet?",
+  "a4": "Ja. Du laddar ner ditt språk en gång, cirka 30 till 40 MB. Sedan fungerar allt offline.",
+  "q5": "Finns den i Play Store?",
+  "a5": "Nej. Du hittar den i Zapstore eller direkt som APK på GitHub.",
+  "q6": "Vem ligger bakom?",
+  "a6": "Ett litet öppet projekt under licensen GPL-3.0. Igenkänningen kommer från tinyasr, som också är öppet."
  },
  "no": {
   "lead": "Det gratis taletastaturet for Android. Virker uten internett.",
@@ -513,7 +573,13 @@
   "s2": "Sett opp",
   "s3": "Snakk",
   "b3": "Trykk i et tekstfelt, bytt til taletastaturet og snakk.",
-  "b2": "Tillat mikrofonen. Last ned et språk. Gjør Voilà Speech til tastaturet ditt."
+  "b2": "Tillat mikrofonen. Last ned et språk. Gjør Voilà Speech til tastaturet ditt.",
+  "q4": "Virker det virkelig uten internett?",
+  "a4": "Ja. Du laster ned språket ditt én gang, omtrent 30 til 40 MB. Deretter virker alt uten nett.",
+  "q5": "Finnes den i Play Store?",
+  "a5": "Nei. Du finner den i Zapstore eller direkte som APK på GitHub.",
+  "q6": "Hvem står bak?",
+  "a6": "Et lite åpent prosjekt under lisensen GPL-3.0. Gjenkjenningen kommer fra tinyasr, som også er åpent."
  },
  "da": {
   "lead": "Det gratis taletastatur til Android. Virker uden internet.",
@@ -559,7 +625,13 @@
   "s2": "Sæt op",
   "s3": "Tal",
   "b3": "Tryk i et tekstfelt, skift til taletastaturet, og tal.",
-  "b2": "Tillad mikrofonen. Download et sprog. Gør Voilà Speech til dit tastatur."
+  "b2": "Tillad mikrofonen. Download et sprog. Gør Voilà Speech til dit tastatur.",
+  "q4": "Virker det virkelig uden internet?",
+  "a4": "Ja. Du henter dit sprog én gang, cirka 30 til 40 MB. Derefter virker alt offline.",
+  "q5": "Findes den i Play Store?",
+  "a5": "Nej. Du finder den i Zapstore eller direkte som APK på GitHub.",
+  "q6": "Hvem står bag?",
+  "a6": "Et lille åbent projekt under licensen GPL-3.0. Genkendelsen kommer fra tinyasr, som også er åbent."
  },
  "is": {
   "lead": "Ókeypis raddlyklaborð fyrir Android. Virkar án nettengingar.",
@@ -605,7 +677,13 @@
   "s2": "Stilltu",
   "s3": "Talaðu",
   "b3": "Ýttu á textareit, skiptu yfir á raddlyklaborðið og talaðu.",
-  "b2": "Leyfðu hljóðnemann. Sæktu tungumál. Gerðu Voilà Speech að lyklaborðinu þínu."
+  "b2": "Leyfðu hljóðnemann. Sæktu tungumál. Gerðu Voilà Speech að lyklaborðinu þínu.",
+  "q4": "Virkar það í alvöru án nettengingar?",
+  "a4": "Já. Þú sækir tungumálið þitt einu sinni, um 30 til 40 MB. Eftir það virkar allt án nets.",
+  "q5": "Er það í Play Store?",
+  "a5": "Nei. Þú finnur það í Zapstore eða beint sem APK á GitHub.",
+  "q6": "Hver stendur á bak við þetta?",
+  "a6": "Lítið opið verkefni með GPL-3.0 leyfi. Talgreiningin kemur frá tinyasr, sem er líka opið."
  },
  "pl": {
   "lead": "Darmowa klawiatura głosowa na Androida. Działa bez internetu.",
@@ -651,7 +729,13 @@
   "s2": "Skonfiguruj",
   "s3": "Mów",
   "b3": "Dotknij pola tekstowego, przełącz na klawiaturę głosową i mów.",
-  "b2": "Zezwól na mikrofon. Pobierz język. Ustaw Voilà Speech jako klawiaturę."
+  "b2": "Zezwól na mikrofon. Pobierz język. Ustaw Voilà Speech jako klawiaturę.",
+  "q4": "Czy to naprawdę działa bez internetu?",
+  "a4": "Tak. Swój język pobierasz raz, około 30–40 MB. Potem wszystko działa offline.",
+  "q5": "Czy jest w Sklepie Play?",
+  "a5": "Nie. Znajdziesz ją w Zapstore albo bezpośrednio jako APK na GitHubie.",
+  "q6": "Kto za tym stoi?",
+  "a6": "Mały otwarty projekt na licencji GPL-3.0. Rozpoznawanie pochodzi z tinyasr, który też jest otwarty."
  },
  "cs": {
   "lead": "Bezplatná hlasová klávesnice pro Android. Funguje bez internetu.",
@@ -697,7 +781,13 @@
   "s2": "Nastavte",
   "s3": "Mluvte",
   "b3": "Klepněte do textového pole, přepněte na hlasovou klávesnici a mluvte.",
-  "b2": "Povolte mikrofon. Stáhněte jazyk. Nastavte Voilà Speech jako klávesnici."
+  "b2": "Povolte mikrofon. Stáhněte jazyk. Nastavte Voilà Speech jako klávesnici.",
+  "q4": "Opravdu to funguje bez internetu?",
+  "a4": "Ano. Svůj jazyk stáhnete jednou, asi 30 až 40 MB. Pak vše funguje offline.",
+  "q5": "Je v Obchodě Play?",
+  "a5": "Ne. Najdete ji v Zapstoru nebo přímo jako APK na GitHubu.",
+  "q6": "Kdo za tím stojí?",
+  "a6": "Malý otevřený projekt s licencí GPL-3.0. Rozpoznávání pochází z tinyasr, který je také otevřený."
  },
  "sk": {
   "lead": "Bezplatná hlasová klávesnica pre Android. Funguje bez internetu.",
@@ -743,7 +833,13 @@
   "s2": "Nastavte",
   "s3": "Hovorte",
   "b3": "Klepnite do textového poľa, prepnite na hlasovú klávesnicu a hovorte.",
-  "b2": "Povoľte mikrofón. Stiahnite jazyk. Nastavte Voilà Speech ako klávesnicu."
+  "b2": "Povoľte mikrofón. Stiahnite jazyk. Nastavte Voilà Speech ako klávesnicu.",
+  "q4": "Naozaj to funguje bez internetu?",
+  "a4": "Áno. Svoj jazyk stiahnete raz, asi 30 až 40 MB. Potom všetko funguje offline.",
+  "q5": "Je v Obchode Play?",
+  "a5": "Nie. Nájdete ju v Zapstore alebo priamo ako APK na GitHube.",
+  "q6": "Kto za tým stojí?",
+  "a6": "Malý otvorený projekt s licenciou GPL-3.0. Rozpoznávanie pochádza z tinyasr, ktorý je tiež otvorený."
  },
  "sl": {
   "lead": "Brezplačna glasovna tipkovnica za Android. Deluje brez interneta.",
@@ -789,7 +885,13 @@
   "s2": "Nastavite",
   "s3": "Govorite",
   "b3": "Tapnite besedilno polje, preklopite na glasovno tipkovnico in govorite.",
-  "b2": "Dovolite mikrofon. Prenesite jezik. Nastavite Voilà Speech kot tipkovnico."
+  "b2": "Dovolite mikrofon. Prenesite jezik. Nastavite Voilà Speech kot tipkovnico.",
+  "q4": "Res deluje brez interneta?",
+  "a4": "Da. Svoj jezik prenesete enkrat, približno 30 do 40 MB. Potem vse deluje brez povezave.",
+  "q5": "Je v Trgovini Play?",
+  "a5": "Ne. Najdete jo v Zapstoru ali neposredno kot APK na GitHubu.",
+  "q6": "Kdo stoji za tem?",
+  "a6": "Majhen odprt projekt z licenco GPL-3.0. Prepoznavanje je delo tinyasr, ki je prav tako odprt."
  },
  "hr": {
   "lead": "Besplatna glasovna tipkovnica za Android. Radi bez interneta.",
@@ -835,7 +937,13 @@
   "s2": "Postavite",
   "s3": "Govorite",
   "b3": "Dodirnite tekstno polje, prebacite na glasovnu tipkovnicu i govorite.",
-  "b2": "Dopustite mikrofon. Preuzmite jezik. Neka Voilà Speech bude vaša tipkovnica."
+  "b2": "Dopustite mikrofon. Preuzmite jezik. Neka Voilà Speech bude vaša tipkovnica.",
+  "q4": "Radi li zaista bez interneta?",
+  "a4": "Da. Svoj jezik preuzmete jednom, oko 30 do 40 MB. Poslije sve radi izvanmrežno.",
+  "q5": "Je li u Trgovini Play?",
+  "a5": "Ne. Nalazi se u Zapstoreu ili izravno kao APK na GitHubu.",
+  "q6": "Tko stoji iza toga?",
+  "a6": "Mali otvoreni projekt pod licencom GPL-3.0. Prepoznavanje dolazi iz tinyasr-a, koji je također otvoren."
  },
  "bs": {
   "lead": "Besplatna glasovna tastatura za Android. Radi bez interneta.",
@@ -881,7 +989,13 @@
   "s2": "Postavite",
   "s3": "Govorite",
   "b3": "Dodirnite polje za tekst, prebacite na glasovnu tastaturu i govorite.",
-  "b2": "Dozvolite mikrofon. Preuzmite jezik. Neka Voilà Speech bude vaša tastatura."
+  "b2": "Dozvolite mikrofon. Preuzmite jezik. Neka Voilà Speech bude vaša tastatura.",
+  "q4": "Radi li zaista bez interneta?",
+  "a4": "Da. Svoj jezik preuzmete jednom, oko 30 do 40 MB. Poslije sve radi bez mreže.",
+  "q5": "Je li u Play prodavnici?",
+  "a5": "Ne. Nalazi se u Zapstoreu ili direktno kao APK na GitHubu.",
+  "q6": "Ko stoji iza toga?",
+  "a6": "Mali otvoreni projekat pod licencom GPL-3.0. Prepoznavanje dolazi iz tinyasr-a, koji je također otvoren."
  },
  "sr": {
   "lead": "Бесплатна гласовна тастатура за Android. Ради без интернета.",
@@ -927,7 +1041,13 @@
   "s2": "Подесите",
   "s3": "Говорите",
   "b3": "Додирните поље за текст, пребаците на гласовну тастатуру и говорите.",
-  "b2": "Дозволите микрофон. Преузмите језик. Нека Voilà Speech буде ваша тастатура."
+  "b2": "Дозволите микрофон. Преузмите језик. Нека Voilà Speech буде ваша тастатура.",
+  "q4": "Да ли заиста ради без интернета?",
+  "a4": "Да. Свој језик преузмете једном, око 30 до 40 MB. После све ради без мреже.",
+  "q5": "Да ли је у Play продавници?",
+  "a5": "Не. Налази се у Zapstore-у или директно као APK на GitHub-у.",
+  "q6": "Ко стоји иза тога?",
+  "a6": "Мали отворени пројекат под лиценцом GPL-3.0. Препознавање потиче из tinyasr-а, који је такође отворен."
  },
  "mk": {
   "lead": "Бесплатна гласовна тастатура за Android. Работи без интернет.",
@@ -973,7 +1093,13 @@
   "s2": "Поставете",
   "s3": "Зборувајте",
   "b3": "Допрете поле за текст, префрлете на гласовната тастатура и зборувајте.",
-  "b2": "Дозволете микрофон. Преземете јазик. Нека Voilà Speech биде ваша тастатура."
+  "b2": "Дозволете микрофон. Преземете јазик. Нека Voilà Speech биде ваша тастатура.",
+  "q4": "Навистина ли работи без интернет?",
+  "a4": "Да. Јазикот го преземате еднаш, околу 30 до 40 MB. Потоа сè работи без мрежа.",
+  "q5": "Дали е во Play Store?",
+  "a5": "Не. Ќе ја најдете во Zapstore или директно како APK на GitHub.",
+  "q6": "Кој стои зад ова?",
+  "a6": "Мал отворен проект под лиценцата GPL-3.0. Препознавањето е од tinyasr, кој исто така е отворен."
  },
  "bg": {
   "lead": "Безплатната гласова клавиатура за Android. Работи без интернет.",
@@ -1019,7 +1145,13 @@
   "s2": "Настройте",
   "s3": "Говорете",
   "b3": "Докоснете текстово поле, превключете на гласовата клавиатура и говорете.",
-  "b2": "Разрешете микрофона. Изтеглете език. Направете Voilà Speech своя клавиатура."
+  "b2": "Разрешете микрофона. Изтеглете език. Направете Voilà Speech своя клавиатура.",
+  "q4": "Наистина ли работи без интернет?",
+  "a4": "Да. Изтегляте езика си веднъж, около 30 до 40 MB. После всичко работи офлайн.",
+  "q5": "Има ли я в Play Store?",
+  "a5": "Не. Ще я намерите в Zapstore или директно като APK в GitHub.",
+  "q6": "Кой стои зад това?",
+  "a6": "Малък отворен проект с лиценз GPL-3.0. Разпознаването идва от tinyasr, който също е отворен."
  },
  "ru": {
   "lead": "Бесплатная голосовая клавиатура для Android. Работает без интернета.",
@@ -1065,7 +1197,13 @@
   "s2": "Настройте",
   "s3": "Говорите",
   "b3": "Коснитесь текстового поля, переключитесь на голосовую клавиатуру и говорите.",
-  "b2": "Разрешите микрофон. Скачайте язык. Сделайте Voilà Speech клавиатурой."
+  "b2": "Разрешите микрофон. Скачайте язык. Сделайте Voilà Speech клавиатурой.",
+  "q4": "Это правда работает без интернета?",
+  "a4": "Да. Язык скачивается один раз, примерно 30–40 МБ. Потом всё работает офлайн.",
+  "q5": "Есть ли приложение в Play Маркете?",
+  "a5": "Нет. Оно есть в Zapstore или напрямую как APK на GitHub.",
+  "q6": "Кто за этим стоит?",
+  "a6": "Небольшой открытый проект под лицензией GPL-3.0. Распознавание взято из tinyasr, он тоже открыт."
  },
  "uk": {
   "lead": "Безкоштовна голосова клавіатура для Android. Працює без інтернету.",
@@ -1111,7 +1249,13 @@
   "s2": "Налаштуйте",
   "s3": "Говоріть",
   "b3": "Торкніться текстового поля, перемкніться на голосову клавіатуру й говоріть.",
-  "b2": "Дозвольте мікрофон. Завантажте мову. Зробіть Voilà Speech клавіатурою."
+  "b2": "Дозвольте мікрофон. Завантажте мову. Зробіть Voilà Speech клавіатурою.",
+  "q4": "Це справді працює без інтернету?",
+  "a4": "Так. Мову завантажуєте один раз, приблизно 30–40 МБ. Потім усе працює офлайн.",
+  "q5": "Чи є програма в Play Маркеті?",
+  "a5": "Ні. Вона є в Zapstore або напряму як APK на GitHub.",
+  "q6": "Хто за цим стоїть?",
+  "a6": "Невеликий відкритий проєкт за ліцензією GPL-3.0. Розпізнавання взято з tinyasr, він теж відкритий."
  },
  "lt": {
   "lead": "Nemokama klaviatūra balsu, skirta „Android“. Veikia be interneto.",
@@ -1157,7 +1301,13 @@
   "s2": "Nustatykite",
   "s3": "Kalbėkite",
   "b3": "Bakstelėkite teksto lauką, perjunkite klaviatūrą balsu ir kalbėkite.",
-  "b2": "Leiskite mikrofoną. Atsisiųskite kalbą. Naudokite „Voilà Speech“ kaip klaviatūrą."
+  "b2": "Leiskite mikrofoną. Atsisiųskite kalbą. Naudokite „Voilà Speech“ kaip klaviatūrą.",
+  "q4": "Ar tikrai veikia be interneto?",
+  "a4": "Taip. Savo kalbą atsisiunčiate vieną kartą, apie 30–40 MB. Paskui viskas veikia neprisijungus.",
+  "q5": "Ar ji yra „Play“ parduotuvėje?",
+  "a5": "Ne. Ją rasite „Zapstore“ arba tiesiogiai kaip APK „GitHub“.",
+  "q6": "Kas už to slypi?",
+  "a6": "Nedidelis atviras projektas su GPL-3.0 licencija. Atpažinimas – iš „tinyasr“, kuris taip pat atviras."
  },
  "lv": {
   "lead": "Bezmaksas balss tastatūra Android ierīcēm. Darbojas bez interneta.",
@@ -1203,7 +1353,13 @@
   "s2": "Iestatiet",
   "s3": "Runājiet",
   "b3": "Pieskarieties teksta laukam, pārslēdzieties uz balss tastatūru un runājiet.",
-  "b2": "Atļaujiet mikrofonu. Lejupielādējiet valodu. Iestatiet Voilà Speech kā savu tastatūru."
+  "b2": "Atļaujiet mikrofonu. Lejupielādējiet valodu. Iestatiet Voilà Speech kā savu tastatūru.",
+  "q4": "Vai tas tiešām darbojas bez interneta?",
+  "a4": "Jā. Savu valodu lejupielādējat vienreiz, aptuveni 30 līdz 40 MB. Pēc tam viss darbojas bezsaistē.",
+  "q5": "Vai tā ir Play veikalā?",
+  "a5": "Nē. To atradīsiet Zapstore vai tieši kā APK vietnē GitHub.",
+  "q6": "Kas aiz tā stāv?",
+  "a6": "Neliels atvērts projekts ar GPL-3.0 licenci. Atpazīšana nāk no tinyasr, kas arī ir atvērts."
  },
  "hu": {
   "lead": "Az ingyenes hangbillentyűzet Androidra. Internet nélkül is működik.",
@@ -1249,7 +1405,13 @@
   "s2": "Beállítás",
   "s3": "Beszéd",
   "b3": "Koppintson egy szövegmezőre, váltson a hangbillentyűzetre, és beszéljen.",
-  "b2": "Mikrofon engedélyezése. Nyelv letöltése. Legyen a Voilà Speech a billentyűzeted."
+  "b2": "Mikrofon engedélyezése. Nyelv letöltése. Legyen a Voilà Speech a billentyűzeted.",
+  "q4": "Tényleg működik internet nélkül?",
+  "a4": "Igen. A nyelvet egyszer tölti le, ez körülbelül 30–40 MB. Utána minden offline működik.",
+  "q5": "Megtalálható a Play Áruházban?",
+  "a5": "Nem. A Zapstore-ban vagy közvetlenül APK-ként a GitHubon érhető el.",
+  "q6": "Ki áll mögötte?",
+  "a6": "Egy kis nyílt projekt GPL-3.0 licenccel. A felismerés a szintén nyílt tinyasr munkája."
  },
  "fi": {
   "lead": "Ilmainen puhenäppäimistö Androidille. Toimii ilman internetiä.",
@@ -1295,7 +1457,13 @@
   "s2": "Ota käyttöön",
   "s3": "Puhu",
   "b3": "Napauta tekstikenttää, vaihda puhenäppäimistöön ja puhu.",
-  "b2": "Salli mikrofoni. Lataa kieli. Ota Voilà Speech näppäimistöksi."
+  "b2": "Salli mikrofoni. Lataa kieli. Ota Voilà Speech näppäimistöksi.",
+  "q4": "Toimiiko se tosiaan ilman internetiä?",
+  "a4": "Kyllä. Lataat kielesi kerran, noin 30–40 Mt. Sen jälkeen kaikki toimii ilman verkkoa.",
+  "q5": "Onko se Play Kaupassa?",
+  "a5": "Ei. Löydät sen Zapstoresta tai suoraan APK:na GitHubista.",
+  "q6": "Kuka on sen takana?",
+  "a6": "Pieni avoin projekti GPL-3.0-lisenssillä. Tunnistus on peräisin tinyasrista, joka on sekin avoin."
  },
  "et": {
   "lead": "Tasuta kõneklaviatuur Androidile. Töötab ilma internetita.",
@@ -1341,7 +1509,13 @@
   "s2": "Seadista",
   "s3": "Räägi",
   "b3": "Puuduta tekstivälja, lülitu kõneklaviatuurile ja räägi.",
-  "b2": "Luba mikrofon. Laadi alla keel. Määra Voilà Speech oma klaviatuuriks."
+  "b2": "Luba mikrofon. Laadi alla keel. Määra Voilà Speech oma klaviatuuriks.",
+  "q4": "Kas see töötab tõesti ilma internetita?",
+  "a4": "Jah. Laadid oma keele alla üks kord, umbes 30–40 MB. Pärast töötab kõik võrguta.",
+  "q5": "Kas see on Play poes?",
+  "a5": "Ei. Leiad selle Zapstore’ist või otse APK-na GitHubist.",
+  "q6": "Kes on selle taga?",
+  "a6": "Väike avatud projekt GPL-3.0 litsentsiga. Tuvastus pärineb tinyasrist, mis on samuti avatud."
  },
  "sq": {
   "lead": "Tastiera falas me zë për Android. Punon pa internet.",
@@ -1387,7 +1561,13 @@
   "s2": "Konfiguroni",
   "s3": "Flisni",
   "b3": "Prekni një fushë teksti, kaloni te tastiera me zë dhe flisni.",
-  "b2": "Lejo mikrofonin. Shkarko një gjuhë. Bëje Voilà Speech tastierën tënde."
+  "b2": "Lejo mikrofonin. Shkarko një gjuhë. Bëje Voilà Speech tastierën tënde.",
+  "q4": "A punon vërtet pa internet?",
+  "a4": "Po. E shkarkoni gjuhën një herë, rreth 30 deri në 40 MB. Pastaj gjithçka punon pa lidhje.",
+  "q5": "A gjendet në Play Store?",
+  "a5": "Jo. E gjeni në Zapstore ose drejtpërdrejt si APK në GitHub.",
+  "q6": "Kush qëndron pas saj?",
+  "a6": "Një projekt i vogël i hapur me licencën GPL-3.0. Njohja vjen nga tinyasr, edhe ai i hapur."
  },
  "el": {
   "lead": "Το δωρεάν φωνητικό πληκτρολόγιο για Android. Λειτουργεί χωρίς ίντερνετ.",
@@ -1433,7 +1613,13 @@
   "s2": "Ρύθμιση",
   "s3": "Ομιλία",
   "b3": "Πατήστε σε ένα πεδίο κειμένου, αλλάξτε στο φωνητικό πληκτρολόγιο και μιλήστε.",
-  "b2": "Επίτρεψε το μικρόφωνο. Κατέβασε μια γλώσσα. Κάνε το Voilà Speech πληκτρολόγιό σου."
+  "b2": "Επίτρεψε το μικρόφωνο. Κατέβασε μια γλώσσα. Κάνε το Voilà Speech πληκτρολόγιό σου.",
+  "q4": "Λειτουργεί στ’ αλήθεια χωρίς ίντερνετ;",
+  "a4": "Ναι. Κατεβάζετε τη γλώσσα σας μία φορά, περίπου 30 έως 40 MB. Μετά όλα λειτουργούν εκτός σύνδεσης.",
+  "q5": "Υπάρχει στο Play Store;",
+  "a5": "Όχι. Θα το βρείτε στο Zapstore ή απευθείας ως APK στο GitHub.",
+  "q6": "Ποιος βρίσκεται πίσω από αυτό;",
+  "a6": "Ένα μικρό ανοιχτό έργο με άδεια GPL-3.0. Η αναγνώριση προέρχεται από το tinyasr, που είναι επίσης ανοιχτό."
  },
  "tr": {
   "lead": "Android için ücretsiz sesli klavye. İnternetsiz çalışır.",
@@ -1479,7 +1665,13 @@
   "s2": "Ayarlayın",
   "s3": "Konuşun",
   "b3": "Bir metin alanına dokunun, sesli klavyeye geçin ve konuşun.",
-  "b2": "Mikrofona izin verin. Bir dil indirin. Voilà Speech'i klavyeniz yapın."
+  "b2": "Mikrofona izin verin. Bir dil indirin. Voilà Speech'i klavyeniz yapın.",
+  "q4": "Gerçekten internetsiz çalışıyor mu?",
+  "a4": "Evet. Dilinizi bir kez indirirsiniz, yaklaşık 30–40 MB. Sonra her şey çevrimdışı çalışır.",
+  "q5": "Play Store’da var mı?",
+  "a5": "Hayır. Zapstore’da veya doğrudan APK olarak GitHub’da bulabilirsiniz.",
+  "q6": "Arkasında kim var?",
+  "a6": "GPL-3.0 lisanslı küçük, açık bir proje. Tanıma, yine açık olan tinyasr’den gelir."
  },
  "az": {
   "lead": "Android üçün pulsuz səsli klaviatura. İnternetsiz işləyir.",
@@ -1525,7 +1717,13 @@
   "s2": "Sazlayın",
   "s3": "Danışın",
   "b3": "Mətn sahəsinə toxunun, səsli klaviaturaya keçin və danışın.",
-  "b2": "Mikrofona icazə verin. Bir dil endirin. Voilà Speech-i klaviaturanız edin."
+  "b2": "Mikrofona icazə verin. Bir dil endirin. Voilà Speech-i klaviaturanız edin.",
+  "q4": "Həqiqətən internetsiz işləyir?",
+  "a4": "Bəli. Dilinizi bir dəfə endirirsiniz, təxminən 30–40 MB. Sonra hər şey oflayn işləyir.",
+  "q5": "Play Store-da var?",
+  "a5": "Xeyr. Onu Zapstore-da və ya birbaşa APK kimi GitHub-da tapa bilərsiniz.",
+  "q6": "Arxasında kim var?",
+  "a6": "GPL-3.0 lisenziyalı kiçik açıq layihə. Tanıma yenə açıq olan tinyasr-dandır."
  },
  "uz": {
   "lead": "Android uchun bepul ovozli klaviatura. Internetsiz ishlaydi.",
@@ -1571,7 +1769,13 @@
   "s2": "Sozlang",
   "s3": "Gapiring",
   "b3": "Matn maydoniga bosing, ovozli klaviaturaga o‘ting va gapiring.",
-  "b2": "Mikrofonga ruxsat bering. Til yuklab oling. Voilà Speech-ni klaviaturangiz qiling."
+  "b2": "Mikrofonga ruxsat bering. Til yuklab oling. Voilà Speech-ni klaviaturangiz qiling.",
+  "q4": "Rostdan ham internetsiz ishlaydimi?",
+  "a4": "Ha. Tilingizni bir marta yuklab olasiz, taxminan 30–40 MB. Keyin hammasi oflayn ishlaydi.",
+  "q5": "Play Store’da bormi?",
+  "a5": "Yo‘q. Uni Zapstore’dan yoki to‘g‘ridan-to‘g‘ri APK sifatida GitHub’dan topasiz.",
+  "q6": "Buning ortida kim bor?",
+  "a6": "GPL-3.0 litsenziyali kichik ochiq loyiha. Tanish qismi tinyasr’dan, u ham ochiq."
  },
  "kk": {
   "lead": "Android үшін тегін дауыстық пернетақта. Интернетсіз жұмыс істейді.",
@@ -1617,7 +1821,13 @@
   "s2": "Баптаңыз",
   "s3": "Сөйлеңіз",
   "b3": "Мәтін өрісін түртіп, дауыстық пернетақтаға ауысып, сөйлеңіз.",
-  "b2": "Микрофонға рұқсат беріңіз. Тілді жүктеп алыңыз. Voilà Speech қолданбасын пернетақтаңыз етіңіз."
+  "b2": "Микрофонға рұқсат беріңіз. Тілді жүктеп алыңыз. Voilà Speech қолданбасын пернетақтаңыз етіңіз.",
+  "q4": "Шынымен интернетсіз жұмыс істей ме?",
+  "a4": "Иә. Тіліңізді бір рет жүктейсіз, шамамен 30–40 МБ. Содан кейін бәрі офлайн жұмыс істейді.",
+  "q5": "Play Store-да бар ма?",
+  "a5": "Жоқ. Оны Zapstore-дан немесе тікелей APK ретінде GitHub-тан табасыз.",
+  "q6": "Мұның артында кім тұр?",
+  "a6": "GPL-3.0 лицензиясы бар шағын ашық жоба. Тану бөлігі де ашық tinyasr-дан алынған."
  },
  "ky": {
   "lead": "Android үчүн акысыз үн баскычтобу. Интернетсиз иштейт.",
@@ -1663,7 +1873,13 @@
   "s2": "Жөндөңүз",
   "s3": "Сүйлөңүз",
   "b3": "Текст талаасын басып, үн баскычтобуна которулуп, сүйлөңүз.",
-  "b2": "Микрофонго уруксат бериңиз. Тил жүктөп алыңыз. Voilà Speech колдонмосун баскычтобуңуз кылыңыз."
+  "b2": "Микрофонго уруксат бериңиз. Тил жүктөп алыңыз. Voilà Speech колдонмосун баскычтобуңуз кылыңыз.",
+  "q4": "Чын эле интернетсиз иштейби?",
+  "a4": "Ооба. Тилиңизди бир жолу жүктөйсүз, болжол менен 30–40 МБ. Андан кийин баары офлайн иштейт.",
+  "q5": "Play Store’до барбы?",
+  "a5": "Жок. Аны Zapstore’дон же түз эле APK катары GitHub’дан табасыз.",
+  "q6": "Мунун артында ким турат?",
+  "a6": "GPL-3.0 лицензиясындагы чакан ачык долбоор. Таануу бөлүгү да ачык tinyasr’ден алынган."
  },
  "hy": {
   "lead": "Անվճար ձայնային ստեղնաշար Android-ի համար։ Աշխատում է առանց ինտերնետի։",
@@ -1709,7 +1925,13 @@
   "s2": "Կարգավորեք",
   "s3": "Խոսեք",
   "b3": "Հպեք տեքստային դաշտին, անցեք ձայնային ստեղնաշարին և խոսեք։",
-  "b2": "Թույլատրեք խոսափողը։ Ներբեռնեք լեզու։ Դարձրեք Voilà Speech-ը ձեր ստեղնաշարը։"
+  "b2": "Թույլատրեք խոսափողը։ Ներբեռնեք լեզու։ Դարձրեք Voilà Speech-ը ձեր ստեղնաշարը։",
+  "q4": "Իսկապե՞ս աշխատում է առանց ինտերնետի։",
+  "a4": "Այո։ Ձեր լեզուն ներբեռնում եք մեկ անգամ՝ մոտ 30–40 ՄԲ։ Հետո ամեն ինչ աշխատում է անցանց։",
+  "q5": "Կա՞ Play Store-ում։",
+  "a5": "Ոչ։ Այն կգտնեք Zapstore-ում կամ ուղղակի որպես APK GitHub-ում։",
+  "q6": "Ո՞վ է սրա հետևում։",
+  "a6": "Փոքր բաց նախագիծ GPL-3.0 արտոնագրով։ Ճանաչումը tinyasr-ից է, որը նույնպես բաց է։"
  },
  "ka": {
   "lead": "უფასო ხმოვანი კლავიატურა Android-ისთვის. მუშაობს ინტერნეტის გარეშე.",
@@ -1755,7 +1977,13 @@
   "s2": "გამართეთ",
   "s3": "ილაპარაკეთ",
   "b3": "შეეხეთ ტექსტის ველს, გადართეთ ხმოვან კლავიატურაზე და ილაპარაკეთ.",
-  "b2": "დაუშვით მიკროფონი. ჩამოტვირთეთ ენა. გახადეთ Voilà Speech თქვენი კლავიატურა."
+  "b2": "დაუშვით მიკროფონი. ჩამოტვირთეთ ენა. გახადეთ Voilà Speech თქვენი კლავიატურა.",
+  "q4": "მართლა მუშაობს ინტერნეტის გარეშე?",
+  "a4": "დიახ. თქვენს ენას ერთხელ ჩამოტვირთავთ, დაახლოებით 30–40 მბ. შემდეგ ყველაფერი ხაზგარეშე მუშაობს.",
+  "q5": "არის Play Store-ში?",
+  "a5": "არა. იპოვით Zapstore-ში ან პირდაპირ APK-ად GitHub-ზე.",
+  "q6": "ვინ დგას ამის უკან?",
+  "a6": "პატარა ღია პროექტი GPL-3.0 ლიცენზიით. ამოცნობა tinyasr-ისაა, რომელიც ასევე ღიაა."
  },
  "he": {
   "lead": "המקלדת הקולית החינמית ל-Android. עובדת בלי אינטרנט.",
@@ -1801,7 +2029,13 @@
   "s2": "הגדרה",
   "s3": "דיבור",
   "b3": "נוגעים בשדה טקסט, עוברים למקלדת הקולית ומדברים.",
-  "b2": "אישור המיקרופון. הורדת שפה. הגדרת Voilà Speech כמקלדת שלך."
+  "b2": "אישור המיקרופון. הורדת שפה. הגדרת Voilà Speech כמקלדת שלך.",
+  "q4": "זה באמת עובד בלי אינטרנט?",
+  "a4": "כן. מורידים את השפה פעם אחת, בערך 30 עד 40 מ״ב. אחר כך הכול עובד בלי רשת.",
+  "q5": "זה נמצא ב-Play Store?",
+  "a5": "לא. אפשר למצוא ב-Zapstore או ישירות כ-APK ב-GitHub.",
+  "q6": "מי עומד מאחורי זה?",
+  "a6": "פרויקט פתוח קטן ברישיון GPL-3.0. הזיהוי מגיע מ-tinyasr, שגם הוא פתוח."
  },
  "ar": {
   "lead": "لوحة المفاتيح الصوتية المجانية لنظام Android. تعمل دون إنترنت.",
@@ -1847,7 +2081,13 @@
   "s2": "الإعداد",
   "s3": "التحدّث",
   "b3": "المس حقل نص، وانتقل إلى لوحة المفاتيح الصوتية وتحدّث.",
-  "b2": "اسمح بالميكروفون. نزّل لغة. اجعل Voilà Speech لوحة مفاتيحك."
+  "b2": "اسمح بالميكروفون. نزّل لغة. اجعل Voilà Speech لوحة مفاتيحك.",
+  "q4": "هل تعمل حقًا دون إنترنت؟",
+  "a4": "نعم. تنزّل لغتك مرة واحدة، نحو 30 إلى 40 ميغابايت. بعدها يعمل كل شيء دون اتصال.",
+  "q5": "هل هي في متجر Play؟",
+  "a5": "لا. تجدها في Zapstore أو مباشرة كملف APK على GitHub.",
+  "q6": "من يقف وراءها؟",
+  "a6": "مشروع صغير مفتوح برخصة GPL-3.0. أما التعرّف على الكلام فمن tinyasr، وهو مفتوح أيضًا."
  },
  "fa": {
   "lead": "صفحه‌کلید صوتی رایگان برای Android. بدون اینترنت کار می‌کند.",
@@ -1893,7 +2133,13 @@
   "s2": "راه‌اندازی",
   "s3": "حرف زدن",
   "b3": "روی یک کادر متن بزنید، به صفحه‌کلید صوتی بروید و حرف بزنید.",
-  "b2": "اجازهٔ میکروفون بدهید. یک زبان بارگیری کنید. Voilà Speech را صفحه‌کلید خود کنید."
+  "b2": "اجازهٔ میکروفون بدهید. یک زبان بارگیری کنید. Voilà Speech را صفحه‌کلید خود کنید.",
+  "q4": "واقعاً بدون اینترنت کار می‌کند؟",
+  "a4": "بله. زبانتان را یک بار بارگیری می‌کنید، حدود ۳۰ تا ۴۰ مگابایت. بعد همه‌چیز بدون اتصال کار می‌کند.",
+  "q5": "در Play Store هست؟",
+  "a5": "نه. آن را در Zapstore یا مستقیم به‌صورت APK در GitHub پیدا می‌کنید.",
+  "q6": "چه کسی پشت آن است؟",
+  "a6": "یک پروژهٔ کوچک و باز با مجوز GPL-3.0. تشخیص گفتار از tinyasr است که آن هم باز است."
  },
  "ur": {
   "lead": "Android کے لیے مفت صوتی کی بورڈ۔ انٹرنیٹ کے بغیر کام کرتا ہے۔",
@@ -1939,7 +2185,13 @@
   "s2": "ترتیب دیں",
   "s3": "بولیں",
   "b3": "کسی متن کے خانے کو چھوئیں، صوتی کی بورڈ پر جائیں اور بولیں۔",
-  "b2": "مائیکروفون کی اجازت دیں۔ ایک زبان ڈاؤن لوڈ کریں۔ Voilà Speech کو اپنا کی بورڈ بنائیں۔"
+  "b2": "مائیکروفون کی اجازت دیں۔ ایک زبان ڈاؤن لوڈ کریں۔ Voilà Speech کو اپنا کی بورڈ بنائیں۔",
+  "q4": "کیا یہ واقعی انٹرنیٹ کے بغیر چلتا ہے؟",
+  "a4": "جی ہاں۔ آپ اپنی زبان ایک بار ڈاؤن لوڈ کرتے ہیں، تقریباً 30 سے 40 MB۔ پھر سب کچھ آف لائن چلتا ہے۔",
+  "q5": "کیا یہ Play Store پر ہے؟",
+  "a5": "نہیں۔ یہ Zapstore پر یا براہِ راست APK کے طور پر GitHub پر ملتا ہے۔",
+  "q6": "اس کے پیچھے کون ہے؟",
+  "a6": "GPL-3.0 لائسنس والا ایک چھوٹا کھلا منصوبہ۔ پہچان tinyasr سے آتی ہے، وہ بھی کھلا ہے۔"
  },
  "id": {
   "lead": "Keyboard suara gratis untuk Android. Berfungsi tanpa internet.",
@@ -1985,7 +2237,13 @@
   "s2": "Siapkan",
   "s3": "Bicara",
   "b3": "Ketuk kolom teks, beralih ke keyboard suara, lalu bicara.",
-  "b2": "Izinkan mikrofon. Unduh bahasa. Jadikan Voilà Speech keyboard Anda."
+  "b2": "Izinkan mikrofon. Unduh bahasa. Jadikan Voilà Speech keyboard Anda.",
+  "q4": "Benarkah berfungsi tanpa internet?",
+  "a4": "Ya. Anda mengunduh bahasa sekali saja, sekitar 30 sampai 40 MB. Setelah itu semuanya berjalan offline.",
+  "q5": "Apakah ada di Play Store?",
+  "a5": "Tidak. Anda bisa mendapatkannya di Zapstore atau langsung sebagai APK di GitHub.",
+  "q6": "Siapa di baliknya?",
+  "a6": "Proyek terbuka kecil berlisensi GPL-3.0. Pengenalannya berasal dari tinyasr, yang juga terbuka."
  },
  "ms": {
   "lead": "Papan kekunci suara percuma untuk Android. Berfungsi tanpa internet.",
@@ -2031,7 +2289,13 @@
   "s2": "Sediakan",
   "s3": "Bercakap",
   "b3": "Ketik medan teks, tukar ke papan kekunci suara dan bercakap.",
-  "b2": "Benarkan mikrofon. Muat turun bahasa. Jadikan Voilà Speech papan kekunci anda."
+  "b2": "Benarkan mikrofon. Muat turun bahasa. Jadikan Voilà Speech papan kekunci anda.",
+  "q4": "Betulkah ia berfungsi tanpa internet?",
+  "a4": "Ya. Anda memuat turun bahasa sekali sahaja, kira-kira 30 hingga 40 MB. Selepas itu semuanya berfungsi luar talian.",
+  "q5": "Adakah ia di Play Store?",
+  "a5": "Tidak. Anda boleh mendapatkannya di Zapstore atau terus sebagai APK di GitHub.",
+  "q6": "Siapa di sebaliknya?",
+  "a6": "Projek terbuka kecil berlesen GPL-3.0. Pengecamannya daripada tinyasr, yang juga terbuka."
  },
  "vi": {
   "lead": "Bàn phím giọng nói miễn phí cho Android. Dùng được không cần internet.",
@@ -2077,7 +2341,13 @@
   "s2": "Thiết lập",
   "s3": "Nói",
   "b3": "Chạm vào ô văn bản, chuyển sang bàn phím giọng nói rồi nói.",
-  "b2": "Cho phép micrô. Tải xuống một ngôn ngữ. Đặt Voilà Speech làm bàn phím."
+  "b2": "Cho phép micrô. Tải xuống một ngôn ngữ. Đặt Voilà Speech làm bàn phím.",
+  "q4": "Có thật là dùng được không cần internet?",
+  "a4": "Có. Bạn tải ngôn ngữ một lần, khoảng 30 đến 40 MB. Sau đó mọi thứ chạy ngoại tuyến.",
+  "q5": "Có trên Play Store không?",
+  "a5": "Không. Bạn có thể tải từ Zapstore hoặc trực tiếp bằng APK trên GitHub.",
+  "q6": "Ai đứng sau ứng dụng?",
+  "a6": "Một dự án mở nhỏ theo giấy phép GPL-3.0. Phần nhận dạng là của tinyasr, cũng là dự án mở."
  },
  "ja": {
   "lead": "Android用の無料の音声キーボード。インターネットなしで使えます。",
@@ -2123,7 +2393,13 @@
   "s2": "設定",
   "s3": "話す",
   "b3": "入力欄をタップし、音声キーボードに切り替えて話します。",
-  "b2": "マイクを許可。言語をダウンロード。Voilà Speech をキーボードに設定。"
+  "b2": "マイクを許可。言語をダウンロード。Voilà Speech をキーボードに設定。",
+  "q4": "本当にインターネットなしで使えますか？",
+  "a4": "はい。言語を一度だけダウンロードします（約30～40MB）。その後はすべてオフラインで動きます。",
+  "q5": "Playストアにありますか？",
+  "a5": "いいえ。Zapstore、またはGitHubのAPKから入手できます。",
+  "q6": "誰が作っていますか？",
+  "a6": "GPL-3.0ライセンスの小さなオープンプロジェクトです。音声認識には、同じくオープンなtinyasrを使っています。"
  },
  "ko": {
   "lead": "Android용 무료 음성 키보드. 인터넷 없이 작동합니다.",
@@ -2169,7 +2445,13 @@
   "s2": "설정",
   "s3": "말하기",
   "b3": "입력란을 누르고 음성 키보드로 바꾼 다음 말하세요.",
-  "b2": "마이크 허용. 언어 다운로드. Voilà Speech를 키보드로 설정."
+  "b2": "마이크 허용. 언어 다운로드. Voilà Speech를 키보드로 설정.",
+  "q4": "정말 인터넷 없이 되나요?",
+  "a4": "네. 언어를 한 번만 내려받으면 됩니다. 약 30~40MB입니다. 그다음에는 모두 오프라인으로 작동합니다.",
+  "q5": "Play 스토어에 있나요?",
+  "a5": "아니요. Zapstore나 GitHub의 APK로 받을 수 있습니다.",
+  "q6": "누가 만드나요?",
+  "a6": "GPL-3.0 라이선스의 작은 공개 프로젝트입니다. 음성 인식은 역시 공개된 tinyasr을 사용합니다."
  },
  "zh": {
   "lead": "免费的 Android 语音键盘。无需联网即可使用。",
@@ -2215,7 +2497,13 @@
   "s2": "设置",
   "s3": "说话",
   "b3": "点按文本框，切换到语音键盘，然后说话。",
-  "b2": "允许使用麦克风。下载一种语言。将 Voilà Speech 设为键盘。"
+  "b2": "允许使用麦克风。下载一种语言。将 Voilà Speech 设为键盘。",
+  "q4": "真的不用联网吗？",
+  "a4": "是的。语言只需下载一次，约 30 到 40 MB。之后全部离线运行。",
+  "q5": "Play 商店里有吗？",
+  "a5": "没有。可以从 Zapstore 获取，或直接在 GitHub 下载 APK。",
+  "q6": "背后是谁？",
+  "a6": "一个采用 GPL-3.0 许可证的小型开放项目。识别技术来自同样开放的 tinyasr。"
  },
  "yue": {
   "lead": "免費嘅 Android 語音鍵盤。唔使上網都用到。",
@@ -2261,7 +2549,13 @@
   "s2": "設定",
   "s3": "講嘢",
   "b3": "撳一下文字欄，轉去語音鍵盤，然後講嘢。",
-  "b2": "允許使用咪高峰。下載語言。將 Voilà Speech 設為你嘅鍵盤。"
+  "b2": "允許使用咪高峰。下載語言。將 Voilà Speech 設為你嘅鍵盤。",
+  "q4": "真係唔使上網都用到？",
+  "a4": "係。語言只需要下載一次，大約 30 至 40 MB。之後全部離線運作。",
+  "q5": "Play 商店有冇？",
+  "a5": "冇。可以喺 Zapstore 攞，或者直接喺 GitHub 下載 APK。",
+  "q6": "背後係邊個？",
+  "a6": "一個用 GPL-3.0 授權嘅細型開放項目。辨識技術嚟自同樣開放嘅 tinyasr。"
  },
  "th": {
   "lead": "แป้นพิมพ์เสียงฟรีสำหรับ Android ใช้ได้โดยไม่ต้องมีอินเทอร์เน็ต",
@@ -2307,7 +2601,13 @@
   "s2": "ตั้งค่า",
   "s3": "พูด",
   "b3": "แตะช่องข้อความ สลับไปที่แป้นพิมพ์เสียง แล้วพูด",
-  "b2": "อนุญาตไมโครโฟน ดาวน์โหลดภาษา ตั้ง Voilà Speech เป็นแป้นพิมพ์ของคุณ"
+  "b2": "อนุญาตไมโครโฟน ดาวน์โหลดภาษา ตั้ง Voilà Speech เป็นแป้นพิมพ์ของคุณ",
+  "q4": "ใช้งานโดยไม่มีอินเทอร์เน็ตได้จริงหรือ",
+  "a4": "ได้ คุณดาวน์โหลดภาษาเพียงครั้งเดียว ประมาณ 30 ถึง 40 MB จากนั้นทุกอย่างทำงานแบบออฟไลน์",
+  "q5": "มีใน Play Store ไหม",
+  "a5": "ไม่มี รับได้จาก Zapstore หรือดาวน์โหลด APK โดยตรงจาก GitHub",
+  "q6": "ใครอยู่เบื้องหลัง",
+  "a6": "โครงการเปิดขนาดเล็กภายใต้สัญญาอนุญาต GPL-3.0 ส่วนการรู้จำเสียงมาจาก tinyasr ซึ่งเปิดเช่นกัน"
  },
  "lo": {
   "lead": "ແປ້ນພິມສຽງຟຣີສຳລັບ Android ໃຊ້ໄດ້ໂດຍບໍ່ຕ້ອງມີອິນເຕີເນັດ",
@@ -2353,7 +2653,13 @@
   "s2": "ຕັ້ງຄ່າ",
   "s3": "ເວົ້າ",
   "b3": "ແຕະຊ່ອງຂໍ້ຄວາມ ສະຫຼັບໄປແປ້ນພິມສຽງ ແລ້ວເວົ້າ",
-  "b2": "ອະນຸຍາດໄມໂຄຣໂຟນ ດາວໂຫຼດພາສາ ຕັ້ງ Voilà Speech ເປັນແປ້ນພິມຂອງທ່ານ"
+  "b2": "ອະນຸຍາດໄມໂຄຣໂຟນ ດາວໂຫຼດພາສາ ຕັ້ງ Voilà Speech ເປັນແປ້ນພິມຂອງທ່ານ",
+  "q4": "ໃຊ້ໄດ້ໂດຍບໍ່ມີອິນເຕີເນັດແທ້ບໍ",
+  "a4": "ໄດ້ ທ່ານດາວໂຫຼດພາສາເທື່ອດຽວ ປະມານ 30 ຫາ 40 MB ຈາກນັ້ນທຸກຢ່າງເຮັດວຽກແບບອອບລາຍ",
+  "q5": "ມີໃນ Play Store ບໍ",
+  "a5": "ບໍ່ມີ ເອົາໄດ້ຈາກ Zapstore ຫຼື ດາວໂຫຼດ APK ໂດຍກົງຈາກ GitHub",
+  "q6": "ໃຜຢູ່ເບື້ອງຫຼັງ",
+  "a6": "ໂຄງການເປີດຂະໜາດນ້ອຍພາຍໃຕ້ໃບອະນຸຍາດ GPL-3.0 ການຮັບຮູ້ສຽງມາຈາກ tinyasr ເຊິ່ງເປີດຄືກັນ"
  },
  "km": {
   "lead": "ក្ដារចុចសំឡេងឥតគិតថ្លៃសម្រាប់ Android។ ដំណើរការដោយគ្មានអ៊ីនធឺណិត។",
@@ -2399,7 +2705,13 @@
   "s2": "រៀបចំ",
   "s3": "និយាយ",
   "b3": "ប៉ះប្រអប់អក្សរ ប្ដូរទៅក្ដារចុចសំឡេង រួចនិយាយ។",
-  "b2": "អនុញ្ញាតមីក្រូហ្វូន។ ទាញយកភាសាមួយ។ ធ្វើឱ្យ Voilà Speech ជាក្ដារចុចរបស់អ្នក។"
+  "b2": "អនុញ្ញាតមីក្រូហ្វូន។ ទាញយកភាសាមួយ។ ធ្វើឱ្យ Voilà Speech ជាក្ដារចុចរបស់អ្នក។",
+  "q4": "តើវាពិតជាដំណើរការដោយគ្មានអ៊ីនធឺណិតមែនទេ?",
+  "a4": "បាទ/ចាស។ អ្នកទាញយកភាសាតែម្ដង ប្រហែល 30 ទៅ 40 MB។ បន្ទាប់មកអ្វីៗដំណើរការក្រៅបណ្ដាញ។",
+  "q5": "តើមានក្នុង Play Store ទេ?",
+  "a5": "ទេ។ អ្នកអាចយកពី Zapstore ឬ APK ផ្ទាល់ពី GitHub។",
+  "q6": "តើនរណានៅពីក្រោយវា?",
+  "a6": "គម្រោងបើកចំហតូចមួយក្រោមអាជ្ញាប័ណ្ណ GPL-3.0។ ការសម្គាល់សំឡេងមកពី tinyasr ដែលបើកចំហដូចគ្នា។"
  },
  "my": {
   "lead": "Android အတွက် အခမဲ့ အသံကီးဘုတ်။ အင်တာနက်မလိုဘဲ သုံးနိုင်သည်။",
@@ -2445,7 +2757,13 @@
   "s2": "ပြင်ဆင်ပါ",
   "s3": "ပြောပါ",
   "b3": "စာသားအကွက်ကို နှိပ်ပါ၊ အသံကီးဘုတ်သို့ ပြောင်းပြီး ပြောပါ။",
-  "b2": "မိုက်ခရိုဖုန်းကို ခွင့်ပြုပါ။ ဘာသာစကား ဒေါင်းလုဒ်လုပ်ပါ။ Voilà Speech ကို သင့်ကီးဘုတ်အဖြစ် သတ်မှတ်ပါ။"
+  "b2": "မိုက်ခရိုဖုန်းကို ခွင့်ပြုပါ။ ဘာသာစကား ဒေါင်းလုဒ်လုပ်ပါ။ Voilà Speech ကို သင့်ကီးဘုတ်အဖြစ် သတ်မှတ်ပါ။",
+  "q4": "အင်တာနက်မလိုဘဲ တကယ်သုံးနိုင်သလား။",
+  "a4": "ဟုတ်ကဲ့။ ဘာသာစကားကို တစ်ကြိမ်သာ ဒေါင်းလုဒ်လုပ်ရသည်၊ 30 မှ 40 MB ခန့်။ ထို့နောက် အားလုံး အော့ဖ်လိုင်း အလုပ်လုပ်သည်။",
+  "q5": "Play Store တွင် ရှိသလား။",
+  "a5": "မရှိပါ။ Zapstore မှ သို့မဟုတ် GitHub မှ APK ဖြင့် တိုက်ရိုက် ရယူနိုင်သည်။",
+  "q6": "နောက်ကွယ်မှာ ဘယ်သူရှိသလဲ။",
+  "a6": "GPL-3.0 လိုင်စင်ဖြင့် အများသုံး ပရောဂျက်ငယ်တစ်ခုဖြစ်သည်။ အသံမှတ်သားမှုသည် tinyasr မှဖြစ်ပြီး ၎င်းလည်း အများသုံးဖြစ်သည်။"
  },
  "hi": {
   "lead": "Android के लिए मुफ़्त वॉइस कीबोर्ड। बिना इंटरनेट के चलता है।",
@@ -2491,7 +2809,13 @@
   "s2": "सेट अप करें",
   "s3": "बोलें",
   "b3": "किसी टेक्स्ट फ़ील्ड पर टैप करें, वॉइस कीबोर्ड पर जाएँ और बोलें।",
-  "b2": "माइक्रोफ़ोन की अनुमति दें। एक भाषा डाउनलोड करें। Voilà Speech को अपना कीबोर्ड बनाएँ।"
+  "b2": "माइक्रोफ़ोन की अनुमति दें। एक भाषा डाउनलोड करें। Voilà Speech को अपना कीबोर्ड बनाएँ।",
+  "q4": "क्या यह सच में बिना इंटरनेट के चलता है?",
+  "a4": "हाँ। आप अपनी भाषा एक बार डाउनलोड करते हैं, लगभग 30 से 40 MB। उसके बाद सब कुछ ऑफ़लाइन चलता है।",
+  "q5": "क्या यह Play Store पर है?",
+  "a5": "नहीं। यह Zapstore पर या सीधे APK के रूप में GitHub पर मिलता है।",
+  "q6": "इसके पीछे कौन है?",
+  "a6": "GPL-3.0 लाइसेंस वाला एक छोटा खुला प्रोजेक्ट। पहचान की तकनीक tinyasr की है, जो ख़ुद भी खुला है।"
  },
  "mr": {
   "lead": "Android साठी मोफत व्हॉइस कीबोर्ड. इंटरनेटशिवाय चालतो.",
@@ -2537,7 +2861,13 @@
   "s2": "सेट अप करा",
   "s3": "बोला",
   "b3": "मजकूर फील्डवर टॅप करा, व्हॉइस कीबोर्ड निवडा आणि बोला.",
-  "b2": "मायक्रोफोनला परवानगी द्या. एक भाषा डाउनलोड करा. Voilà Speech ला तुमचा कीबोर्ड बनवा."
+  "b2": "मायक्रोफोनला परवानगी द्या. एक भाषा डाउनलोड करा. Voilà Speech ला तुमचा कीबोर्ड बनवा.",
+  "q4": "हे खरंच इंटरनेटशिवाय चालते का?",
+  "a4": "हो. तुम्ही तुमची भाषा एकदाच डाउनलोड करता, सुमारे 30 ते 40 MB. त्यानंतर सर्व काही ऑफलाइन चालते.",
+  "q5": "हे Play Store वर आहे का?",
+  "a5": "नाही. ते Zapstore वर किंवा थेट APK म्हणून GitHub वर मिळते.",
+  "q6": "यामागे कोण आहे?",
+  "a6": "GPL-3.0 परवान्याचा एक छोटा खुला प्रकल्प. ओळख tinyasr ची आहे, तोही खुला आहे."
  },
  "bn": {
   "lead": "Android-এর জন্য বিনামূল্যের ভয়েস কীবোর্ড। ইন্টারনেট ছাড়াই চলে।",
@@ -2583,7 +2913,13 @@
   "s2": "সেট আপ করুন",
   "s3": "বলুন",
   "b3": "একটি টেক্সট ঘরে ট্যাপ করুন, ভয়েস কীবোর্ডে যান এবং বলুন।",
-  "b2": "মাইক্রোফোনের অনুমতি দিন। একটি ভাষা ডাউনলোড করুন। Voilà Speech-কে আপনার কীবোর্ড বানান।"
+  "b2": "মাইক্রোফোনের অনুমতি দিন। একটি ভাষা ডাউনলোড করুন। Voilà Speech-কে আপনার কীবোর্ড বানান।",
+  "q4": "এটি কি সত্যিই ইন্টারনেট ছাড়া চলে?",
+  "a4": "হ্যাঁ। আপনার ভাষা একবারই ডাউনলোড করতে হয়, প্রায় 30 থেকে 40 MB। তারপর সব অফলাইনে চলে।",
+  "q5": "এটি কি Play Store-এ আছে?",
+  "a5": "না। Zapstore-এ বা সরাসরি APK হিসেবে GitHub-এ পাবেন।",
+  "q6": "এর পেছনে কারা?",
+  "a6": "GPL-3.0 লাইসেন্সের একটি ছোট উন্মুক্ত প্রকল্প। শনাক্তকরণ এসেছে tinyasr থেকে, সেটিও উন্মুক্ত।"
  },
  "as": {
   "lead": "Android-ৰ বাবে বিনামূলীয়া ভইচ কীব’ৰ্ড। ইণ্টাৰনেট নোহোৱাকৈ চলে।",
@@ -2629,7 +2965,13 @@
   "s2": "ছেট আপ কৰক",
   "s3": "কওক",
   "b3": "এটা পাঠৰ ঘৰত টিপক, ভইচ কীব’ৰ্ডলৈ যাওক আৰু কওক।",
-  "b2": "মাইক্ৰ’ফ’নৰ অনুমতি দিয়ক। এটা ভাষা ডাউনল’ড কৰক। Voilà Speech-ক আপোনাৰ কীব’ৰ্ড কৰি লওক।"
+  "b2": "মাইক্ৰ’ফ’নৰ অনুমতি দিয়ক। এটা ভাষা ডাউনল’ড কৰক। Voilà Speech-ক আপোনাৰ কীব’ৰ্ড কৰি লওক।",
+  "q4": "ই সঁচাকৈয়ে ইণ্টাৰনেট নোহোৱাকৈ চলে নে?",
+  "a4": "হয়। আপোনাৰ ভাষাটো এবাৰেই ডাউনল’ড কৰিব লাগে, প্ৰায় 30ৰ পৰা 40 MB। তাৰ পিছত সকলো অফলাইন চলে।",
+  "q5": "ই Play Store-ত আছে নে?",
+  "a5": "নাই। Zapstore-ত বা পোনপটীয়াকৈ APK হিচাপে GitHub-ত পাব।",
+  "q6": "ইয়াৰ আঁৰত কোন আছে?",
+  "a6": "GPL-3.0 অনুজ্ঞাপত্ৰৰ এটা সৰু মুকলি প্ৰকল্প। চিনাক্তকৰণ tinyasr-ৰ, সেয়াও মুকলি।"
  },
  "pa": {
   "lead": "Android ਲਈ ਮੁਫ਼ਤ ਵੌਇਸ ਕੀ-ਬੋਰਡ। ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ ਚੱਲਦਾ ਹੈ।",
@@ -2675,7 +3017,13 @@
   "s2": "ਸੈੱਟ ਅੱਪ ਕਰੋ",
   "s3": "ਬੋਲੋ",
   "b3": "ਕਿਸੇ ਲਿਖਤ ਖਾਨੇ 'ਤੇ ਟੈਪ ਕਰੋ, ਵੌਇਸ ਕੀ-ਬੋਰਡ 'ਤੇ ਜਾਓ ਅਤੇ ਬੋਲੋ।",
-  "b2": "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਇੱਕ ਭਾਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ। Voilà Speech ਨੂੰ ਆਪਣਾ ਕੀ-ਬੋਰਡ ਬਣਾਓ।"
+  "b2": "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਇੱਕ ਭਾਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ। Voilà Speech ਨੂੰ ਆਪਣਾ ਕੀ-ਬੋਰਡ ਬਣਾਓ।",
+  "q4": "ਕੀ ਇਹ ਸੱਚਮੁੱਚ ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ ਚੱਲਦਾ ਹੈ?",
+  "a4": "ਹਾਂ। ਤੁਸੀਂ ਆਪਣੀ ਭਾਸ਼ਾ ਇੱਕ ਵਾਰ ਡਾਊਨਲੋਡ ਕਰਦੇ ਹੋ, ਲਗਭਗ 30 ਤੋਂ 40 MB। ਉਸ ਤੋਂ ਬਾਅਦ ਸਭ ਕੁਝ ਆਫ਼ਲਾਈਨ ਚੱਲਦਾ ਹੈ।",
+  "q5": "ਕੀ ਇਹ Play Store 'ਤੇ ਹੈ?",
+  "a5": "ਨਹੀਂ। ਇਹ Zapstore 'ਤੇ ਜਾਂ ਸਿੱਧਾ APK ਵਜੋਂ GitHub 'ਤੇ ਮਿਲਦਾ ਹੈ।",
+  "q6": "ਇਸਦੇ ਪਿੱਛੇ ਕੌਣ ਹੈ?",
+  "a6": "GPL-3.0 ਲਾਇਸੰਸ ਵਾਲਾ ਇੱਕ ਛੋਟਾ ਖੁੱਲ੍ਹਾ ਪ੍ਰੋਜੈਕਟ। ਪਛਾਣ tinyasr ਤੋਂ ਹੈ, ਜੋ ਖ਼ੁਦ ਵੀ ਖੁੱਲ੍ਹਾ ਹੈ।"
  },
  "gu": {
   "lead": "Android માટે મફત વૉઇસ કીબોર્ડ. ઇન્ટરનેટ વગર ચાલે છે.",
@@ -2721,7 +3069,13 @@
   "s2": "સેટ અપ કરો",
   "s3": "બોલો",
   "b3": "ટેક્સ્ટ ફીલ્ડ પર ટૅપ કરો, વૉઇસ કીબોર્ડ પર જાઓ અને બોલો.",
-  "b2": "માઇક્રોફોનની મંજૂરી આપો. એક ભાષા ડાઉનલોડ કરો. Voilà Speech ને તમારું કીબોર્ડ બનાવો."
+  "b2": "માઇક્રોફોનની મંજૂરી આપો. એક ભાષા ડાઉનલોડ કરો. Voilà Speech ને તમારું કીબોર્ડ બનાવો.",
+  "q4": "શું એ ખરેખર ઇન્ટરનેટ વગર ચાલે છે?",
+  "a4": "હા. તમે તમારી ભાષા એક જ વાર ડાઉનલોડ કરો છો, આશરે 30 થી 40 MB. પછી બધું ઑફલાઇન ચાલે છે.",
+  "q5": "શું એ Play Store પર છે?",
+  "a5": "ના. એ Zapstore પર અથવા સીધું APK તરીકે GitHub પર મળે છે.",
+  "q6": "આની પાછળ કોણ છે?",
+  "a6": "GPL-3.0 લાઇસન્સવાળો એક નાનો ખુલ્લો પ્રોજેક્ટ. ઓળખ tinyasr ની છે, જે પણ ખુલ્લો છે."
  },
  "or": {
   "lead": "Android ପାଇଁ ମାଗଣା ଭଏସ୍ କୀବୋର୍ଡ। ବିନା ଇଣ୍ଟରନେଟରେ ଚାଲେ।",
@@ -2767,7 +3121,13 @@
   "s2": "ସେଟ୍ ଅପ୍ କରନ୍ତୁ",
   "s3": "କୁହନ୍ତୁ",
   "b3": "ଏକ ଟେକ୍ସଟ୍ ଘରେ ଟାପ୍ କରନ୍ତୁ, ଭଏସ୍ କୀବୋର୍ଡକୁ ଯାଆନ୍ତୁ ଏବଂ କୁହନ୍ତୁ।",
-  "b2": "ମାଇକ୍ରୋଫୋନକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଏକ ଭାଷା ଡାଉନଲୋଡ୍ କରନ୍ତୁ। Voilà Speech କୁ ଆପଣଙ୍କ କୀବୋର୍ଡ କରନ୍ତୁ।"
+  "b2": "ମାଇକ୍ରୋଫୋନକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଏକ ଭାଷା ଡାଉନଲୋଡ୍ କରନ୍ତୁ। Voilà Speech କୁ ଆପଣଙ୍କ କୀବୋର୍ଡ କରନ୍ତୁ।",
+  "q4": "ଏହା ପ୍ରକୃତରେ ବିନା ଇଣ୍ଟରନେଟରେ ଚାଲେ କି?",
+  "a4": "ହଁ। ଆପଣ ନିଜ ଭାଷା ଥରେ ଡାଉନଲୋଡ୍ କରନ୍ତି, ପ୍ରାୟ 30 ରୁ 40 MB। ତା’ପରେ ସବୁକିଛି ଅଫଲାଇନ୍ ଚାଲେ।",
+  "q5": "ଏହା Play Store ରେ ଅଛି କି?",
+  "a5": "ନା। ଏହା Zapstore ରେ କିମ୍ବା ସିଧା APK ଭାବେ GitHub ରେ ମିଳେ।",
+  "q6": "ଏହା ପଛରେ କିଏ ଅଛି?",
+  "a6": "GPL-3.0 ଲାଇସେନ୍ସର ଏକ ଛୋଟ ଖୋଲା ପ୍ରକଳ୍ପ। ଚିହ୍ନଟ tinyasr ରୁ ଆସିଛି, ସେ ମଧ୍ୟ ଖୋଲା।"
  },
  "si": {
   "lead": "Android සඳහා නොමිලේ ලැබෙන හඬ යතුරුපුවරුව. අන්තර්ජාලය නැතිව ක්‍රියා කරයි.",
@@ -2813,7 +3173,13 @@
   "s2": "සකසන්න",
   "s3": "කතා කරන්න",
   "b3": "පෙළ ක්ෂේත්‍රයක් තට්ටු කර, හඬ යතුරුපුවරුවට මාරු වී කතා කරන්න.",
-  "b2": "මයික්‍රෆෝනයට අවසර දෙන්න. භාෂාවක් බාගන්න. Voilà Speech ඔබේ යතුරුපුවරුව කරගන්න."
+  "b2": "මයික්‍රෆෝනයට අවසර දෙන්න. භාෂාවක් බාගන්න. Voilà Speech ඔබේ යතුරුපුවරුව කරගන්න.",
+  "q4": "මෙය ඇත්තටම අන්තර්ජාලය නැතිව ක්‍රියා කරනවාද?",
+  "a4": "ඔව්. ඔබ ඔබේ භාෂාව එක් වරක් පමණක් බාගන්නවා, 30 සිට 40 MB පමණ. ඉන්පසු සියල්ල නොබැඳිව ක්‍රියා කරයි.",
+  "q5": "මෙය Play Store හි තිබේද?",
+  "a5": "නැහැ. Zapstore වෙතින් හෝ සෘජුවම APK ලෙස GitHub වෙතින් ලබාගත හැකිය.",
+  "q6": "මෙය පිටුපස සිටින්නේ කවුද?",
+  "a6": "GPL-3.0 බලපත්‍රය යටතේ ඇති කුඩා විවෘත ව්‍යාපෘතියකි. හඳුනාගැනීම tinyasr වෙතින්, එයද විවෘතයි."
  },
  "ta": {
   "lead": "Android-க்கான இலவச குரல் கீபோர்டு. இணையம் இல்லாமல் இயங்கும்.",
@@ -2859,7 +3225,13 @@
   "s2": "அமையுங்கள்",
   "s3": "பேசுங்கள்",
   "b3": "உரைப் புலத்தைத் தட்டி, குரல் கீபோர்டுக்கு மாறிப் பேசுங்கள்.",
-  "b2": "மைக்ரோஃபோனை அனுமதிக்கவும். ஒரு மொழியைப் பதிவிறக்கவும். Voilà Speech ஐ உங்கள் கீபோர்டாக்குங்கள்."
+  "b2": "மைக்ரோஃபோனை அனுமதிக்கவும். ஒரு மொழியைப் பதிவிறக்கவும். Voilà Speech ஐ உங்கள் கீபோர்டாக்குங்கள்.",
+  "q4": "இது உண்மையிலேயே இணையம் இல்லாமல் இயங்குமா?",
+  "a4": "ஆம். உங்கள் மொழியை ஒருமுறை பதிவிறக்குகிறீர்கள், சுமார் 30 முதல் 40 MB. பிறகு அனைத்தும் ஆஃப்லைனில் இயங்கும்.",
+  "q5": "இது Play Store-இல் உள்ளதா?",
+  "a5": "இல்லை. Zapstore-இல் அல்லது நேரடியாக APK ஆக GitHub-இல் கிடைக்கும்.",
+  "q6": "இதன் பின்னால் யார்?",
+  "a6": "GPL-3.0 உரிமத்தில் உள்ள ஒரு சிறிய திறந்த திட்டம். அறிதல் tinyasr-இலிருந்து வருகிறது, அதுவும் திறந்தது."
  },
  "te": {
   "lead": "Android కోసం ఉచిత వాయిస్ కీబోర్డ్. ఇంటర్నెట్ లేకుండా పని చేస్తుంది.",
@@ -2905,7 +3277,13 @@
   "s2": "సెటప్ చేయండి",
   "s3": "మాట్లాడండి",
   "b3": "టెక్స్ట్ ఫీల్డ్‌ను నొక్కి, వాయిస్ కీబోర్డ్‌కు మారి మాట్లాడండి.",
-  "b2": "మైక్రోఫోన్‌ను అనుమతించండి. ఒక భాషను డౌన్‌లోడ్ చేయండి. Voilà Speech ని మీ కీబోర్డ్‌గా చేసుకోండి."
+  "b2": "మైక్రోఫోన్‌ను అనుమతించండి. ఒక భాషను డౌన్‌లోడ్ చేయండి. Voilà Speech ని మీ కీబోర్డ్‌గా చేసుకోండి.",
+  "q4": "ఇది నిజంగా ఇంటర్నెట్ లేకుండా పని చేస్తుందా?",
+  "a4": "అవును. మీ భాషను ఒక్కసారే డౌన్‌లోడ్ చేస్తారు, సుమారు 30 నుంచి 40 MB. తర్వాత అంతా ఆఫ్‌లైన్‌లో పని చేస్తుంది.",
+  "q5": "ఇది Play Storeలో ఉందా?",
+  "a5": "లేదు. Zapstoreలో లేదా నేరుగా APKగా GitHubలో దొరుకుతుంది.",
+  "q6": "దీని వెనుక ఎవరున్నారు?",
+  "a6": "GPL-3.0 లైసెన్స్‌తో ఉన్న ఒక చిన్న ఓపెన్ ప్రాజెక్ట్. గుర్తింపు tinyasr నుంచి వస్తుంది, అదీ ఓపెన్."
  },
  "kn": {
   "lead": "Android ಗಾಗಿ ಉಚಿತ ಧ್ವನಿ ಕೀಬೋರ್ಡ್. ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
@@ -2951,7 +3329,13 @@
   "s2": "ಹೊಂದಿಸಿ",
   "s3": "ಮಾತನಾಡಿ",
   "b3": "ಪಠ್ಯ ಕ್ಷೇತ್ರವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ಧ್ವನಿ ಕೀಬೋರ್ಡ್‌ಗೆ ಬದಲಿಸಿ ಮಾತನಾಡಿ.",
-  "b2": "ಮೈಕ್ರೊಫೋನ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ. ಒಂದು ಭಾಷೆಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. Voilà Speech ಅನ್ನು ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಮಾಡಿಕೊಳ್ಳಿ."
+  "b2": "ಮೈಕ್ರೊಫೋನ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ. ಒಂದು ಭಾಷೆಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. Voilà Speech ಅನ್ನು ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಮಾಡಿಕೊಳ್ಳಿ.",
+  "q4": "ಇದು ನಿಜವಾಗಿಯೂ ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆಯೇ?",
+  "a4": "ಹೌದು. ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಒಮ್ಮೆ ಮಾತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತೀರಿ, ಸುಮಾರು 30 ರಿಂದ 40 MB. ನಂತರ ಎಲ್ಲವೂ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+  "q5": "ಇದು Play Store ನಲ್ಲಿ ಇದೆಯೇ?",
+  "a5": "ಇಲ್ಲ. Zapstore ನಲ್ಲಿ ಅಥವಾ ನೇರವಾಗಿ APK ಆಗಿ GitHub ನಲ್ಲಿ ಸಿಗುತ್ತದೆ.",
+  "q6": "ಇದರ ಹಿಂದೆ ಯಾರಿದ್ದಾರೆ?",
+  "a6": "GPL-3.0 ಪರವಾನಗಿಯ ಒಂದು ಸಣ್ಣ ಮುಕ್ತ ಯೋಜನೆ. ಗುರುತಿಸುವಿಕೆ tinyasr ನಿಂದ ಬಂದಿದೆ, ಅದೂ ಮುಕ್ತವಾಗಿದೆ."
  },
  "ml": {
   "lead": "Android-നുള്ള സൗജന്യ വോയ്‌സ് കീബോർഡ്. ഇന്റർനെറ്റ് ഇല്ലാതെ പ്രവർത്തിക്കും.",
@@ -2997,6 +3381,12 @@
   "s2": "സജ്ജമാക്കൂ",
   "s3": "സംസാരിക്കൂ",
   "b3": "ഒരു ടെക്സ്റ്റ് ഫീൽഡിൽ ടാപ്പ് ചെയ്ത്, വോയ്‌സ് കീബോർഡിലേക്ക് മാറി സംസാരിക്കൂ.",
-  "b2": "മൈക്രോഫോൺ അനുവദിക്കുക. ഒരു ഭാഷ ഡൗൺലോഡ് ചെയ്യുക. Voilà Speech നിങ്ങളുടെ കീബോർഡാക്കുക."
+  "b2": "മൈക്രോഫോൺ അനുവദിക്കുക. ഒരു ഭാഷ ഡൗൺലോഡ് ചെയ്യുക. Voilà Speech നിങ്ങളുടെ കീബോർഡാക്കുക.",
+  "q4": "ഇത് ശരിക്കും ഇന്റർനെറ്റ് ഇല്ലാതെ പ്രവർത്തിക്കുമോ?",
+  "a4": "ഉവ്വ്. നിങ്ങളുടെ ഭാഷ ഒരിക്കൽ മാത്രം ഡൗൺലോഡ് ചെയ്താൽ മതി, ഏകദേശം 30 മുതൽ 40 MB വരെ. പിന്നീട് എല്ലാം ഓഫ്‌ലൈനിൽ പ്രവർത്തിക്കും.",
+  "q5": "ഇത് Play Store-ൽ ഉണ്ടോ?",
+  "a5": "ഇല്ല. Zapstore-ൽ അല്ലെങ്കിൽ നേരിട്ട് APK ആയി GitHub-ൽ ലഭിക്കും.",
+  "q6": "ഇതിന്റെ പിന്നിൽ ആരാണ്?",
+  "a6": "GPL-3.0 ലൈസൻസുള്ള ഒരു ചെറിയ തുറന്ന പ്രോജക്റ്റ്. തിരിച്ചറിയൽ tinyasr-ൽ നിന്നാണ്, അതും തുറന്നതാണ്."
  }
 }

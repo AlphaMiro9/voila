@@ -43,8 +43,10 @@ for (let y = 0; y < qr.size; y++) for (let x = 0; x < qr.size; x++) if (qr.get(y
 <section class="faq">
   <h2>{t.faq}</h2>
   <div>
-    <details><summary>{t.q1}</summary><p>{t.a1}</p></details>
-    <details><summary>{t.q2}</summary><p>{t.a2}</p></details>
-    <details><summary>{t.q3}</summary><p>{t.a3}</p></details>
+    {
+      [[t.q1, t.a1], [t.q4, t.a4], [t.q2, t.a2], [t.q3, t.a3], [t.q5, t.a5], [t.q6, t.a6]].map(([q, a]) => (
+        <details><summary>{q}</summary><p>{a}</p></details>
+      ))
+    }
   </div>
 </section>

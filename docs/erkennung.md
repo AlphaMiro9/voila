@@ -25,3 +25,12 @@ Der ganze Ablauf (laden, sprechen, Netz weg, weiter sprechen, offline neu öffne
 `node tests/demo.mjs <Ordner> de`. Dabei gehen nur Abrufe von GitHub hinaus, nie Ton.
 
 Noch nicht geprüft: ein echtes Mikrofon, Firefox, Safari.
+
+## Prüfung der ganzen Seite (14.12.2026)
+
+- Lighthouse mobil in Brave, örtlich gebaute Seite: Leistung 99 (deutsch) und 100 (englisch), Barrierefreiheit, Best
+  Practices und SEO je 100. Erstes Laden 265 KB. Das Sprachmodell kommt erst nach dem Antippen.
+- Demo mit vorgetäuschtem Mikrofon auf Deutsch und Englisch in Chromium, auch ohne Netz und mit absichtlich
+  abgebrochenem Download. Es wird nichts gesendet, nur geladen.
+- Angesehen in Chromium, in Firefox 162 (Computer) und in Brave auf einem SHIFTphone 8.
+- **Nicht geprüft:** Safari und iPhone. Das Diktieren in Firefox.

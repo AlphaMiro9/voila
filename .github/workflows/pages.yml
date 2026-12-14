@@ -1,0 +1,58 @@
+name: Website
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *" # picks up a new release of the app even for visitors without scripts
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: The recognition files are the ones from tinyasr
+        run: sha256sum --check SHA256SUMS
+        working-directory: public/engine
+      - run: npm run check
+      - run: npm run build
+      - run: npx playwright install --with-deps --only-shell chromium
+      - name: Test the built site
+        run: |
+          npm run preview -- --port 4322 &
+          timeout 30 sh -c 'until curl -sf http://localhost:4322/voila/ >/dev/null; do sleep 0.5; done'
+          npm test
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -10,15 +10,16 @@ const files = JSON.parse(readFileSync(`${dir}/index.json`, "utf8")).filter((f) =
 const maker = await chromium.launch();
 const tool = await maker.newPage();
 await tool.goto(url + "/icon.svg");
-const pcm = await tool.evaluate(async (list) => {
-  const all = [];
-  for (const u of list) {
+// one recording at a time: all of them in one answer are too much for the page
+const pcm = [];
+for (const f of files) {
+  const part = await tool.evaluate(async (u) => {
     const b = await new OfflineAudioContext(1, 48000, 48000).decodeAudioData(await (await fetch(u)).arrayBuffer());
-    for (const v of b.getChannelData(0)) all.push(v);
-    for (let i = 0; i < 48000; i++) all.push(0);
-  }
-  return all.map((v) => Math.round(Math.max(-1, Math.min(1, v)) * 32767));
-}, files.map((f) => `data:audio/any;base64,${readFileSync(`${dir}/${f}`).toString("base64")}`));
+    return Array.from(b.getChannelData(0), (v) => Math.round(Math.max(-1, Math.min(1, v)) * 32767));
+  }, `data:audio/any;base64,${readFileSync(`${dir}/${f}`).toString("base64")}`);
+  for (const v of part) pcm.push(v);
+  for (let i = 0; i < 48000; i++) pcm.push(0);
+}
 await maker.close();
 const head = Buffer.alloc(44);
 head.write("RIFF", 0); head.writeUInt32LE(36 + pcm.length * 2, 4); head.write("WAVEfmt ", 8); head.writeUInt32LE(16, 16);
@@ -40,6 +41,8 @@ const text = () => page.textContent("[data-text]");
 const status = () => page.textContent("[data-status]");
 const shot = (n) => out && page.screenshot({ path: `${out}/live-${lang}-${n}.png` });
 
+let broken = 0;
+await ctx.route(/raw\.githubusercontent\.com.*tzf/, (r) => (broken++ ? r.continue() : r.abort("connectionreset")));
 await page.goto(`${url}/${lang === "de" ? "de/" : ""}`);
 await page.waitForTimeout(2500);
 const before = wire.filter((w) => !w.u.startsWith(url));
@@ -50,6 +53,7 @@ await page.waitForTimeout(1200);
 await page.click("[data-orb]");
 await state("listening");
 console.log(`     listening ${((Date.now() - t) / 1000).toFixed(1)} s after the tap; isolated: ${await page.evaluate(() => crossOriginIsolated)}`);
+check(broken > 1, "a broken connection during the download is picked up again");
 await page.waitForTimeout(9000);
 const online = await text();
 console.log("     online: ", online, "|", await status());

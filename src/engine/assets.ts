@@ -50,20 +50,31 @@ async function remote(file: RemoteFile, signal: AbortSignal, onBytes: (n: number
     await cache?.delete(url);
   }
 
-  const res = await fetch(url, { signal, credentials: "omit", referrerPolicy: "no-referrer" });
-  if (!res.ok || !res.body) throw new Error(`${file.name}: ${res.status}`);
   const data = new Uint8Array(file.bytes);
-  let got = 0;
-  const reader = res.body.getReader();
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    if (got + value.length > file.bytes) throw new Error(`${file.name}: larger than expected`);
-    data.set(value, got);
-    got += value.length;
-    onBytes(value.length);
+  // a connection may break in the middle of 35 MB, above all on the move: start that file again, twice at most
+  for (let attempt = 1; ; attempt++) {
+    let got = 0;
+    try {
+      const res = await fetch(url, { signal, credentials: "omit", referrerPolicy: "no-referrer" });
+      if (!res.ok || !res.body) throw new Error(`${file.name}: ${res.status}`);
+      const reader = res.body.getReader();
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (got + value.length > file.bytes) throw new Error(`${file.name}: larger than expected`);
+        data.set(value, got);
+        got += value.length;
+        onBytes(value.length);
+      }
+      if (got !== file.bytes) throw new Error(`${file.name}: cut short`);
+      break;
+    } catch (e) {
+      if (signal.aborted || attempt === 3) throw e;
+      onBytes(-got);
+      await new Promise((r) => setTimeout(r, 800 * attempt));
+    }
   }
-  if (got !== file.bytes || (await gitBlobHash(data)) !== file.sha1) throw new Error(`${file.name}: checksum mismatch`);
+  if ((await gitBlobHash(data)) !== file.sha1) throw new Error(`${file.name}: checksum mismatch`);
   await cache?.put(url, new Response(data)).catch(() => {});
   return gunzip(data);
 }

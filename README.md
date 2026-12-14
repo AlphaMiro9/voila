@@ -1,4 +1,39 @@
 # Voilà Website
 
-Landingpage für [Voilà Speech](https://github.com/AlphaMiro9/Voila-Speech), die Offline-Spracherkennung für Android.
-In Arbeit; der Plan steht in [docs/plan.md](docs/plan.md).
+Landing page for [Voilà Speech](https://github.com/AlphaMiro9/Voila-Speech), the offline voice keyboard for Android, in
+German and English. Visitors can try the recognition with their own voice, right in the browser.
+
+Built with [Astro](https://astro.build) as plain static files. No cookies, no statistics, no third-party scripts or fonts.
+
+## Work on it
+
+```
+npm ci
+npm run dev        # http://localhost:4321/voila/ and /voila/de/, the bare recognition at /voila/lab/
+npm run check
+npm run build
+npm run preview -- --port 4322
+npm test           # against the preview; needs: npx playwright install chromium
+```
+
+| To change | Edit |
+| --- | --- |
+| Words | `src/i18n/de.json`, `src/i18n/en.json` |
+| Sections and their order | `src/components/`, `Landing.astro` |
+| The look | `src/styles.css` |
+| Recognition in the browser | `src/engine/` |
+| App pictures | `src/assets/shots/` (real captures) |
+| Language wall | `src/data/languages.json` (from the app's store texts) |
+| Fonts, share pictures | `tools/font.py`, `tools/og.mjs` |
+
+Version, size and checksum of the app come from its latest GitHub release: at build time, once a day through the
+workflow, and in the visitor's browser. `src/data/release.json` is the fallback.
+
+More tests, run by hand: `tests/demo.mjs` (the whole demo with a pretended microphone, also offline),
+`tests/bench.mjs` (speed), `tests/shots.mjs` and `tests/sections.mjs` (pictures). Plan and measurements, in German:
+[docs/plan.md](docs/plan.md), [docs/erkennung.md](docs/erkennung.md).
+
+## License
+
+GPL-3.0, see [LICENSE](LICENSE). The recognition is [tinyasr](https://github.com/dkaraush/tinyasr) (GPL-3.0), the font
+[Google Sans Flex](src/assets/GoogleSansFlex-OFL.txt) (OFL). The Zapstore badge belongs to Zapstore.

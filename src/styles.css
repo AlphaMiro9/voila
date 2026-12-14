@@ -1017,3 +1017,32 @@ footer a {
     opacity: 1;
   }
 }
+
+/* Nothing moves: then all languages stand there at once, instead of most of them out of reach. */
+html:not(.js) .row {
+  width: auto;
+}
+html:not(.js) .wall ul {
+  flex-wrap: wrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .row {
+    width: auto;
+  }
+  .wall ul {
+    flex-wrap: wrap;
+  }
+  .wall ul[aria-hidden] {
+    display: none;
+  }
+}
+
+/* Without scripts nobody can be listened to: no button that does nothing. */
+html:not(.js) .stage,
+html:not(.js) .tip,
+html:not(.js) .hero .hint {
+  display: none;
+}
+html:not(.js) .try {
+  pointer-events: none;
+}

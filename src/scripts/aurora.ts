@@ -71,7 +71,13 @@ export class Aurora {
   private frame = 0;
 
   constructor(private canvas: HTMLCanvasElement) {
-    this.gl = canvas.getContext("webgl", { alpha: false, antialias: false, powerPreference: "low-power" });
+    // without a graphics chip the lights would slow the whole page down: then the still picture stays
+    this.gl = canvas.getContext("webgl", {
+      alpha: false,
+      antialias: false,
+      powerPreference: "low-power",
+      failIfMajorPerformanceCaveat: !new URLSearchParams(location.search).has("lights"),
+    });
     const gl = this.gl;
     if (!gl) return;
     const program = gl.createProgram()!;

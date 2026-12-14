@@ -11,7 +11,7 @@ for (const [w, h] of [[360, 740], [390, 844], [768, 1024], [1440, 900], [1920, 1
     const page = await ctx.newPage();
     page.on("pageerror", (e) => console.log(w, lang, "page error:", e.message));
     page.on("console", (m) => ["error", "warning"].includes(m.type()) && console.log(w, lang, m.text().slice(0, 200)));
-    await page.goto(`${url}/${lang === "de" ? "de/" : ""}`);
+    await page.goto(`${url}/${lang === "de" ? "de/" : ""}?lights`);
     if (what === "idle") {
       await page.waitForTimeout(3200);
       await page.screenshot({ path: `${out}/${w}-${lang}-hero.png` });

@@ -10,7 +10,7 @@ for (const w of widths.split(",").map(Number))
     const ctx = await browser.newContext({ viewport: { width: w, height: high[w] }, locale: lang, hasTouch: w < 700, isMobile: w < 700 });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => console.log(w, lang, "page error:", e.message));
-    await page.goto(`${url}/${lang === "de" ? "de/" : ""}?lights`);
+    await page.goto(`${url}/${lang === "en" ? "" : lang + "/"}?lights`);
     const n = await page.evaluate(() => {
       const top = document.querySelector(".phone").getBoundingClientRect().top + scrollY;
       return Math.ceil((document.documentElement.scrollHeight - top) / (innerHeight * 0.9));

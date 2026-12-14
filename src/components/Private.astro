@@ -16,10 +16,17 @@ const lines = ["M596 120 H738", "M596 160 H702", "M596 200 H728", "M596 240 H650
 
 <section class="private">
   <h2>{t.private.title}</h2>
-  <svg viewBox="0 0 800 400" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-    <rect class="case" x="560" y="6" width="214" height="388" rx="40" />
-    <path class="wave" pathLength="1" d={wave} />
-    {lines.map((d, i) => <path class="line" pathLength="1" style={`--i:${i}`} d={d} />)}
-  </svg>
-  <p>{t.private.body} <a href="https://github.com/AlphaMiro9/Voila-Speech">{t.source}</a></p>
+  <div class="way">
+    <svg viewBox="-4 0 780 400" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <rect class="case" x="560" y="6" width="214" height="388" rx="40" />
+      <path class="wave" pathLength="1" d={wave} />
+      {lines.map((d, i) => <path class="line" pathLength="1" style={`--i:${i}`} d={d} />)}
+    </svg>
+    <p>{t.edge}</p>
+  </div>
+  <div class="points">
+    <div><h3>{t.private.body}</h3><p>{t.cloud}</p></div>
+    <div><h3>{t.mic}</h3><p>{t.net}</p></div>
+    <div><h3>{t.trust}</h3><p>{t.open} <a href="https://github.com/AlphaMiro9/Voila-Speech">{t.look}</a></p></div>
+  </div>
 </section>

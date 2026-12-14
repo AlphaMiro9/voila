@@ -18,9 +18,9 @@ for (let y = 0; y < qr.size; y++) for (let x = 0; x < qr.size; x++) if (qr.get(y
 <section class="setup" id="install">
   <h2>{t.setup}</h2>
   <ol>
-    <li><h3>{t.app.onb_mic_title}</h3></li>
-    <li><h3>{t.app.onb_lang_title}</h3></li>
-    <li><h3>{t.app.onb_kb_title}</h3></li>
+    <li><h3>{t.s1}</h3><p>{t.b1}</p></li>
+    <li><h3>{t.s2}</h3><p>{t.b2}</p></li>
+    <li><h3>{t.s3}</h3><p>{t.b3}</p></li>
   </ol>
   <div class="get">
     <Downloads t={t} />
@@ -29,6 +29,16 @@ for (let y = 0; y < qr.size; y++) for (let x = 0; x < qr.size; x++) if (qr.get(y
       <p>{t.qr}</p>
     </div>
   </div>
+  <details>
+    <summary>{t.check}</summary>
+    <p>{t.install}</p>
+    <dl dir="ltr">
+      <dt>SHA-256, APK <span data-version>{release.version}</span></dt>
+      <dd data-sha>{release.sha256}</dd>
+      <dt>SHA-256, signing key</dt>
+      <dd>{KEY}</dd>
+    </dl>
+  </details>
 </section>
 <section class="faq">
   <h2>{t.faq}</h2>
@@ -36,15 +46,5 @@ for (let y = 0; y < qr.size; y++) for (let x = 0; x < qr.size; x++) if (qr.get(y
     <details><summary>{t.q1}</summary><p>{t.a1}</p></details>
     <details><summary>{t.q2}</summary><p>{t.a2}</p></details>
     <details><summary>{t.q3}</summary><p>{t.a3}</p></details>
-    <details>
-      <summary>{t.check}</summary>
-      <p>{t.install}</p>
-      <dl dir="ltr">
-        <dt>SHA-256, APK <span data-version>{release.version}</span></dt>
-        <dd data-sha>{release.sha256}</dd>
-        <dt>SHA-256, signing key</dt>
-        <dd>{KEY}</dd>
-      </dl>
-    </details>
   </div>
 </section>

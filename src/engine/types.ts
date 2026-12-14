@@ -1,4 +1,7 @@
-export type Lang = "de" | "en";
+import models from "../data/models.json";
+
+/** A language the recognition knows, e.g. "de". */
+export type Lang = keyof typeof models.languages;
 
 export interface Word {
   text: string;
@@ -17,7 +20,7 @@ export type EngineEvent =
 
 export type ToWorker =
   | { type: "init"; wasm: ArrayBuffer; model: ArrayBuffer; vad: ArrayBuffer; threads: number }
-  | { type: "start"; lang: Lang; saveCpu: boolean }
+  | { type: "start"; lang: string; saveCpu: boolean }
   | { type: "audio"; samples: Float32Array }
   | { type: "stop" };
 

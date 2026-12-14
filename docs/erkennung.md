@@ -9,6 +9,14 @@ Stand 14.12.2026, Chromium (Playwright, headless) auf einem Intel i7-1355U, mit 
 | 4 Kerne, Deutsch | 49 bis 58 % | 1,0 s |
 | 1 Kern, Chromium auf 50 % eines Kerns gebremst | 73 bis 145 % | 3,5 s |
 
+Auf dem SHIFTphone 8 (Android, Brave Beta, gleiche Aufnahmen in Sprechtempo, Laborseite ohne Nordlicht):
+
+| Einstellung | Rechenzeit je Sekunde Ton | Längster Schritt | Größter Rückstand |
+| --- | --- | --- | --- |
+| 1 Kern, sparsam | 54 bis 80 % | 3,3 s | 1,4 s |
+| 4 Kerne, sparsam (so läuft die Seite) | 42 bis 58 % | 0,9 s | 0,6 s |
+| 4 Kerne, voll | 53 bis 80 % | 0,9 s | 0,7 s |
+
 Unter 100 % hält die Erkennung mit. Ein deutlich langsameres Gerät schafft es mit einem Kern also nicht sicher. Darum
 schaltet der Service Worker beim ersten Start der Demo mehrere Kerne frei (die Seite lädt dafür einmal neu), und auf
 Telefonen läuft die sparsamere Einstellung von tinyasr.
@@ -16,4 +24,4 @@ Telefonen läuft die sparsamere Einstellung von tinyasr.
 Der ganze Ablauf (laden, sprechen, Netz weg, weiter sprechen, offline neu öffnen) läuft in beiden Sprachen:
 `node tests/demo.mjs <Ordner> de`. Dabei gehen nur Abrufe von GitHub hinaus, nie Ton.
 
-Noch nicht geprüft: ein echtes Telefon, Firefox, Safari, ein echtes Mikrofon.
+Noch nicht geprüft: ein echtes Mikrofon, Firefox, Safari.

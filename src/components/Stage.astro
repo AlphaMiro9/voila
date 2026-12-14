@@ -1,42 +1,44 @@
 ---
-import type { Copy } from "../i18n";
+import { codes, ownName, tagOf, type Copy } from "../i18n";
+import models from "../data/models.json";
 import Downloads from "./Downloads.astro";
 import Orb from "./Orb.astro";
 interface Props {
   t: Copy;
 }
 const { t } = Astro.props;
-const s = t.stage;
+const a = t.app;
+const texts = {
+  start: a.start_listening, stop: a.done, cancel: a.cancel, loading: a.downloading, preparing: a.installing, listening: a.speak_now,
+  consent: a.onb_lang_body, stored: a.downloaded, denied: a.status_no_permission, failed: a.status_error, watch: t.watch,
+  dare: t.dare, offline: t.offline, slow: t.slow, demo: t.demo, result: t.result, nothing: t.nothing, unsupported: t.unsupported,
+  sample: t.sample,
+};
+const spoken = Object.keys(models.languages)
+  .map((code) => ({ code, name: ownName(code) }))
+  .sort((x, y) => x.name.localeCompare(y.name, "en"));
 ---
 
 <section class="stage" id="stage" data-state="idle" data-sw={`${import.meta.env.BASE_URL}/sw.js`}>
-  <div class="words">
-    <h2 data-on="idle loading">{s.title.split(/(?<=\.) /).map((sentence) => <span>{sentence} </span>)}</h2>
-    <div class="page" data-page data-on="listening demo result" hidden><p data-text></p></div>
-  </div>
-
+  <h2 data-title>{t.stage.split("|").map((sentence) => <span>{sentence} </span>)}</h2>
+  <div class="page" data-page hidden><p data-text></p></div>
   <p class="status" data-status role="status"></p>
 
   <button class="talk" type="button" data-orb>
     <Orb />
-    <span data-label>{s.start}</span>
+    <span data-label>{a.start_listening}</span>
   </button>
 
   <div class="foot">
-    <div data-on="idle" class="ask">
-      <p data-note>{s.consent.replace("{size}", "35")}</p>
-      <div class="choices">
-        <fieldset>
-          <legend>{s.speakIn}</legend>
-          <label><input type="radio" name="speak" value="de" checked={t.lang === "de"} /><span>Deutsch</span></label>
-          <label><input type="radio" name="speak" value="en" checked={t.lang === "en"} /><span>English</span></label>
-        </fieldset>
-        <button type="button" class="quiet" data-watch>{s.watch}</button>
-      </div>
+    <div class="ask" data-ask>
+      <select data-speak aria-label={a.languages}>
+        {spoken.map((l) => <option value={l.code} lang={tagOf(l.code)} selected={l.code === t.code}>{l.name}</option>)}
+      </select>
+      <p data-note>{a.onb_lang_body.replace("%1$s", "35")}</p>
     </div>
-    <div data-on="result" hidden><Downloads t={t} /></div>
+    <button type="button" class="quiet" data-watch hidden>{t.watch}</button>
+    <div data-get hidden><Downloads t={t} /></div>
   </div>
 
-  <script type="application/json" id="stage-texts" is:inline set:html={JSON.stringify(s)} />
-  <script type="application/json" id="stage-script" is:inline set:html={JSON.stringify(t.script)} />
+  <script type="application/json" id="stage-texts" is:inline set:html={JSON.stringify(texts).replaceAll("<", "\\u003c")} />
 </section>

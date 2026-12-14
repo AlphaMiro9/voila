@@ -1,5 +1,5 @@
 ---
-import type { Copy } from "../i18n";
+import { codes, copy, home, ownName, type Copy } from "../i18n";
 import { LATEST } from "../lib/release";
 import font from "../assets/voila-flex.woff2?url";
 import "../styles.css";
@@ -8,20 +8,19 @@ interface Props {
   t: Copy;
   title: string;
   description: string;
-  /** This page in both languages, relative to the base. */
-  paths: { en: string; de: string };
-  /** Sends a first-time visitor to the German page if the browser speaks German. */
+  /** Where this page is in a language. */
+  path: (code: string) => string;
+  /** Sends a first-time visitor to the page in the browser's language. */
   detect?: boolean;
 }
-const { t, title, description, paths, detect } = Astro.props;
+const { t, title, description, path, detect } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const home = { en: `${base}/${paths.en}`, de: `${base}/${paths.de}` };
-const start = t.lang === "de" ? `${base}/de/` : `${base}/`;
 const url = (p: string) => new URL(p, Astro.site).href;
+const names = codes.map((code) => ({ code, name: ownName(code) })).sort((a, b) => a.name.localeCompare(b.name, "en"));
 ---
 
 <!doctype html>
-<html lang={t.lang}>
+<html lang={t.tag} dir={t.dir} class:list={{ latin: t.latin }}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -29,26 +28,31 @@ const url = (p: string) => new URL(p, Astro.site).href;
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0d0706" />
     <meta name="referrer" content="no-referrer" />
-    <link rel="canonical" href={url(home[t.lang as "de" | "en"])} />
-    <link rel="alternate" hreflang="en" href={url(home.en)} />
-    <link rel="alternate" hreflang="de" href={url(home.de)} />
-    <link rel="alternate" hreflang="x-default" href={url(home.en)} />
+    <link rel="canonical" href={url(path(t.code))} />
+    {codes.map((c) => <link rel="alternate" hreflang={c === "yue" ? "zh-HK" : copy[c].tag} href={url(path(c))} />)}
+    <link rel="alternate" hreflang="x-default" href={url(path("en"))} />
     <link rel="icon" type="image/svg+xml" href={`${base}/icon.svg`} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={url(home[t.lang as "de" | "en"])} />
-    <meta property="og:image" content={url(`${base}/og-${t.lang}.jpg`)} />
+    <meta property="og:url" content={url(path(t.code))} />
+    <meta property="og:image" content={url(`${base}/og/${t.code}.jpg`)} />
     <meta name="twitter:card" content="summary_large_image" />
     <script is:inline>document.documentElement.classList.add("js");</script>
-    <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    {t.latin && <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />}
     {
-      detect && t.lang === "en" && (
-        <script is:inline define:vars={{ de: home.de }}>
-          // first visit: the browser's language; afterwards the visitor's own choice
+      detect && t.code === "en" && (
+        <script is:inline define:vars={{ codes, home: home("en") }}>
+          // first visit: the browser's languages; afterwards the visitor's own choice
           try {
-            const own = localStorage.getItem("voila-lang");
-            if (own === "de" || (!own && /^de\b/i.test(navigator.language))) location.replace(de + location.hash);
+            const other = { iw: "he", in: "id", nb: "no", nn: "no", cmn: "zh" };
+            const known = (tag) => {
+              if (/^zh-(hk|mo|hant-(hk|mo))/i.test(tag)) return "yue";
+              const c = tag.toLowerCase().split("-")[0];
+              return [other[c] ?? c].find((x) => codes.includes(x));
+            };
+            const to = localStorage.getItem("voila-lang") || navigator.languages.map(known).find(Boolean);
+            if (to && to !== "en" && codes.includes(to)) location.replace(`${home}${to}/${location.hash}`);
           } catch {}
         </script>
       )
@@ -57,22 +61,31 @@ const url = (p: string) => new URL(p, Astro.site).href;
   <body data-latest={LATEST}>
     <div class="sky" aria-hidden="true"><canvas></canvas></div>
     <header>
-      <a class="name" href={start}><img src={`${base}/icon.svg`} width="36" height="36" alt="" />Voilà Speech</a>
-      <nav aria-label={t.switchLabel}>
-        <a href={home.de} hreflang="de" lang="de" data-lang="de" aria-current={t.lang === "de" ? "page" : undefined}>Deutsch</a>
-        <a href={home.en} hreflang="en" lang="en" data-lang="en" aria-current={t.lang === "en" ? "page" : undefined}>English</a>
-      </nav>
+      <a class="name" href={home(t.code)}><img src={`${base}/icon.svg`} width="36" height="36" alt="" />Voilà Speech</a>
+      <label class="pick">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c5 5.500 5 12.500 0 18M12 3c-5 5.500-5 12.500 0 18" /></svg>
+        <select data-site aria-label={t.app.languages} autocomplete="off">
+          {names.map((l) => <option value={l.code} data-to={path(l.code)} selected={l.code === t.code}>{l.name}</option>)}
+        </select>
+      </label>
     </header>
     <main><slot /></main>
     <Foot t={t} />
     <script is:inline>
       // remembers the language a visitor picks for this site
-      for (const a of document.querySelectorAll("a[data-lang]"))
-        a.addEventListener("click", () => {
-          try {
-            localStorage.setItem("voila-lang", a.dataset.lang);
-          } catch {}
-        });
+      const keep = (code) => {
+        try {
+          localStorage.setItem("voila-lang", code);
+        } catch {}
+      };
+      document.querySelector("[data-site]").addEventListener("change", (ev) => {
+        keep(ev.target.value);
+        location.href = ev.target.selectedOptions[0].dataset.to;
+      });
+      document.addEventListener("click", (ev) => {
+        const a = ev.target.closest("a[data-lang]");
+        if (a) keep(a.dataset.lang);
+      });
     </script>
   </body>
 </html>

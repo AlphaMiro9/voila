@@ -1,16 +1,17 @@
 ---
-import type { Copy } from "../i18n";
+import { privacy, type Copy } from "../i18n";
 import Site from "../layouts/Site.astro";
 interface Props {
   t: Copy;
 }
 const { t } = Astro.props;
-const p = t.privacy;
 ---
 
-<Site t={t} title={`${p.title}: Voilà Speech`} description={p.description} paths={{ en: "privacy/", de: "de/datenschutz/" }}>
+<Site t={t} title={`${t.privacy}: Voilà Speech`} description={t.p1} path={privacy}>
   <article class="plain">
-    <h1>{p.title}</h1>
-    {p.parts.map(([h, body]) => <><h2>{h}</h2><p>{body}</p></>)}
+    <h1>{t.privacy}</h1>
+    <p>{t.p1}</p>
+    <p>{t.p2}</p>
+    <p>{t.p3}</p>
   </article>
 </Site>

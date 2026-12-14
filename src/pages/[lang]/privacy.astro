@@ -1,0 +1,8 @@
+---
+import { codes, copy } from "../../i18n";
+import Privacy from "../../components/Privacy.astro";
+// English and German keep their first addresses
+export const getStaticPaths = () => codes.filter((c) => c !== "en" && c !== "de").map((lang) => ({ params: { lang }, props: { t: copy[lang] } }));
+---
+
+<Privacy t={Astro.props.t} />

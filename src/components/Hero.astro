@@ -1,28 +1,50 @@
 ---
-import type { Copy } from "../i18n";
+import { marked, type Copy } from "../i18n";
 import Downloads from "./Downloads.astro";
 import Orb from "./Orb.astro";
 interface Props {
   t: Copy;
 }
 const { t } = Astro.props;
-// spoken: every letter in the weight of a voice that rises and falls; written: one even hand
+// spoken: every letter in the weight of a voice that rises and falls; written: one even hand.
+// Only Latin letters may be set one by one; others change their shape next to each other.
 const spoken = [...t.speak];
 const weight = (i: number) => Math.round(200 + 800 * Math.sin((Math.PI * (i + 0.9)) / (spoken.length + 0.7)) ** 1.5);
+const plain = t.write.replaceAll("*", "");
 ---
 
 <section class="hero">
-  <h1>
-    <span class="sr">{t.speak} {t.write}</span>
-    <span class="speak" aria-hidden="true">{spoken.map((c, i) => <i style={`--w:${weight(i)};--i:${i}`}>{c}</i>)}</span>
-    <span class="write" aria-hidden="true">{[...t.write].map((c, i) => <i style={`--i:${i}`}>{c}</i>)}<b class="caret"></b></span>
+  <h1 aria-label={`${t.speak} ${plain}`}>
+    <span class="speak" aria-hidden="true">{t.latin ? spoken.map((c, i) => <i style={`--w:${weight(i)};--i:${i}`}>{c}</i>) : t.speak}</span>
+    <span class="write" aria-hidden="true">{t.latin ? [...plain].map((c, i) => <i style={`--i:${i}`}>{c}</i>) : marked(t.write).map((p, i) => (i % 2 ? <b>{p}</b> : p))}<b class="caret"></b></span>
   </h1>
-  <a class="try" href="#stage" data-try aria-label={t.tryOrb}>
-    <Orb />
-    <span class="hint">{t.tryHint}</span>
-  </a>
+  <a class="try" href="#stage" data-try aria-label={t.try}><Orb /></a>
   <div class="pitch">
     <p>{t.lead}</p>
     <Downloads t={t} />
   </div>
+  <script is:inline>
+    // the headline is as large as its language allows
+    (() => {
+      const hero = document.querySelector(".hero");
+      // measured on a still copy: the real one is being spoken and typed
+      const copy = hero.querySelector("h1").cloneNode(true);
+      copy.className = "copy";
+      copy.ariaHidden = "true";
+      copy.removeAttribute("aria-label");
+      const lines = [...copy.children];
+      const fit = () => {
+        hero.append(copy);
+        const room = hero.clientWidth - 2 * parseFloat(getComputedStyle(hero).paddingInlineStart);
+        const beside = getComputedStyle(hero).display === "grid" ? 170 : 0; // the microphone, in the same unit
+        const [a, b] = lines.map((l) => l.getBoundingClientRect().width);
+        copy.remove();
+        hero.style.setProperty("--size", `${(98 * room) / Math.max(a, b + beside)}px`);
+      };
+      fit();
+      document.fonts?.ready.then(fit);
+      let width = innerWidth;
+      addEventListener("resize", () => innerWidth !== width && ((width = innerWidth), fit()));
+    })();
+  </script>
 </section>

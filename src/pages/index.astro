@@ -1,12 +1,6 @@
 ---
 import { copy } from "../i18n";
-import Site from "../layouts/Site.astro";
-import Hero from "../components/Hero.astro";
-import Stage from "../components/Stage.astro";
-const t = copy.en;
+import Landing from "../components/Landing.astro";
 ---
 
-<Site t={t}>
-  <Hero t={t} />
-  <Stage t={t} />
-</Site>
+<Landing t={copy.en} />

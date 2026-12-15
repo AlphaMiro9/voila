@@ -57,7 +57,8 @@
   "like": "Like it?",
   "help": "Voilà costs nothing. A coffee helps keep it going.",
   "free": "Free software under GPL-3.0",
-  "site": "Source of this page"
+  "site": "Source of this page",
+  "search": "Offline voice keyboard for Android, free"
  },
  "de": {
   "speak": "Du sprichst.",
@@ -119,7 +120,8 @@
   "like": "Gefällt’s dir?",
   "help": "Voilà kostet nichts. Ein Kaffee hilft, dass es weitergeht.",
   "free": "Freie Software unter GPL-3.0",
-  "site": "Quellcode dieser Seite"
+  "site": "Quellcode dieser Seite",
+  "search": "Offline-Sprachtastatur für Android, kostenlos"
  },
  "fr": {
   "lead": "Le clavier vocal gratuit pour Android. Fonctionne sans Internet.",

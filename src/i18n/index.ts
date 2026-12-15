@@ -43,3 +43,11 @@ export function ownName(code: string): string {
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 export const home = (code: string) => (code === "en" ? `${base}/` : `${base}/${code}/`);
 export const privacy = (code: string) => (code === "de" ? `${base}/de/datenschutz/` : `${home(code)}privacy/`);
+
+/** For search results: the name and what it is, in the words people look for, e.g. "The free voice keyboard for Android"
+ *  (the first sentence of the page, unless `search` says it better). */
+export function searchTitle(t: Copy): string {
+  const first = /^(th|lo)$/.test(t.code) ? t.lead.split(/(?<=Android) /)[0] : t.lead.split(/(?:[.](?=\s)|[。।۔։။។])/)[0];
+  return `Voilà Speech: ${t.search ?? first}`;
+}
+export const searchText = (t: Copy) => [t.lead, t.private.body, t.languages.title].join(" ");

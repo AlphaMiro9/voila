@@ -30,6 +30,8 @@ const names = codes.map((code) => ({ code, name: ownName(code) })).sort((a, b) =
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0d0706" />
     <meta name="referrer" content="no-referrer" />
+    {/* Google Search Console checks here that the site is ours; it looks again from time to time, so this stays */}
+    {path(t.code) === home("en") && <meta name="google-site-verification" content="RIV3Gmk2Une7h9LrBacCQJ598J0CznwKwqHjb3_uffc" />}
     <link rel="canonical" href={url(path(t.code))} />
     {codes.map((c) => <link rel="alternate" hreflang={c === "yue" ? "zh-HK" : copy[c].tag} href={url(path(c))} />)}
     <link rel="alternate" hreflang="x-default" href={url(path("en"))} />

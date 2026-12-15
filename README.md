@@ -1,5 +1,7 @@
 # Voilà Website
 
+[<img src="docs/website.svg" alt="Voilà Speech: try it right in your browser" height="76">](https://alphamiro9.github.io/voila/)
+
 Landing page for [Voilà Speech](https://github.com/AlphaMiro9/Voila-Speech), the offline voice keyboard for Android, in
 65 languages. Visitors can try the recognition with their own voice in 74 languages, right in the browser.
 
@@ -24,6 +26,7 @@ npm test           # against the preview; needs: npx playwright install chromium
 | The look | `src/styles.css` |
 | Recognition in the browser | `src/engine/` |
 | App pictures | `src/assets/shots/` (real captures) |
+| The buttons to the site in README files | `tools/button.py` |
 | Fonts (again after new words), share pictures | `tools/font.py`, `tools/og.mjs` |
 
 Version, size and checksum of the app come from its latest GitHub release: at build time, once a day through the

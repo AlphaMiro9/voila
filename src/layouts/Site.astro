@@ -8,12 +8,14 @@ interface Props {
   t: Copy;
   title: string;
   description: string;
+  /** The line shown when the page is shared, instead of the title for search results. */
+  share?: string;
   /** Where this page is in a language. */
   path: (code: string) => string;
   /** Sends a first-time visitor to the page in the browser's language. */
   detect?: boolean;
 }
-const { t, title, description, path, detect } = Astro.props;
+const { t, title, description, share, path, detect } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const url = (p: string) => new URL(p, Astro.site).href;
 const names = codes.map((code) => ({ code, name: ownName(code) })).sort((a, b) => a.name.localeCompare(b.name, "en"));
@@ -33,7 +35,7 @@ const names = codes.map((code) => ({ code, name: ownName(code) })).sort((a, b) =
     <link rel="alternate" hreflang="x-default" href={url(path("en"))} />
     <link rel="icon" type="image/svg+xml" href={`${base}/icon.svg`} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={share ? `Voilà Speech: ${share}` : title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url(path(t.code))} />
     <meta property="og:image" content={url(`${base}/og/${t.code}.jpg`)} />

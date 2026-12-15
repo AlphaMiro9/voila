@@ -1,5 +1,6 @@
 ---
-import { home, type Copy } from "../i18n";
+import { home, searchText, searchTitle, type Copy } from "../i18n";
+import { latestRelease } from "../lib/release";
 import Site from "../layouts/Site.astro";
 import Downloads from "./Downloads.astro";
 import Hero from "./Hero.astro";
@@ -13,9 +14,30 @@ interface Props {
   t: Copy;
 }
 const { t } = Astro.props;
+const release = await latestRelease();
+const here = new URL(home(t.code), Astro.site).href;
+// what the app is, for search engines; no ratings, there are none
+const facts = {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  name: "Voilà Speech",
+  description: searchText(t),
+  url: here,
+  inLanguage: t.tag,
+  operatingSystem: "Android 10+",
+  applicationCategory: "UtilitiesApplication",
+  softwareVersion: release.version,
+  downloadUrl: release.url,
+  license: "https://www.gnu.org/licenses/gpl-3.0.html",
+  isAccessibleForFree: true,
+  offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" },
+  image: new URL(`${import.meta.env.BASE_URL.replace(/\/$/, "")}/og/${t.code}.jpg`, Astro.site).href,
+  sameAs: ["https://github.com/AlphaMiro9/Voila-Speech", "https://zapstore.dev/apps/app.voilaspeech"],
+};
 ---
 
-<Site t={t} title={`Voilà Speech: ${t.speak} ${t.write.replaceAll("*", "")}`} description={t.lead} path={home} detect>
+<Site t={t} title={searchTitle(t)} description={searchText(t)} share={`${t.speak} ${t.write.replaceAll("*", "")}`} path={home} detect>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(facts).replaceAll("<", "\\u003c")} />
   <Hero t={t} />
   <Stage t={t} />
   <Phone t={t} />

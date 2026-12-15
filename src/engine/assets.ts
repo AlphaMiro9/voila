@@ -1,9 +1,9 @@
 // What the recognition needs, pinned byte by byte. The models come from GitHub (tinyasr, GPL-3.0) at a fixed commit and
 // are checked against their git blob hash, as the app does; the WebAssembly files are served by this site.
+import models from "../data/models.json";
 import type { Lang } from "./types";
 
-const COMMIT = "25cfa0b2a486b4f72b5fd59fdd8c86367a8870b6";
-const MODELS = `https://raw.githubusercontent.com/dkaraush/tinyasr/${COMMIT}/models/`;
+const MODELS = `https://raw.githubusercontent.com/dkaraush/tinyasr/${models.commit}/models/`;
 const CACHE = "voila-models-v1";
 
 interface RemoteFile {
@@ -13,13 +13,12 @@ interface RemoteFile {
 }
 
 const VAD: RemoteFile = { name: "silero_vad.onnx.gz", bytes: 1_936_861, sha1: "a7c248644718ed29544de783889463a292995045" };
-const MODEL: Record<Lang, RemoteFile> = {
-  de: { name: "fr-de.tzf.gz", bytes: 32_274_593, sha1: "12ade73014b8d33d2b7b12fa23b8e8fd5e9180e0" },
-  en: { name: "en-es-it-pt.tzf.gz", bytes: 32_201_841, sha1: "fa7fd4dd5521159511303a93b307cef17dfbd7b7" },
-};
+const packs: Record<string, Omit<RemoteFile, "name">> = models.packs;
+/** Most packs hold several related languages. */
+const model = (lang: Lang): RemoteFile => ({ name: `${models.languages[lang]}.tzf.gz`, ...packs[models.languages[lang]] });
 
 /** The whole download for one language, as shown to the visitor before it starts. */
-export const downloadBytes = (lang: Lang) => MODEL[lang].bytes + VAD.bytes + 753_167;
+export const downloadBytes = (lang: Lang) => model(lang).bytes + VAD.bytes + 753_167;
 
 async function gitBlobHash(data: Uint8Array): Promise<string> {
   const head = new TextEncoder().encode(`blob ${data.length}\0`);
@@ -82,7 +81,7 @@ async function remote(file: RemoteFile, signal: AbortSignal, onBytes: (n: number
 export async function isStored(lang: Lang): Promise<boolean> {
   if (!("caches" in self)) return false;
   const cache = await openCache();
-  return !!(await cache?.match(MODELS + MODEL[lang].name).catch(() => undefined));
+  return !!(await cache?.match(MODELS + model(lang).name).catch(() => undefined));
 }
 
 async function wasm(threads: number, signal: AbortSignal): Promise<ArrayBuffer> {
@@ -101,10 +100,10 @@ export async function fetchAll(lang: Lang, threads: number, signal: AbortSignal,
   const total = downloadBytes(lang);
   let got = 0;
   const add = (n: number) => onProgress(Math.min(1, (got += n) / total));
-  const [engine, vad, model] = await Promise.all([
+  const [engine, vad, words] = await Promise.all([
     wasm(threads, signal).then((b) => (add(b.byteLength), b)),
     remote(VAD, signal, add),
-    remote(MODEL[lang], signal, add),
+    remote(model(lang), signal, add),
   ]);
-  return { wasm: engine, vad, model };
+  return { wasm: engine, vad, model: words };
 }

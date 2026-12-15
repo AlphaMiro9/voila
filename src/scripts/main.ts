@@ -39,13 +39,10 @@ async function refresh() {
   const release = readRelease(await (await fetch(document.body.dataset.latest!, { credentials: "omit" })).json());
   if (!release) return;
   document.querySelector("[data-sha]")!.textContent = release.sha256;
-  const sum = document.querySelector<HTMLElement>("[data-sum]")!;
-  sum.textContent = sum.dataset.sum!.replace("{version}", release.version);
+  document.querySelector("[data-version]")!.textContent = release.version;
   for (const a of document.querySelectorAll<HTMLAnchorElement>("[data-apk]")) {
     a.href = release.url;
-    a.querySelector("small")!.textContent = a.dataset.meta!
-      .replace("{version}", release.version)
-      .replace("{size}", megabytes(release.bytes, lang));
+    a.querySelector("small")!.textContent = `v${release.version}, ${megabytes(release.bytes, lang)} MB`;
   }
 }
 addEventListener("load", () => setTimeout(() => refresh().catch(() => {}), 1500));

@@ -1,5 +1,5 @@
 ---
-import type { Copy } from "../i18n";
+import { home, type Copy } from "../i18n";
 import Site from "../layouts/Site.astro";
 import Downloads from "./Downloads.astro";
 import Hero from "./Hero.astro";
@@ -15,7 +15,7 @@ interface Props {
 const { t } = Astro.props;
 ---
 
-<Site t={t} title={t.title} description={t.description} paths={{ en: "", de: "de/" }} detect>
+<Site t={t} title={`Voilà Speech: ${t.speak} ${t.write.replaceAll("*", "")}`} description={t.lead} path={home} detect>
   <Hero t={t} />
   <Stage t={t} />
   <Phone t={t} />

@@ -29,6 +29,7 @@
       async function get(lang: Lang, threads?: number) {
         const t = performance.now();
         const progress = (p: number) => ($("state").textContent = `Laden: ${Math.round(p * 100)} %`);
+        for (const l of Object.keys(ready) as Lang[]) if (l !== lang) ready[l]!.close(), delete ready[l];
         const r = ready[lang] ?? (await Recognizer.create(lang, progress, new AbortController().signal, threads));
         ready[lang] = r;
         $("state").textContent = `Bereit nach ${((performance.now() - t) / 1000).toFixed(1)} s (Modell ${Math.round(r.loadMs)} ms)`;

@@ -1,0 +1,2797 @@
+{
+ "af": {
+  "app": {
+   "cancel": "Kanselleer",
+   "done": "Klaar",
+   "downloaded": "Afgelaai",
+   "downloading": "Laai tans af… %1$d%%",
+   "installing": "Verifieer en installeer tans…",
+   "languages": "Tale",
+   "onb_kb_title": "Maak Voilà Speech jou sleutelbord",
+   "onb_lang_body": "Een keer, %1$s MB. Daarna werk alles vanlyn.",
+   "onb_lang_title": "Laai ’n taal af",
+   "onb_mic_body": "Voilà Speech luister net terwyl jy dikteer. Alles bly op jou toestel.",
+   "onb_mic_title": "Laat die mikrofoon toe",
+   "speak_now": "Praat nou…",
+   "start_listening": "Begin luister",
+   "status_error": "Iets het verkeerd geloop",
+   "status_no_permission": "Mikrofoon nie toegelaat nie"
+  },
+  "emoji": {
+   "body": "Hou Enter in en kies. Praat dan verder.",
+   "title": "Emoji’s met een druk"
+  },
+  "everywhere": {
+   "body": "Maak bo-oor oop, luister en gee die teks terug.",
+   "title": "Steminvoer vir jou apps"
+  },
+  "keyboard": {
+   "body": "Gebruik Voilà Speech as jou sleutelbord en dikteer in enige teksveld.",
+   "title": "Stemsleutelbord"
+  },
+  "languages": {
+   "body": "Laai een keer af, dikteer dan sonder netwerk.",
+   "title": "60+ tale, alles vanlyn"
+  },
+  "private": {
+   "body": "Geen wolk, geen rekening, geen nasporing.",
+   "title": "Jou stem bly op jou foon"
+  },
+  "sample": "Ons het nog brood, tamaties en goeie olyfolie nodig. Ek kry die koek op pad huis toe.",
+  "speak": "Jy praat.",
+  "summary": "Spraak na teks, vanlyn. Onmiddellik. Privaat",
+  "write": "Dit *skryf*."
+ },
+ "ar": {
+  "app": {
+   "cancel": "إلغاء",
+   "done": "تم",
+   "downloaded": "تم تنزيلها",
+   "downloading": "جارٍ التنزيل… %1$d%%",
+   "installing": "جارٍ التحقق والتثبيت…",
+   "languages": "اللغات",
+   "onb_kb_title": "اجعل Voilà Speech لوحة مفاتيحك",
+   "onb_lang_body": "مرة واحدة، %1$s ميغابايت. بعدها يعمل كل شيء دون اتصال.",
+   "onb_lang_title": "نزّل لغة",
+   "onb_mic_body": "لا يستمع Voilà Speech إلا أثناء الإملاء. كل شيء يبقى على جهازك.",
+   "onb_mic_title": "اسمح بالميكروفون",
+   "speak_now": "تحدّث الآن…",
+   "start_listening": "بدء الاستماع",
+   "status_error": "حدث خطأ ما",
+   "status_no_permission": "الميكروفون غير مسموح به"
+  },
+  "emoji": {
+   "body": "اضغط مطولاً على Enter واختر، ثم واصل الكلام.",
+   "title": "الرموز التعبيرية بضغطة واحدة"
+  },
+  "everywhere": {
+   "body": "يفتح فوق التطبيق، ويستمع، ويعيد النص.",
+   "title": "إدخال صوتي لتطبيقاتك"
+  },
+  "keyboard": {
+   "body": "استخدم Voilà Speech كلوحة مفاتيح وأملِ في أي حقل نصي.",
+   "title": "لوحة مفاتيح صوتية"
+  },
+  "languages": {
+   "body": "نزّل مرة واحدة، ثم أملِ دون شبكة.",
+   "title": "أكثر من 60 لغة، كلها دون اتصال"
+  },
+  "private": {
+   "body": "بلا سحابة، بلا حساب، بلا تتبّع.",
+   "title": "صوتك يبقى على هاتفك"
+  },
+  "sample": "ما زلنا بحاجة إلى الخبز والطماطم وزيت زيتون جيد. سأحضر الكعكة في طريق العودة إلى المنزل.",
+  "speak": "أنت تتحدث،",
+  "summary": "تحويل الكلام إلى نص دون اتصال. فوري. خاص",
+  "write": "وهاتفك *يكتب*"
+ },
+ "as": {
+  "app": {
+   "cancel": "বাতিল কৰক",
+   "done": "হ’ল",
+   "downloaded": "ডাউনল’ড কৰা হৈছে",
+   "downloading": "ডাউনল’ড হৈ আছে… %1$d%%",
+   "installing": "পৰীক্ষা কৰি ইনষ্টল কৰি থকা হৈছে…",
+   "languages": "ভাষা",
+   "onb_kb_title": "Voilà Speech-ক আপোনাৰ কীব’ৰ্ড কৰি লওক",
+   "onb_lang_body": "এবাৰেই, %1$s MB। তাৰ পাছত সকলো অফলাইনত চলে।",
+   "onb_lang_title": "এটা ভাষা ডাউনল’ড কৰক",
+   "onb_mic_body": "আপুনি কৈ লিখাৰ সময়তহে Voilà Speech-এ শুনে। সকলো আপোনাৰ ডিভাইচতে থাকে।",
+   "onb_mic_title": "মাইক্ৰ’ফ’নৰ অনুমতি দিয়ক",
+   "speak_now": "এতিয়া কওক…",
+   "start_listening": "শুনা আৰম্ভ কৰক",
+   "status_error": "কিবা এটা ভুল হ’ল",
+   "status_no_permission": "মাইক্ৰ’ফ’নৰ অনুমতি নাই"
+  },
+  "emoji": {
+   "body": "Enter হেঁচি ধৰি বাছক। তাৰ পিছত কৈ থাকক।",
+   "title": "ইম’জি, এটা হেঁচাতে"
+  },
+  "everywhere": {
+   "body": "ওপৰত খোল খায়, শুনে আৰু পাঠ ঘূৰাই দিয়ে।",
+   "title": "আপোনাৰ এপৰ বাবে ভইচ ইনপুট"
+  },
+  "keyboard": {
+   "body": "Voilà Speech-ক আপোনাৰ কীব’ৰ্ড হিচাপে ব্যৱহাৰ কৰক আৰু যিকোনো পাঠৰ ক্ষেত্ৰত কৈ লিখক।",
+   "title": "ভইচ কীব’ৰ্ড"
+  },
+  "languages": {
+   "body": "এবাৰ ডাউনল’ড কৰক, তাৰ পিছত নেটৱৰ্ক অবিহনে লিখক।",
+   "title": "৬০+ ভাষা, সকলো অফলাইন"
+  },
+  "private": {
+   "body": "ক্লাউড নাই, একাউণ্ট নাই, ট্ৰেকিং নাই।",
+   "title": "আপোনাৰ মাত থাকে আপোনাৰ ফোনতে"
+  },
+  "sample": "আমাক এতিয়াও পাউৰুটি, বিলাহী আৰু ভাল অলিভ অইল লাগে। ঘৰলৈ আহোঁতে মই কেকটো লৈ আহিম।",
+  "speak": "আপুনি কওক,",
+  "summary": "অফলাইনত কথাৰ পৰা লিখনি। তৎক্ষণাৎ। ব্যক্তিগত",
+  "write": "ই *লিখে*"
+ },
+ "az": {
+  "app": {
+   "cancel": "Ləğv et",
+   "done": "Hazırdır",
+   "downloaded": "Endirilənlər",
+   "downloading": "Endirilir… %1$d %%",
+   "installing": "Yoxlanılır və quraşdırılır…",
+   "languages": "Dillər",
+   "onb_kb_title": "Voilà Speech-i klaviaturanız edin",
+   "onb_lang_body": "Bir dəfə, %1$s MB. Sonra hər şey oflayn işləyir.",
+   "onb_lang_title": "Bir dil endirin",
+   "onb_mic_body": "Voilà Speech yalnız siz diktə edərkən dinləyir. Hər şey cihazınızda qalır.",
+   "onb_mic_title": "Mikrofona icazə verin",
+   "speak_now": "İndi danışın…",
+   "start_listening": "Dinləməyə başla",
+   "status_error": "Nəsə səhv getdi",
+   "status_no_permission": "Mikrofona icazə verilməyib"
+  },
+  "emoji": {
+   "body": "Enter-i basılı saxlayıb seçin. Sonra danışmağa davam edin.",
+   "title": "Emojilər bir toxunuşla"
+  },
+  "everywhere": {
+   "body": "Üstdə açılır, dinləyir və mətni qaytarır.",
+   "title": "Tətbiqləriniz üçün səsli daxiletmə"
+  },
+  "keyboard": {
+   "body": "Voilà Speech-i klaviatura kimi istifadə edin və istənilən mətn sahəsinə diktə edin.",
+   "title": "Səsli klaviatura"
+  },
+  "languages": {
+   "body": "Bir dəfə endirin, sonra şəbəkəsiz diktə edin.",
+   "title": "60-dan çox dil, hamısı oflayn"
+  },
+  "private": {
+   "body": "Bulud yox, hesab yox, izləmə yox.",
+   "title": "Səsiniz qalır telefonunuzda"
+  },
+  "sample": "Hələ çörək, pomidor və yaxşı zeytun yağı lazımdır. Tortu evə qayıdanda götürəcəyəm.",
+  "speak": "Siz danışın,",
+  "summary": "Oflayn nitqdən mətnə. Dərhal. Məxfi",
+  "write": "o *yazsın*"
+ },
+ "bg": {
+  "app": {
+   "cancel": "Отказ",
+   "done": "Готово",
+   "downloaded": "Изтеглени",
+   "downloading": "Изтегляне… %1$d %%",
+   "installing": "Проверка и инсталиране…",
+   "languages": "Езици",
+   "onb_kb_title": "Направете Voilà Speech своя клавиатура",
+   "onb_lang_body": "Еднократно %1$s MB. След това всичко работи офлайн.",
+   "onb_lang_title": "Изтеглете език",
+   "onb_mic_body": "Voilà Speech слуша само докато диктувате. Всичко остава на устройството ви.",
+   "onb_mic_title": "Разрешете микрофона",
+   "speak_now": "Говорете…",
+   "start_listening": "Започване на слушане",
+   "status_error": "Нещо се обърка",
+   "status_no_permission": "Микрофонът не е разрешен"
+  },
+  "emoji": {
+   "body": "Задръжте Enter и изберете. После продължете да говорите.",
+   "title": "Емоджи с едно задържане"
+  },
+  "everywhere": {
+   "body": "Отваря се отгоре, слуша и връща текста.",
+   "title": "Гласово въвеждане за приложенията ви"
+  },
+  "keyboard": {
+   "body": "Използвайте Voilà Speech като клавиатура и диктувайте във всяко текстово поле.",
+   "title": "Гласова клавиатура"
+  },
+  "languages": {
+   "body": "Изтеглете веднъж, после диктувайте без мрежа.",
+   "title": "Над 60 езика, всички офлайн"
+  },
+  "private": {
+   "body": "Без облак, без акаунт, без проследяване.",
+   "title": "Гласът ви остава на телефона"
+  },
+  "sample": "Още ни трябват хляб, домати и хубав зехтин. Ще взема тортата на връщане към вкъщи.",
+  "speak": "Вие говорите,",
+  "summary": "Реч в текст офлайн. Мигновено. Поверително",
+  "write": "той *пише*"
+ },
+ "bn": {
+  "app": {
+   "cancel": "বাতিল করুন",
+   "done": "হয়ে গেছে",
+   "downloaded": "ডাউনলোড করা হয়েছে",
+   "downloading": "ডাউনলোড হচ্ছে… %1$d%%",
+   "installing": "যাচাই করে ইনস্টল করা হচ্ছে…",
+   "languages": "ভাষা",
+   "onb_kb_title": "Voilà Speech-কে আপনার কীবোর্ড বানান",
+   "onb_lang_body": "একবারই, %1$s MB। তারপর সবকিছু অফলাইনে কাজ করে।",
+   "onb_lang_title": "একটি ভাষা ডাউনলোড করুন",
+   "onb_mic_body": "আপনি বলে লেখার সময়েই শুধু Voilà Speech শোনে। সবকিছু আপনার ডিভাইসেই থাকে।",
+   "onb_mic_title": "মাইক্রোফোনের অনুমতি দিন",
+   "speak_now": "এখন বলুন…",
+   "start_listening": "শোনা শুরু করুন",
+   "status_error": "কিছু একটা সমস্যা হয়েছে",
+   "status_no_permission": "মাইক্রোফোনের অনুমতি নেই"
+  },
+  "emoji": {
+   "body": "Enter চেপে ধরে বেছে নিন। তারপর কথা চালিয়ে যান।",
+   "title": "ইমোজি, এক চাপেই"
+  },
+  "everywhere": {
+   "body": "ওপরে খোলে, শোনে, আর লেখা ফিরিয়ে দেয়।",
+   "title": "আপনার অ্যাপের জন্য ভয়েস ইনপুট"
+  },
+  "keyboard": {
+   "body": "Voilà Speech-কে আপনার কীবোর্ড হিসেবে ব্যবহার করুন এবং যেকোনো টেক্সট ফিল্ডে বলে লিখুন।",
+   "title": "ভয়েস কীবোর্ড"
+  },
+  "languages": {
+   "body": "একবার ডাউনলোড করুন, তারপর নেটওয়ার্ক ছাড়াই বলুন।",
+   "title": "৬০+ ভাষা, সবই অফলাইন"
+  },
+  "private": {
+   "body": "ক্লাউড নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই।",
+   "title": "আপনার কণ্ঠ থাকে আপনার ফোনেই"
+  },
+  "sample": "আমাদের এখনও রুটি, টমেটো আর ভালো অলিভ অয়েল লাগবে। বাড়ি ফেরার পথে আমি কেকটা নিয়ে আসব।",
+  "speak": "আপনি বলুন,",
+  "summary": "অফলাইনে কথা থেকে লেখা। তাৎক্ষণিক। ব্যক্তিগত",
+  "write": "এটি *লিখবে*"
+ },
+ "bs": {
+  "app": {
+   "cancel": "Otkaži",
+   "done": "Gotovo",
+   "downloaded": "Preuzeto",
+   "downloading": "Preuzimanje… %1$d %%",
+   "installing": "Provjera i instaliranje…",
+   "languages": "Jezici",
+   "onb_kb_title": "Neka Voilà Speech bude vaša tastatura",
+   "onb_lang_body": "Jednom, %1$s MB. Nakon toga sve radi offline.",
+   "onb_lang_title": "Preuzmite jezik",
+   "onb_mic_body": "Voilà Speech sluša samo dok diktirate. Sve ostaje na vašem uređaju.",
+   "onb_mic_title": "Dozvolite mikrofon",
+   "speak_now": "Govorite…",
+   "start_listening": "Počni slušati",
+   "status_error": "Nešto nije u redu",
+   "status_no_permission": "Mikrofon nije dozvoljen"
+  },
+  "emoji": {
+   "body": "Zadržite Enter i odaberite. Zatim nastavite govoriti.",
+   "title": "Emoji jednim pritiskom"
+  },
+  "everywhere": {
+   "body": "Otvara se iznad, sluša i vraća tekst.",
+   "title": "Glasovni unos za vaše aplikacije"
+  },
+  "keyboard": {
+   "body": "Koristite Voilà Speech kao tastaturu i diktirajte u bilo koje polje za tekst.",
+   "title": "Glasovna tastatura"
+  },
+  "languages": {
+   "body": "Preuzmite jednom, pa diktirajte bez mreže.",
+   "title": "Preko 60 jezika, sve offline"
+  },
+  "private": {
+   "body": "Bez oblaka, bez računa, bez praćenja.",
+   "title": "Vaš glas ostaje na telefonu"
+  },
+  "sample": "Još nam trebaju hljeb, paradajz i dobro maslinovo ulje. Tortu ću pokupiti na putu kući.",
+  "speak": "Vi govorite,",
+  "summary": "Govor u tekst offline. Odmah. Privatno",
+  "write": "on *piše*"
+ },
+ "cs": {
+  "app": {
+   "cancel": "Zrušit",
+   "done": "Hotovo",
+   "downloaded": "Stažené",
+   "downloading": "Stahování… %1$d %%",
+   "installing": "Ověřování a instalace…",
+   "languages": "Jazyky",
+   "onb_kb_title": "Nastavte Voilà Speech jako klávesnici",
+   "onb_lang_body": "Jednorázově %1$s MB. Pak vše funguje offline.",
+   "onb_lang_title": "Stáhněte jazyk",
+   "onb_mic_body": "Voilà Speech poslouchá jen během diktování. Vše zůstává ve vašem zařízení.",
+   "onb_mic_title": "Povolte mikrofon",
+   "speak_now": "Mluvte…",
+   "start_listening": "Začít poslouchat",
+   "status_error": "Něco se pokazilo",
+   "status_no_permission": "Mikrofon není povolen"
+  },
+  "emoji": {
+   "body": "Podržte Enter a vyberte. Pak mluvte dál.",
+   "title": "Emoji jedním podržením"
+  },
+  "everywhere": {
+   "body": "Otevře se navrchu, poslouchá a vrátí text.",
+   "title": "Hlasové zadávání pro vaše aplikace"
+  },
+  "keyboard": {
+   "body": "Používejte Voilà Speech jako klávesnici a diktujte do libovolného textového pole.",
+   "title": "Hlasová klávesnice"
+  },
+  "languages": {
+   "body": "Jednou stáhnete, pak diktujete bez sítě.",
+   "title": "Přes 60 jazyků, vše offline"
+  },
+  "private": {
+   "body": "Žádný cloud, žádný účet, žádné sledování.",
+   "title": "Váš hlas zůstává v telefonu"
+  },
+  "sample": "Ještě potřebujeme chleba, rajčata a dobrý olivový olej. Dort vyzvednu cestou domů.",
+  "speak": "Vy mluvíte,",
+  "summary": "Převod řeči na text offline. Okamžitě. Soukromě",
+  "write": "telefon *píše*"
+ },
+ "da": {
+  "app": {
+   "cancel": "Annuller",
+   "done": "Færdig",
+   "downloaded": "Downloadet",
+   "downloading": "Downloader… %1$d %%",
+   "installing": "Kontrollerer og installerer…",
+   "languages": "Sprog",
+   "onb_kb_title": "Gør Voilà Speech til dit tastatur",
+   "onb_lang_body": "Én gang, %1$s MB. Derefter fungerer alt offline.",
+   "onb_lang_title": "Download et sprog",
+   "onb_mic_body": "Voilà Speech lytter kun, mens du dikterer. Alt bliver på din enhed.",
+   "onb_mic_title": "Tillad mikrofonen",
+   "speak_now": "Tal nu…",
+   "start_listening": "Begynd at lytte",
+   "status_error": "Noget gik galt",
+   "status_no_permission": "Mikrofonen er ikke tilladt"
+  },
+  "emoji": {
+   "body": "Hold Enter nede, og vælg. Tal så videre.",
+   "title": "Emojier med ét tryk"
+  },
+  "everywhere": {
+   "body": "Åbner ovenpå, lytter og giver teksten tilbage.",
+   "title": "Stemmeinput til dine apps"
+  },
+  "keyboard": {
+   "body": "Brug Voilà Speech som tastatur, og diktér i alle tekstfelter.",
+   "title": "Taletastatur"
+  },
+  "languages": {
+   "body": "Hent én gang, og diktér uden netværk.",
+   "title": "Over 60 sprog, alle offline"
+  },
+  "private": {
+   "body": "Ingen sky, ingen konto, ingen sporing.",
+   "title": "Din stemme bliver på telefonen"
+  },
+  "sample": "Vi mangler stadig brød, tomater og god olivenolie. Jeg henter kagen på vej hjem.",
+  "speak": "Du taler.",
+  "summary": "Tale til tekst offline. Med det samme. Privat",
+  "write": "Den *skriver*."
+ },
+ "de": {
+  "app": {
+   "cancel": "Abbrechen",
+   "done": "Fertig",
+   "downloaded": "Heruntergeladen",
+   "downloading": "Wird geladen… %1$d %%",
+   "installing": "Wird geprüft und installiert…",
+   "languages": "Sprachen",
+   "onb_kb_title": "Voilà Speech als Tastatur festlegen",
+   "onb_lang_body": "Einmalig %1$s MB, danach funktioniert alles offline.",
+   "onb_lang_title": "Sprache herunterladen",
+   "onb_mic_body": "Voilà Speech hört nur zu, während du diktierst. Alles bleibt auf deinem Gerät.",
+   "onb_mic_title": "Mikrofon erlauben",
+   "speak_now": "Sprich jetzt…",
+   "start_listening": "Zuhören starten",
+   "status_error": "Etwas ist schiefgelaufen",
+   "status_no_permission": "Mikrofon nicht erlaubt"
+  },
+  "emoji": {
+   "body": "Enter halten, auswählen, weitersprechen.",
+   "title": "Emojis mit einem Griff"
+  },
+  "everywhere": {
+   "body": "Öffnet sich darüber, hört zu, liefert den Text.",
+   "title": "Spracheingabe für deine Apps"
+  },
+  "keyboard": {
+   "body": "Nutze Voilà Speech als Tastatur und diktiere in jedes Textfeld.",
+   "title": "Sprach-Tastatur"
+  },
+  "languages": {
+   "body": "Einmal laden, dann ohne Netz diktieren.",
+   "title": "Über 60 Sprachen, ganz offline"
+  },
+  "private": {
+   "body": "Keine Cloud, kein Konto, kein Tracking.",
+   "title": "Deine Stimme bleibt auf dem Handy"
+  },
+  "sample": "Wir brauchen noch Brot, Tomaten und gutes Olivenöl. Den Kuchen hole ich auf dem Heimweg ab.",
+  "speak": "Du sprichst.",
+  "summary": "Offline-Sprachtastatur: Sprich, und der Text erscheint sofort. Privat",
+  "write": "Dein Handy *schreibt*."
+ },
+ "el": {
+  "app": {
+   "cancel": "Ακύρωση",
+   "done": "Τέλος",
+   "downloaded": "Έγινε λήψη",
+   "downloading": "Λήψη… %1$d%%",
+   "installing": "Επαλήθευση και εγκατάσταση…",
+   "languages": "Γλώσσες",
+   "onb_kb_title": "Κάνε το Voilà Speech πληκτρολόγιό σου",
+   "onb_lang_body": "Μία φορά, %1$s MB. Μετά όλα λειτουργούν εκτός σύνδεσης.",
+   "onb_lang_title": "Κατέβασε μια γλώσσα",
+   "onb_mic_body": "Το Voilà Speech ακούει μόνο όσο υπαγορεύεις. Όλα μένουν στη συσκευή σου.",
+   "onb_mic_title": "Επίτρεψε το μικρόφωνο",
+   "speak_now": "Μίλησε τώρα…",
+   "start_listening": "Έναρξη ακρόασης",
+   "status_error": "Κάτι πήγε στραβά",
+   "status_no_permission": "Δεν επιτρέπεται το μικρόφωνο"
+  },
+  "emoji": {
+   "body": "Κρατήστε το Enter και επιλέξτε. Μετά συνεχίστε να μιλάτε.",
+   "title": "Emoji με ένα πάτημα"
+  },
+  "everywhere": {
+   "body": "Ανοίγει από πάνω, ακούει και επιστρέφει το κείμενο.",
+   "title": "Φωνητική εισαγωγή στις εφαρμογές σας"
+  },
+  "keyboard": {
+   "body": "Χρησιμοποίησε το Voilà Speech ως πληκτρολόγιο και υπαγόρευσε σε οποιοδήποτε πεδίο κειμένου.",
+   "title": "Φωνητικό πληκτρολόγιο"
+  },
+  "languages": {
+   "body": "Λήψη μία φορά, μετά υπαγόρευση χωρίς δίκτυο.",
+   "title": "Πάνω από 60 γλώσσες, όλες εκτός σύνδεσης"
+  },
+  "private": {
+   "body": "Χωρίς cloud, χωρίς λογαριασμό, χωρίς παρακολούθηση.",
+   "title": "Η φωνή σας μένει στο τηλέφωνό σας"
+  },
+  "sample": "Χρειαζόμαστε ακόμα ψωμί, ντομάτες και καλό ελαιόλαδο. Θα πάρω την τούρτα γυρνώντας στο σπίτι.",
+  "speak": "Εσείς μιλάτε,",
+  "summary": "Ομιλία σε κείμενο εκτός σύνδεσης. Άμεσα. Ιδιωτικά",
+  "write": "αυτό *γράφει*"
+ },
+ "en": {
+  "app": {
+   "cancel": "Cancel",
+   "done": "Done",
+   "downloaded": "Downloaded",
+   "downloading": "Downloading… %1$d%%",
+   "installing": "Verifying and installing…",
+   "languages": "Languages",
+   "onb_kb_title": "Make Voilà Speech your keyboard",
+   "onb_lang_body": "Once, %1$s MB. After that everything works offline.",
+   "onb_lang_title": "Download a language",
+   "onb_mic_body": "Voilà Speech only listens while you dictate. Everything stays on your device.",
+   "onb_mic_title": "Allow the microphone",
+   "speak_now": "Speak now…",
+   "start_listening": "Start listening",
+   "status_error": "Something went wrong",
+   "status_no_permission": "Microphone not allowed"
+  },
+  "emoji": {
+   "body": "Hold Enter and pick. Then keep talking.",
+   "title": "Emoji, one hold away"
+  },
+  "everywhere": {
+   "body": "Opens on top, listens, hands back the text.",
+   "title": "Voice input for your apps"
+  },
+  "keyboard": {
+   "body": "Use Voilà Speech as your keyboard and dictate into any text field.",
+   "title": "Voice keyboard"
+  },
+  "languages": {
+   "body": "Download once, then dictate without a network.",
+   "title": "60+ languages, all offline"
+  },
+  "private": {
+   "body": "No cloud, no account, no tracking.",
+   "title": "Your voice stays on your phone"
+  },
+  "sample": "We still need bread, tomatoes and good olive oil. I will pick up the cake on the way home.",
+  "speak": "You speak.",
+  "summary": "Offline voice keyboard: speak, and your words appear instantly. Private",
+  "write": "It *writes*."
+ },
+ "es": {
+  "app": {
+   "cancel": "Cancelar",
+   "done": "Listo",
+   "downloaded": "Descargados",
+   "downloading": "Descargando… %1$d %%",
+   "installing": "Verificando e instalando…",
+   "languages": "Idiomas",
+   "onb_kb_title": "Haz de Voilà Speech tu teclado",
+   "onb_lang_body": "Una sola vez, %1$s MB. Después todo funciona sin conexión.",
+   "onb_lang_title": "Descargar un idioma",
+   "onb_mic_body": "Voilà Speech solo escucha mientras dictas. Todo se queda en tu dispositivo.",
+   "onb_mic_title": "Permitir el micrófono",
+   "speak_now": "Habla ahora…",
+   "start_listening": "Empezar a escuchar",
+   "status_error": "Algo salió mal",
+   "status_no_permission": "Micrófono no permitido"
+  },
+  "emoji": {
+   "body": "Mantén pulsado Enter y elige. Luego sigue hablando.",
+   "title": "Emojis con una pulsación"
+  },
+  "everywhere": {
+   "body": "Se abre encima, escucha y devuelve el texto.",
+   "title": "Entrada de voz para tus apps"
+  },
+  "keyboard": {
+   "body": "Usa Voilà Speech como teclado y dicta en cualquier campo de texto.",
+   "title": "Teclado de voz"
+  },
+  "languages": {
+   "body": "Descarga una vez y dicta sin red.",
+   "title": "Más de 60 idiomas, todos sin conexión"
+  },
+  "private": {
+   "body": "Sin nube, sin cuenta, sin rastreo.",
+   "title": "Tu voz se queda en tu teléfono"
+  },
+  "sample": "Aún necesitamos pan, tomates y un buen aceite de oliva. Recogeré la tarta de camino a casa.",
+  "speak": "Tú hablas,",
+  "summary": "Voz a texto sin conexión. Al instante. Privado",
+  "write": "tu móvil *escribe*"
+ },
+ "et": {
+  "app": {
+   "cancel": "Tühista",
+   "done": "Valmis",
+   "downloaded": "Alla laaditud",
+   "downloading": "Allalaadimine… %1$d%%",
+   "installing": "Kontrollimine ja installimine…",
+   "languages": "Keeled",
+   "onb_kb_title": "Määra Voilà Speech oma klaviatuuriks",
+   "onb_lang_body": "Üks kord, %1$s MB. Pärast seda töötab kõik ilma internetita.",
+   "onb_lang_title": "Laadi alla keel",
+   "onb_mic_body": "Voilà Speech kuulab ainult dikteerimise ajal. Kõik jääb sinu seadmesse.",
+   "onb_mic_title": "Luba mikrofon",
+   "speak_now": "Räägi nüüd…",
+   "start_listening": "Alusta kuulamist",
+   "status_error": "Midagi läks valesti",
+   "status_no_permission": "Mikrofon pole lubatud"
+  },
+  "emoji": {
+   "body": "Hoia Enterit all ja vali. Siis räägi edasi.",
+   "title": "Emotikonid ühe vajutusega"
+  },
+  "everywhere": {
+   "body": "Avaneb peal, kuulab ja annab teksti tagasi.",
+   "title": "Häälsisestus sinu rakendustele"
+  },
+  "keyboard": {
+   "body": "Kasuta rakendust Voilà Speech klaviatuurina ja dikteeri igale tekstiväljale.",
+   "title": "Kõneklaviatuur"
+  },
+  "languages": {
+   "body": "Laadi korra alla ja dikteeri ilma võrguta.",
+   "title": "Üle 60 keele, kõik võrguta"
+  },
+  "private": {
+   "body": "Ei pilve, ei kontot, ei jälgimist.",
+   "title": "Sinu hääl jääb sinu telefoni"
+  },
+  "sample": "Meil on veel vaja leiba, tomateid ja head oliiviõli. Võtan koogi koduteel kaasa.",
+  "speak": "Sina räägid,",
+  "summary": "Kõne tekstiks ilma internetita. Kohe. Privaatselt",
+  "write": "tema *kirjutab*"
+ },
+ "fa": {
+  "app": {
+   "cancel": "لغو",
+   "done": "تمام",
+   "downloaded": "بارگیری‌شده",
+   "downloading": "در حال بارگیری… %1$d%%",
+   "installing": "در حال بررسی و نصب…",
+   "languages": "زبان‌ها",
+   "onb_kb_title": "Voilà Speech را صفحه‌کلید خود کنید",
+   "onb_lang_body": "فقط یک بار، %1$s مگابایت. پس از آن همه‌چیز آفلاین کار می‌کند.",
+   "onb_lang_title": "یک زبان بارگیری کنید",
+   "onb_mic_body": "Voilà Speech فقط هنگام دیکته گوش می‌دهد. همه‌چیز روی دستگاه شما می‌ماند.",
+   "onb_mic_title": "اجازهٔ میکروفون بدهید",
+   "speak_now": "اکنون صحبت کنید…",
+   "start_listening": "شروع گوش دادن",
+   "status_error": "مشکلی پیش آمد",
+   "status_no_permission": "میکروفون مجاز نیست"
+  },
+  "emoji": {
+   "body": "Enter را نگه دارید و انتخاب کنید. سپس ادامه دهید.",
+   "title": "ایموجی با یک لمس"
+  },
+  "everywhere": {
+   "body": "روی برنامه باز می‌شود، گوش می‌دهد و متن را برمی‌گرداند.",
+   "title": "ورودی صوتی برای برنامه‌های شما"
+  },
+  "keyboard": {
+   "body": "از Voilà Speech به‌عنوان صفحه‌کلید استفاده کنید و در هر فیلد متنی دیکته کنید.",
+   "title": "صفحه‌کلید صوتی"
+  },
+  "languages": {
+   "body": "یک بار دانلود کنید، سپس بدون شبکه دیکته کنید.",
+   "title": "بیش از ۶۰ زبان، همه آفلاین"
+  },
+  "private": {
+   "body": "بدون فضای ابری، بدون حساب، بدون ردیابی.",
+   "title": "صدای شما در گوشی می‌ماند"
+  },
+  "sample": "هنوز نان، گوجه‌فرنگی و روغن زیتون خوب لازم داریم. کیک را در راه برگشت به خانه می‌گیرم.",
+  "speak": "شما حرف بزنید،",
+  "summary": "گفتار به نوشتار آفلاین. فوری. خصوصی",
+  "write": "گوشی *می‌نویسد*"
+ },
+ "fi": {
+  "app": {
+   "cancel": "Peruuta",
+   "done": "Valmis",
+   "downloaded": "Ladattu",
+   "downloading": "Ladataan… %1$d %%",
+   "installing": "Tarkistetaan ja asennetaan…",
+   "languages": "Kielet",
+   "onb_kb_title": "Ota Voilà Speech näppäimistöksi",
+   "onb_lang_body": "Kerran, %1$s Mt. Sen jälkeen kaikki toimii ilman verkkoa.",
+   "onb_lang_title": "Lataa kieli",
+   "onb_mic_body": "Voilà Speech kuuntelee vain sanelun aikana. Kaikki pysyy laitteellasi.",
+   "onb_mic_title": "Salli mikrofoni",
+   "speak_now": "Puhu nyt…",
+   "start_listening": "Aloita kuuntelu",
+   "status_error": "Jokin meni vikaan",
+   "status_no_permission": "Mikrofonia ei ole sallittu"
+  },
+  "emoji": {
+   "body": "Pidä Enteriä painettuna ja valitse. Jatka sitten puhumista.",
+   "title": "Emojit yhdellä painalluksella"
+  },
+  "everywhere": {
+   "body": "Avautuu päälle, kuuntelee ja palauttaa tekstin.",
+   "title": "Puhesyöttö sovelluksiisi"
+  },
+  "keyboard": {
+   "body": "Käytä Voilà Speech ‑sovellusta näppäimistönä ja sanele mihin tahansa tekstikenttään.",
+   "title": "Puhenäppäimistö"
+  },
+  "languages": {
+   "body": "Lataa kerran ja sanele ilman verkkoa.",
+   "title": "Yli 60 kieltä, kaikki offline"
+  },
+  "private": {
+   "body": "Ei pilveä, ei tiliä, ei seurantaa.",
+   "title": "Äänesi pysyy puhelimessasi"
+  },
+  "sample": "Tarvitsemme vielä leipää, tomaatteja ja hyvää oliiviöljyä. Haen kakun kotimatkalla.",
+  "speak": "Sinä puhut,",
+  "summary": "Puhe tekstiksi ilman verkkoa. Heti. Yksityisesti",
+  "write": "puhelin *kirjoittaa*"
+ },
+ "fr": {
+  "app": {
+   "cancel": "Annuler",
+   "done": "Terminé",
+   "downloaded": "Téléchargées",
+   "downloading": "Téléchargement… %1$d %%",
+   "installing": "Vérification et installation…",
+   "languages": "Langues",
+   "onb_kb_title": "Faire de Voilà Speech votre clavier",
+   "onb_lang_body": "Une seule fois, %1$s Mo. Ensuite tout fonctionne hors ligne.",
+   "onb_lang_title": "Télécharger une langue",
+   "onb_mic_body": "Voilà Speech n'écoute que pendant la dictée. Tout reste sur votre appareil.",
+   "onb_mic_title": "Autoriser le micro",
+   "speak_now": "Parlez maintenant…",
+   "start_listening": "Commencer l'écoute",
+   "status_error": "Une erreur s'est produite",
+   "status_no_permission": "Micro non autorisé"
+  },
+  "emoji": {
+   "body": "Maintenez Entrée et choisissez. Puis continuez à parler.",
+   "title": "Les emojis d’un seul appui"
+  },
+  "everywhere": {
+   "body": "S’ouvre par-dessus, écoute et renvoie le texte.",
+   "title": "La saisie vocale pour vos applis"
+  },
+  "keyboard": {
+   "body": "Utilisez Voilà Speech comme clavier et dictez dans n'importe quel champ de texte.",
+   "title": "Clavier vocal"
+  },
+  "languages": {
+   "body": "Téléchargez une fois, puis dictez sans réseau.",
+   "title": "Plus de 60 langues, toutes hors ligne"
+  },
+  "private": {
+   "body": "Pas de cloud, pas de compte, pas de pistage.",
+   "title": "Votre voix reste sur votre téléphone"
+  },
+  "sample": "Il nous faut encore du pain, des tomates et une bonne huile d’olive. Je prendrai le gâteau en rentrant.",
+  "speak": "Vous parlez,",
+  "summary": "Reconnaissance vocale hors ligne. Instantanée. Privée",
+  "write": "il *écrit*"
+ },
+ "gu": {
+  "app": {
+   "cancel": "રદ કરો",
+   "done": "થઈ ગયું",
+   "downloaded": "ડાઉનલોડ થયેલી",
+   "downloading": "ડાઉનલોડ થઈ રહ્યું છે… %1$d%%",
+   "installing": "ચકાસીને ઇન્સ્ટૉલ કરી રહ્યાં છીએ…",
+   "languages": "ભાષાઓ",
+   "onb_kb_title": "Voilà Speech ને તમારું કીબોર્ડ બનાવો",
+   "onb_lang_body": "ફક્ત એક વાર, %1$s MB. તે પછી બધું ઑફલાઇન ચાલે છે.",
+   "onb_lang_title": "એક ભાષા ડાઉનલોડ કરો",
+   "onb_mic_body": "Voilà Speech ફક્ત તમે બોલીને લખો ત્યારે જ સાંભળે છે. બધું તમારા ડિવાઇસ પર જ રહે છે.",
+   "onb_mic_title": "માઇક્રોફોનની મંજૂરી આપો",
+   "speak_now": "હવે બોલો…",
+   "start_listening": "સાંભળવાનું શરૂ કરો",
+   "status_error": "કંઈક ખોટું થયું",
+   "status_no_permission": "માઇક્રોફોનની મંજૂરી નથી"
+  },
+  "emoji": {
+   "body": "Enter દબાવી રાખો અને પસંદ કરો. પછી બોલતા રહો.",
+   "title": "ઇમોજી, એક દબાવમાં"
+  },
+  "everywhere": {
+   "body": "ઉપર ખૂલે છે, સાંભળે છે અને લખાણ પાછું આપે છે.",
+   "title": "તમારી ઍપ માટે વૉઇસ ઇનપુટ"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ને તમારા કીબોર્ડ તરીકે વાપરો અને કોઈ પણ ટેક્સ્ટ ફીલ્ડમાં બોલીને લખો.",
+   "title": "વૉઇસ કીબોર્ડ"
+  },
+  "languages": {
+   "body": "એકવાર ડાઉનલોડ કરો, પછી નેટવર્ક વિના બોલો.",
+   "title": "60+ ભાષાઓ, બધી ઑફલાઇન"
+  },
+  "private": {
+   "body": "ક્લાઉડ નહીં, એકાઉન્ટ નહીં, ટ્રેકિંગ નહીં.",
+   "title": "તમારો અવાજ રહે છે તમારા ફોનમાં"
+  },
+  "sample": "આપણને હજુ બ્રેડ, ટામેટાં અને સારું ઑલિવ તેલ જોઈએ છે. ઘરે જતી વખતે હું કેક લેતો આવીશ.",
+  "speak": "તમે બોલો,",
+  "summary": "ઑફલાઇન બોલીને લખાણ. તરત જ. ખાનગી",
+  "write": "એ *લખે*"
+ },
+ "he": {
+  "app": {
+   "cancel": "ביטול",
+   "done": "סיום",
+   "downloaded": "הורדה הושלמה",
+   "downloading": "בהורדה… %1$d%%",
+   "installing": "בבדיקה ובהתקנה…",
+   "languages": "שפות",
+   "onb_kb_title": "הגדרת Voilà Speech כמקלדת שלך",
+   "onb_lang_body": "פעם אחת, %1$s MB. אחר כך הכול עובד ללא אינטרנט.",
+   "onb_lang_title": "הורדת שפה",
+   "onb_mic_body": "האזנה של Voilà Speech מתבצעת רק בזמן הכתבה. הכול נשאר במכשיר שלך.",
+   "onb_mic_title": "אישור המיקרופון",
+   "speak_now": "אפשר לדבר עכשיו…",
+   "start_listening": "התחלת האזנה",
+   "status_error": "משהו השתבש",
+   "status_no_permission": "אין הרשאה למיקרופון"
+  },
+  "emoji": {
+   "body": "לחיצה ארוכה על Enter, בוחרים וממשיכים לדבר.",
+   "title": "אימוג׳י בלחיצה אחת"
+  },
+  "everywhere": {
+   "body": "נפתח מעל, מאזין ומחזיר את הטקסט.",
+   "title": "קלט קולי לאפליקציות שלך"
+  },
+  "keyboard": {
+   "body": "אפשר להשתמש ב‑Voilà Speech כמקלדת ולהכתיב בכל שדה טקסט.",
+   "title": "מקלדת קולית"
+  },
+  "languages": {
+   "body": "מורידים פעם אחת ומכתיבים בלי רשת.",
+   "title": "יותר מ-60 שפות, הכול ללא אינטרנט"
+  },
+  "private": {
+   "body": "בלי ענן, בלי חשבון, בלי מעקב.",
+   "title": "הקול שלך נשאר בטלפון שלך"
+  },
+  "sample": "אנחנו עדיין צריכים לחם, עגבניות ושמן זית טוב. את העוגה אאסוף בדרך הביתה.",
+  "speak": "מדברים,",
+  "summary": "דיבור לטקסט ללא אינטרנט. מיידי. פרטי",
+  "write": "והטלפון *כותב*"
+ },
+ "hi": {
+  "app": {
+   "cancel": "रद्द करें",
+   "done": "हो गया",
+   "downloaded": "डाउनलोड की गईं",
+   "downloading": "डाउनलोड हो रहा है… %1$d%%",
+   "installing": "जाँच और इंस्टॉल हो रहा है…",
+   "languages": "भाषाएँ",
+   "onb_kb_title": "Voilà Speech को अपना कीबोर्ड बनाएँ",
+   "onb_lang_body": "सिर्फ़ एक बार, %1$s MB। इसके बाद सब कुछ ऑफ़लाइन काम करता है।",
+   "onb_lang_title": "एक भाषा डाउनलोड करें",
+   "onb_mic_body": "Voilà Speech सिर्फ़ तब सुनता है जब आप बोलकर लिखते हैं। सब कुछ आपके डिवाइस पर ही रहता है।",
+   "onb_mic_title": "माइक्रोफ़ोन की अनुमति दें",
+   "speak_now": "अभी बोलें…",
+   "start_listening": "सुनना शुरू करें",
+   "status_error": "कुछ गड़बड़ हो गई",
+   "status_no_permission": "माइक्रोफ़ोन की अनुमति नहीं है"
+  },
+  "emoji": {
+   "body": "Enter दबाए रखें और चुनें। फिर बोलते रहें।",
+   "title": "इमोजी, बस एक दबाव में"
+  },
+  "everywhere": {
+   "body": "ऊपर खुलता है, सुनता है और टेक्स्ट लौटाता है।",
+   "title": "आपके ऐप्स के लिए वॉइस इनपुट"
+  },
+  "keyboard": {
+   "body": "Voilà Speech को अपने कीबोर्ड के रूप में इस्तेमाल करें और किसी भी टेक्स्ट फ़ील्ड में बोलकर लिखें।",
+   "title": "वॉइस कीबोर्ड"
+  },
+  "languages": {
+   "body": "एक बार डाउनलोड करें, फिर बिना नेटवर्क बोलकर लिखें।",
+   "title": "60+ भाषाएँ, सभी ऑफ़लाइन"
+  },
+  "private": {
+   "body": "न क्लाउड, न खाता, न ट्रैकिंग।",
+   "title": "आपकी आवाज़ रहती है आपके फ़ोन में"
+  },
+  "sample": "हमें अभी ब्रेड, टमाटर और अच्छा जैतून का तेल चाहिए। केक घर लौटते समय ले लिया जाएगा।",
+  "speak": "आप बोलिए,",
+  "summary": "ऑफ़लाइन बोली से टेक्स्ट। तुरंत। निजी",
+  "write": "यह *लिखेगा*"
+ },
+ "hr": {
+  "app": {
+   "cancel": "Odustani",
+   "done": "Gotovo",
+   "downloaded": "Preuzeto",
+   "downloading": "Preuzimanje… %1$d %%",
+   "installing": "Provjera i instaliranje…",
+   "languages": "Jezici",
+   "onb_kb_title": "Neka Voilà Speech bude vaša tipkovnica",
+   "onb_lang_body": "Jednom, %1$s MB. Nakon toga sve radi izvanmrežno.",
+   "onb_lang_title": "Preuzmite jezik",
+   "onb_mic_body": "Voilà Speech sluša samo dok diktirate. Sve ostaje na vašem uređaju.",
+   "onb_mic_title": "Dopustite mikrofon",
+   "speak_now": "Govorite…",
+   "start_listening": "Počni slušati",
+   "status_error": "Nešto nije u redu",
+   "status_no_permission": "Mikrofon nije dopušten"
+  },
+  "emoji": {
+   "body": "Zadržite Enter i odaberite. Zatim nastavite govoriti.",
+   "title": "Emojiji jednim pritiskom"
+  },
+  "everywhere": {
+   "body": "Otvara se iznad, sluša i vraća tekst.",
+   "title": "Glasovni unos za vaše aplikacije"
+  },
+  "keyboard": {
+   "body": "Koristite Voilà Speech kao tipkovnicu i diktirajte u bilo koje tekstno polje.",
+   "title": "Glasovna tipkovnica"
+  },
+  "languages": {
+   "body": "Preuzmite jednom, pa diktirajte bez mreže.",
+   "title": "Više od 60 jezika, sve izvanmrežno"
+  },
+  "private": {
+   "body": "Bez oblaka, bez računa, bez praćenja.",
+   "title": "Vaš glas ostaje na telefonu"
+  },
+  "sample": "Još nam trebaju kruh, rajčice i dobro maslinovo ulje. Tortu ću pokupiti na putu kući.",
+  "speak": "Vi govorite,",
+  "summary": "Govor u tekst izvanmrežno. Odmah. Privatno",
+  "write": "on *piše*"
+ },
+ "hu": {
+  "app": {
+   "cancel": "Mégse",
+   "done": "Kész",
+   "downloaded": "Letöltve",
+   "downloading": "Letöltés… %1$d%%",
+   "installing": "Ellenőrzés és telepítés…",
+   "languages": "Nyelvek",
+   "onb_kb_title": "Legyen a Voilà Speech a billentyűzeted",
+   "onb_lang_body": "Egyszer, %1$s MB. Utána minden működik offline.",
+   "onb_lang_title": "Nyelv letöltése",
+   "onb_mic_body": "A Voilà Speech csak diktálás közben figyel. Minden az eszközödön marad.",
+   "onb_mic_title": "Mikrofon engedélyezése",
+   "speak_now": "Beszélj most…",
+   "start_listening": "Figyelés indítása",
+   "status_error": "Hiba történt",
+   "status_no_permission": "A mikrofon nincs engedélyezve"
+  },
+  "emoji": {
+   "body": "Tartsa lenyomva az Entert, és válasszon. Aztán beszéljen tovább.",
+   "title": "Emojik egy nyomásra"
+  },
+  "everywhere": {
+   "body": "Megnyílik felül, figyel, és visszaadja a szöveget.",
+   "title": "Hangbevitel az alkalmazásaihoz"
+  },
+  "keyboard": {
+   "body": "Használd a Voilà Speech appot billentyűzetként, és diktálj bármelyik szövegmezőbe.",
+   "title": "Hangbillentyűzet"
+  },
+  "languages": {
+   "body": "Egyszer letölti, aztán hálózat nélkül diktál.",
+   "title": "Több mint 60 nyelv, mind offline"
+  },
+  "private": {
+   "body": "Nincs felhő, nincs fiók, nincs követés.",
+   "title": "A hangja a telefonján marad"
+  },
+  "sample": "Még kell kenyér, paradicsom és jó olívaolaj. A tortát hazafelé elhozom.",
+  "speak": "Ön beszél,",
+  "summary": "Offline beszédfelismerés. Azonnal. Privátan",
+  "write": "a telefon *ír*"
+ },
+ "hy": {
+  "app": {
+   "cancel": "Չեղարկել",
+   "done": "Պատրաստ է",
+   "downloaded": "Ներբեռնված է",
+   "downloading": "Ներբեռնվում է… %1$d%%",
+   "installing": "Ստուգվում և տեղադրվում է…",
+   "languages": "Լեզուներ",
+   "onb_kb_title": "Դարձրեք Voilà Speech-ը ձեր ստեղնաշարը",
+   "onb_lang_body": "Մեկ անգամ՝ %1$s ՄԲ։ Դրանից հետո ամեն ինչ աշխատում է առանց ինտերնետի։",
+   "onb_lang_title": "Ներբեռնեք լեզու",
+   "onb_mic_body": "Voilà Speech-ը լսում է միայն թելադրելու ընթացքում։ Ամեն ինչ մնում է ձեր սարքում։",
+   "onb_mic_title": "Թույլատրեք խոսափողը",
+   "speak_now": "Խոսեք հիմա…",
+   "start_listening": "Սկսել լսել",
+   "status_error": "Ինչ-որ բան սխալ գնաց",
+   "status_no_permission": "Խոսափողը թույլատրված չէ"
+  },
+  "emoji": {
+   "body": "Պահեք Enter-ը և ընտրեք։ Ապա շարունակեք խոսել։",
+   "title": "Էմոջիներ մեկ սեղմումով"
+  },
+  "everywhere": {
+   "body": "Բացվում է վերևում, լսում է և վերադարձնում տեքստը։",
+   "title": "Ձայնային մուտք հավելվածներում"
+  },
+  "keyboard": {
+   "body": "Օգտագործեք Voilà Speech-ը որպես ստեղնաշար և թելադրեք ցանկացած տեքստային դաշտում։",
+   "title": "Ձայնային ստեղնաշար"
+  },
+  "languages": {
+   "body": "Ներբեռնեք մեկ անգամ, ապա թելադրեք առանց ցանցի։",
+   "title": "60+ լեզու, բոլորը անցանց"
+  },
+  "private": {
+   "body": "Առանց ամպի, առանց հաշվի, առանց հետևման։",
+   "title": "Ձեր ձայնը մնում է ձեր հեռախոսում"
+  },
+  "sample": "Դեռ պետք են հաց, լոլիկ և լավ ձիթապտղի յուղ։ Տորթը կվերցնեմ տուն գնալու ճանապարհին։",
+  "speak": "Դուք խոսում եք,",
+  "summary": "Խոսքից տեքստ՝ առանց ինտերնետի։ Ակնթարթորեն։ Գաղտնի",
+  "write": "այն *գրում է*"
+ },
+ "id": {
+  "app": {
+   "cancel": "Batal",
+   "done": "Selesai",
+   "downloaded": "Diunduh",
+   "downloading": "Mengunduh… %1$d%%",
+   "installing": "Memverifikasi dan menginstal…",
+   "languages": "Bahasa",
+   "onb_kb_title": "Jadikan Voilà Speech keyboard Anda",
+   "onb_lang_body": "Sekali saja, %1$s MB. Setelah itu semuanya berfungsi offline.",
+   "onb_lang_title": "Unduh bahasa",
+   "onb_mic_body": "Voilà Speech hanya mendengarkan saat Anda mendikte. Semuanya tetap di perangkat Anda.",
+   "onb_mic_title": "Izinkan mikrofon",
+   "speak_now": "Bicara sekarang…",
+   "start_listening": "Mulai mendengarkan",
+   "status_error": "Terjadi kesalahan",
+   "status_no_permission": "Mikrofon tidak diizinkan"
+  },
+  "emoji": {
+   "body": "Tahan Enter dan pilih. Lalu lanjut bicara.",
+   "title": "Emoji dengan sekali tahan"
+  },
+  "everywhere": {
+   "body": "Terbuka di atas, mendengarkan, lalu mengembalikan teks.",
+   "title": "Input suara untuk aplikasi Anda"
+  },
+  "keyboard": {
+   "body": "Gunakan Voilà Speech sebagai keyboard dan dikte ke kolom teks mana pun.",
+   "title": "Keyboard suara"
+  },
+  "languages": {
+   "body": "Unduh sekali, lalu dikte tanpa jaringan.",
+   "title": "60+ bahasa, semuanya offline"
+  },
+  "private": {
+   "body": "Tanpa cloud, tanpa akun, tanpa pelacakan.",
+   "title": "Suara Anda tetap di ponsel Anda"
+  },
+  "sample": "Kita masih perlu roti, tomat, dan minyak zaitun yang bagus. Saya akan mengambil kuenya dalam perjalanan pulang.",
+  "speak": "Anda bicara,",
+  "summary": "Ucapan ke teks secara offline. Instan. Privat",
+  "write": "ponsel *menulis*"
+ },
+ "is": {
+  "app": {
+   "cancel": "Hætta við",
+   "done": "Lokið",
+   "downloaded": "Sótt",
+   "downloading": "Sækir… %1$d%%",
+   "installing": "Staðfestir og setur upp…",
+   "languages": "Tungumál",
+   "onb_kb_title": "Gerðu Voilà Speech að lyklaborðinu þínu",
+   "onb_lang_body": "Einu sinni, %1$s MB. Eftir það virkar allt án nettengingar.",
+   "onb_lang_title": "Sæktu tungumál",
+   "onb_mic_body": "Voilà Speech hlustar aðeins á meðan þú lest inn. Allt er áfram í tækinu þínu.",
+   "onb_mic_title": "Leyfðu hljóðnemann",
+   "speak_now": "Talaðu núna…",
+   "start_listening": "Byrja að hlusta",
+   "status_error": "Eitthvað fór úrskeiðis",
+   "status_no_permission": "Hljóðnemi ekki leyfður"
+  },
+  "emoji": {
+   "body": "Haltu Enter inni og veldu. Haltu svo áfram að tala.",
+   "title": "Tjákn með einni snertingu"
+  },
+  "everywhere": {
+   "body": "Opnast ofan á, hlustar og skilar textanum.",
+   "title": "Raddinnsláttur fyrir forritin þín"
+  },
+  "keyboard": {
+   "body": "Notaðu Voilà Speech sem lyklaborð og lestu inn texta í hvaða textareit sem er.",
+   "title": "Raddlyklaborð"
+  },
+  "languages": {
+   "body": "Sæktu einu sinni og lestu svo fyrir án nets.",
+   "title": "Yfir 60 tungumál, öll án nettengingar"
+  },
+  "private": {
+   "body": "Ekkert ský, enginn aðgangur, engin rakning.",
+   "title": "Röddin þín verður eftir í símanum"
+  },
+  "sample": "Okkur vantar enn brauð, tómata og góða ólífuolíu. Ég sæki kökuna á leiðinni heim.",
+  "speak": "Þú talar,",
+  "summary": "Tal í texta án nettengingar. Strax. Í einrúmi",
+  "write": "síminn *skrifar*"
+ },
+ "it": {
+  "app": {
+   "cancel": "Annulla",
+   "done": "Fatto",
+   "downloaded": "Scaricate",
+   "downloading": "Download… %1$d %%",
+   "installing": "Verifica e installazione…",
+   "languages": "Lingue",
+   "onb_kb_title": "Usa Voilà Speech come tastiera",
+   "onb_lang_body": "Una sola volta, %1$s MB. Poi tutto funziona offline.",
+   "onb_lang_title": "Scarica una lingua",
+   "onb_mic_body": "Voilà Speech ascolta solo mentre detti. Tutto resta sul tuo dispositivo.",
+   "onb_mic_title": "Consenti il microfono",
+   "speak_now": "Parla ora…",
+   "start_listening": "Avvia ascolto",
+   "status_error": "Qualcosa è andato storto",
+   "status_no_permission": "Microfono non consentito"
+  },
+  "emoji": {
+   "body": "Tieni premuto Invio e scegli. Poi continua a parlare.",
+   "title": "Emoji con una pressione"
+  },
+  "everywhere": {
+   "body": "Si apre sopra, ascolta e restituisce il testo.",
+   "title": "Input vocale per le tue app"
+  },
+  "keyboard": {
+   "body": "Usa Voilà Speech come tastiera e detta in qualsiasi campo di testo.",
+   "title": "Tastiera vocale"
+  },
+  "languages": {
+   "body": "Scarica una volta, poi detta senza rete.",
+   "title": "Oltre 60 lingue, tutte offline"
+  },
+  "private": {
+   "body": "Niente cloud, niente account, niente tracciamento.",
+   "title": "La tua voce resta sul tuo telefono"
+  },
+  "sample": "Ci servono ancora pane, pomodori e un buon olio d’oliva. Prendo la torta tornando a casa.",
+  "speak": "Tu parli,",
+  "summary": "Da voce a testo offline. Istantaneo. Privato",
+  "write": "il telefono *scrive*"
+ },
+ "ja": {
+  "app": {
+   "cancel": "キャンセル",
+   "done": "完了",
+   "downloaded": "ダウンロード済み",
+   "downloading": "ダウンロード中… %1$d%%",
+   "installing": "確認してインストール中…",
+   "languages": "言語",
+   "onb_kb_title": "Voilà Speech をキーボードに設定",
+   "onb_lang_body": "最初の 1 回だけ、%1$s MB。その後はすべてオフラインで動作します。",
+   "onb_lang_title": "言語をダウンロード",
+   "onb_mic_body": "Voilà Speech が聞き取るのは音声入力中だけです。データはすべて端末内に残ります。",
+   "onb_mic_title": "マイクを許可",
+   "speak_now": "お話しください…",
+   "start_listening": "聞き取りを開始",
+   "status_error": "問題が発生しました",
+   "status_no_permission": "マイクが許可されていません"
+  },
+  "emoji": {
+   "body": "Enter を長押しして選び、そのまま話し続けられます。",
+   "title": "絵文字も長押しひとつ"
+  },
+  "everywhere": {
+   "body": "画面の上に開き、聞き取って、テキストを渡します。",
+   "title": "いつものアプリで音声入力"
+  },
+  "keyboard": {
+   "body": "Voilà Speech をキーボードとして使い、どのテキスト欄にも音声で入力できます。",
+   "title": "音声キーボード"
+  },
+  "languages": {
+   "body": "一度ダウンロードすれば、通信なしで音声入力。",
+   "title": "60以上の言語をオフラインで"
+  },
+  "private": {
+   "body": "クラウドなし、アカウントなし、追跡なし。",
+   "title": "あなたの声は端末の中だけ"
+  },
+  "sample": "パンとトマトとおいしいオリーブオイルがまだ必要です。ケーキは帰りに受け取ります。",
+  "speak": "話すだけで、",
+  "summary": "オフラインの音声文字変換。すばやく、プライベートに",
+  "write": "*文字になる*"
+ },
+ "ka": {
+  "app": {
+   "cancel": "გაუქმება",
+   "done": "მზადაა",
+   "downloaded": "ჩამოტვირთულია",
+   "downloading": "იტვირთება… %1$d%%",
+   "installing": "მოწმდება და ინსტალირდება…",
+   "languages": "ენები",
+   "onb_kb_title": "გახადეთ Voilà Speech თქვენი კლავიატურა",
+   "onb_lang_body": "ერთხელ, %1$s MB. შემდეგ ყველაფერი ინტერნეტის გარეშე მუშაობს.",
+   "onb_lang_title": "ჩამოტვირთეთ ენა",
+   "onb_mic_body": "Voilà Speech უსმენს მხოლოდ კარნახის დროს. ყველაფერი თქვენს მოწყობილობაზე რჩება.",
+   "onb_mic_title": "დაუშვით მიკროფონი",
+   "speak_now": "ისაუბრეთ…",
+   "start_listening": "მოსმენის დაწყება",
+   "status_error": "რაღაც შეფერხდა",
+   "status_no_permission": "მიკროფონი არ არის დაშვებული"
+  },
+  "emoji": {
+   "body": "დააჭირეთ Enter-ს და აირჩიეთ. შემდეგ განაგრძეთ ლაპარაკი.",
+   "title": "ემოჯი ერთი დაჭერით"
+  },
+  "everywhere": {
+   "body": "იხსნება ზემოდან, უსმენს და აბრუნებს ტექსტს.",
+   "title": "ხმოვანი შეყვანა თქვენი აპებისთვის"
+  },
+  "keyboard": {
+   "body": "გამოიყენეთ Voilà Speech კლავიატურად და უკარნახეთ ნებისმიერ ტექსტურ ველში.",
+   "title": "ხმოვანი კლავიატურა"
+  },
+  "languages": {
+   "body": "ჩამოტვირთეთ ერთხელ და უკარნახეთ ქსელის გარეშე.",
+   "title": "60-ზე მეტი ენა, ყველა ოფლაინ"
+  },
+  "private": {
+   "body": "არც ღრუბელი, არც ანგარიში, არც თვალთვალი.",
+   "title": "თქვენი ხმა რჩება თქვენს ტელეფონში"
+  },
+  "sample": "კიდევ გვჭირდება პური, პომიდორი და კარგი ზეითუნის ზეთი. ტორტს სახლისკენ გზაზე წამოვიღებ.",
+  "speak": "თქვენ ლაპარაკობთ,",
+  "summary": "მეტყველება ტექსტად ინტერნეტის გარეშე. მყისიერად. პირადულად",
+  "write": "ის *წერს*"
+ },
+ "kk": {
+  "app": {
+   "cancel": "Бас тарту",
+   "done": "Дайын",
+   "downloaded": "Жүктеп алынды",
+   "downloading": "Жүктелуде… %1$d%%",
+   "installing": "Тексеріліп, орнатылуда…",
+   "languages": "Тілдер",
+   "onb_kb_title": "Voilà Speech қолданбасын пернетақтаңыз етіңіз",
+   "onb_lang_body": "Бір рет, %1$s МБ. Содан кейін бәрі офлайн жұмыс істейді.",
+   "onb_lang_title": "Тілді жүктеп алыңыз",
+   "onb_mic_body": "Voilà Speech тек айтып жазған кезде ғана тыңдайды. Бәрі құрылғыңызда қалады.",
+   "onb_mic_title": "Микрофонға рұқсат беріңіз",
+   "speak_now": "Қазір сөйлеңіз…",
+   "start_listening": "Тыңдауды бастау",
+   "status_error": "Бірдеңе дұрыс болмады",
+   "status_no_permission": "Микрофонға рұқсат жоқ"
+  },
+  "emoji": {
+   "body": "Enter пернесін басып тұрып таңдаңыз. Сосын сөйлей беріңіз.",
+   "title": "Эмодзи бір басумен"
+  },
+  "everywhere": {
+   "body": "Үстінен ашылады, тыңдайды және мәтінді қайтарады.",
+   "title": "Қолданбаларыңызға дауыспен енгізу"
+  },
+  "keyboard": {
+   "body": "Voilà Speech қолданбасын пернетақта ретінде пайдаланып, кез келген мәтін өрісіне айтып жазыңыз.",
+   "title": "Дауыстық пернетақта"
+  },
+  "languages": {
+   "body": "Бір рет жүктеп алып, желісіз айтып жазыңыз.",
+   "title": "60-тан астам тіл, бәрі офлайн"
+  },
+  "private": {
+   "body": "Бұлт жоқ, аккаунт жоқ, бақылау жоқ.",
+   "title": "Дауысыңыз қалады телефоныңызда"
+  },
+  "sample": "Бізге әлі нан, қызанақ және жақсы зәйтүн майы керек. Тортты үйге қайтар жолда алып кетемін.",
+  "speak": "Сіз айтасыз,",
+  "summary": "Сөзді мәтінге офлайн айналдыру. Лезде. Құпия",
+  "write": "ол *жазады*"
+ },
+ "km": {
+  "app": {
+   "cancel": "បោះបង់",
+   "done": "រួចរាល់",
+   "downloaded": "បានទាញយក",
+   "downloading": "កំពុងទាញយក… %1$d%%",
+   "installing": "កំពុងផ្ទៀងផ្ទាត់ និងដំឡើង…",
+   "languages": "ភាសា",
+   "onb_kb_title": "ធ្វើឱ្យ Voilà Speech ជាក្ដារចុចរបស់អ្នក",
+   "onb_lang_body": "តែម្ដងប៉ុណ្ណោះ %1$s MB។ បន្ទាប់មកអ្វីៗដំណើរការក្រៅបណ្ដាញ។",
+   "onb_lang_title": "ទាញយកភាសាមួយ",
+   "onb_mic_body": "Voilà Speech ស្ដាប់តែពេលអ្នកនិយាយសរសេរប៉ុណ្ណោះ។ អ្វីៗទាំងអស់នៅលើឧបករណ៍របស់អ្នក។",
+   "onb_mic_title": "អនុញ្ញាតមីក្រូហ្វូន",
+   "speak_now": "និយាយឥឡូវនេះ…",
+   "start_listening": "ចាប់ផ្ដើមស្ដាប់",
+   "status_error": "មានបញ្ហាអ្វីមួយ",
+   "status_no_permission": "មិនបានអនុញ្ញាតមីក្រូហ្វូន"
+  },
+  "emoji": {
+   "body": "ចុច Enter ឱ្យជាប់ ហើយជ្រើសរើស។ រួចបន្តនិយាយ។",
+   "title": "រូបអារម្មណ៍ ចុចតែម្តង"
+  },
+  "everywhere": {
+   "body": "បើកពីលើ ស្តាប់ ហើយប្រគល់អត្ថបទមកវិញ។",
+   "title": "បញ្ចូលសំឡេងសម្រាប់ កម្មវិធីរបស់អ្នក"
+  },
+  "keyboard": {
+   "body": "ប្រើ Voilà Speech ជាក្ដារចុច ហើយនិយាយសរសេរក្នុងប្រអប់អត្ថបទណាមួយ។",
+   "title": "ក្ដារចុចសំឡេង"
+  },
+  "languages": {
+   "body": "ទាញយកម្តង រួចនិយាយសរសេរដោយគ្មានបណ្តាញ។",
+   "title": "ជាង 60 ភាសា ទាំងអស់គ្មានអ៊ីនធឺណិត"
+  },
+  "private": {
+   "body": "គ្មានក្លោដ គ្មានគណនី គ្មានការតាមដាន។",
+   "title": "សំឡេងរបស់អ្នកនៅ ក្នុងទូរសព្ទអ្នក"
+  },
+  "sample": "យើងនៅត្រូវការនំប៉័ង ប៉េងប៉ោះ និងប្រេងអូលីវល្អ។ ខ្ញុំនឹងយកនំខេកតាមផ្លូវទៅផ្ទះ។",
+  "speak": "អ្នកនិយាយ",
+  "summary": "បំប្លែងសំដីទៅជាអត្ថបទក្រៅបណ្ដាញ។ ភ្លាមៗ។ ឯកជន",
+  "write": "វា*សរសេរ*"
+ },
+ "kn": {
+  "app": {
+   "cancel": "ರದ್ದುಮಾಡಿ",
+   "done": "ಮುಗಿದಿದೆ",
+   "downloaded": "ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ",
+   "downloading": "ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ… %1$d%%",
+   "installing": "ಪರಿಶೀಲಿಸಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗುತ್ತಿದೆ…",
+   "languages": "ಭಾಷೆಗಳು",
+   "onb_kb_title": "Voilà Speech ಅನ್ನು ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಮಾಡಿಕೊಳ್ಳಿ",
+   "onb_lang_body": "ಒಮ್ಮೆ ಮಾತ್ರ, %1$s MB. ನಂತರ ಎಲ್ಲವೂ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+   "onb_lang_title": "ಒಂದು ಭಾಷೆಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+   "onb_mic_body": "ನೀವು ಡಿಕ್ಟೇಟ್ ಮಾಡುವಾಗ ಮಾತ್ರ Voilà Speech ಆಲಿಸುತ್ತದೆ. ಎಲ್ಲವೂ ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ.",
+   "onb_mic_title": "ಮೈಕ್ರೊಫೋನ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ",
+   "speak_now": "ಈಗ ಮಾತನಾಡಿ…",
+   "start_listening": "ಆಲಿಸಲು ಪ್ರಾರಂಭಿಸಿ",
+   "status_error": "ಏನೋ ತಪ್ಪಾಗಿದೆ",
+   "status_no_permission": "ಮೈಕ್ರೊಫೋನ್‌ಗೆ ಅನುಮತಿ ಇಲ್ಲ"
+  },
+  "emoji": {
+   "body": "Enter ಒತ್ತಿ ಹಿಡಿದು ಆರಿಸಿ. ನಂತರ ಮಾತು ಮುಂದುವರಿಸಿ.",
+   "title": "ಎಮೋಜಿ, ಒಂದೇ ಒತ್ತಿನಲ್ಲಿ"
+  },
+  "everywhere": {
+   "body": "ಮೇಲೆ ತೆರೆಯುತ್ತದೆ, ಕೇಳುತ್ತದೆ, ಪಠ್ಯ ಹಿಂತಿರುಗಿಸುತ್ತದೆ.",
+   "title": "ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳಿಗೆ ಧ್ವನಿ ಇನ್‌ಪುಟ್"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ಅನ್ನು ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಆಗಿ ಬಳಸಿ ಮತ್ತು ಯಾವುದೇ ಪಠ್ಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಡಿಕ್ಟೇಟ್ ಮಾಡಿ.",
+   "title": "ಧ್ವನಿ ಕೀಬೋರ್ಡ್"
+  },
+  "languages": {
+   "body": "ಒಮ್ಮೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದೆ ಹೇಳಿ ಬರೆಯಿರಿ.",
+   "title": "60+ ಭಾಷೆಗಳು, ಎಲ್ಲವೂ ಆಫ್‌ಲೈನ್"
+  },
+  "private": {
+   "body": "ಕ್ಲೌಡ್ ಇಲ್ಲ, ಖಾತೆ ಇಲ್ಲ, ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ.",
+   "title": "ನಿಮ್ಮ ಧ್ವನಿ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ"
+  },
+  "sample": "ನಮಗೆ ಇನ್ನೂ ಬ್ರೆಡ್, ಟೊಮೆಟೊ ಮತ್ತು ಒಳ್ಳೆಯ ಆಲಿವ್ ಎಣ್ಣೆ ಬೇಕು. ಮನೆಗೆ ಬರುವಾಗ ನಾನು ಕೇಕ್ ತರುತ್ತೇನೆ.",
+  "speak": "ನೀವು ಮಾತನಾಡಿ,",
+  "summary": "ಆಫ್‌ಲೈನ್ ಮಾತಿನಿಂದ ಪಠ್ಯ. ತಕ್ಷಣ. ಖಾಸಗಿ",
+  "write": "ಅದು *ಬರೆಯುತ್ತದೆ*"
+ },
+ "ko": {
+  "app": {
+   "cancel": "취소",
+   "done": "완료",
+   "downloaded": "다운로드됨",
+   "downloading": "다운로드 중… %1$d%%",
+   "installing": "확인 및 설치 중…",
+   "languages": "언어",
+   "onb_kb_title": "Voilà Speech를 키보드로 설정",
+   "onb_lang_body": "한 번만 %1$s MB. 그 후에는 모두 오프라인으로 작동합니다.",
+   "onb_lang_title": "언어 다운로드",
+   "onb_mic_body": "Voilà Speech는 받아쓰는 동안에만 듣습니다. 모든 데이터는 기기에 남습니다.",
+   "onb_mic_title": "마이크 허용",
+   "speak_now": "지금 말하세요…",
+   "start_listening": "듣기 시작",
+   "status_error": "문제가 발생했습니다",
+   "status_no_permission": "마이크가 허용되지 않음"
+  },
+  "emoji": {
+   "body": "Enter를 길게 눌러 고르고 계속 말하세요.",
+   "title": "이모지도 한 번 길게 눌러"
+  },
+  "everywhere": {
+   "body": "화면 위에 열려 듣고 텍스트를 돌려줍니다.",
+   "title": "내 앱에서 쓰는 음성 입력"
+  },
+  "keyboard": {
+   "body": "Voilà Speech를 키보드로 사용해 모든 텍스트 입력란에 받아쓰세요.",
+   "title": "음성 키보드"
+  },
+  "languages": {
+   "body": "한 번만 다운로드하면 네트워크 없이 받아씁니다.",
+   "title": "60개 이상의 언어, 모두 오프라인"
+  },
+  "private": {
+   "body": "클라우드도, 계정도, 추적도 없습니다.",
+   "title": "내 목소리는 내 휴대폰에만"
+  },
+  "sample": "빵과 토마토, 좋은 올리브유가 아직 필요해요. 케이크는 집에 가는 길에 찾아갈게요.",
+  "speak": "말하면",
+  "summary": "오프라인 음성 텍스트 변환. 즉시. 비공개",
+  "write": "*글이 됩니다*"
+ },
+ "ky": {
+  "app": {
+   "cancel": "Жокко чыгаруу",
+   "done": "Даяр",
+   "downloaded": "Жүктөлүп алынды",
+   "downloading": "Жүктөлүүдө… %1$d%%",
+   "installing": "Текшерилип, орнотулууда…",
+   "languages": "Тилдер",
+   "onb_kb_title": "Voilà Speech колдонмосун баскычтобуңуз кылыңыз",
+   "onb_lang_body": "Бир жолу, %1$s МБ. Андан кийин баары оффлайн иштейт.",
+   "onb_lang_title": "Тил жүктөп алыңыз",
+   "onb_mic_body": "Voilà Speech сиз айтып жаздырып жатканда гана угат. Баары түзмөгүңүздө калат.",
+   "onb_mic_title": "Микрофонго уруксат бериңиз",
+   "speak_now": "Азыр сүйлөңүз…",
+   "start_listening": "Угууну баштоо",
+   "status_error": "Бир жерден ката кетти",
+   "status_no_permission": "Микрофонго уруксат жок"
+  },
+  "emoji": {
+   "body": "Enterди басып туруп тандаңыз. Анан сүйлөй бериңиз.",
+   "title": "Эмодзи бир басуу менен"
+  },
+  "everywhere": {
+   "body": "Үстүнөн ачылат, угат жана текстти кайтарат.",
+   "title": "Колдонмолоруңузга үн менен киргизүү"
+  },
+  "keyboard": {
+   "body": "Voilà Speech колдонмосун баскычтоп катары колдонуп, каалаган текст талаасына айтып жаздырыңыз.",
+   "title": "Үн баскычтобу"
+  },
+  "languages": {
+   "body": "Бир жолу жүктөп алып, тармаксыз айтып жазыңыз.",
+   "title": "60тан ашык тил, баары оффлайн"
+  },
+  "private": {
+   "body": "Булут жок, аккаунт жок, көз салуу жок.",
+   "title": "Үнүңүз калат телефонуңузда"
+  },
+  "sample": "Бизге дагы нан, помидор жана жакшы зайтун майы керек. Тортту үйгө кайтып баратып алып кетем.",
+  "speak": "Сиз сүйлөйсүз,",
+  "summary": "Сөздү текстке оффлайн айландыруу. Заматта. Купуя",
+  "write": "ал *жазат*"
+ },
+ "lo": {
+  "app": {
+   "cancel": "ຍົກເລີກ",
+   "done": "ແລ້ວໆ",
+   "downloaded": "ດາວໂຫຼດແລ້ວ",
+   "downloading": "ກຳລັງດາວໂຫຼດ… %1$d%%",
+   "installing": "ກຳລັງກວດສອບ ແລະ ຕິດຕັ້ງ…",
+   "languages": "ພາສາ",
+   "onb_kb_title": "ຕັ້ງ Voilà Speech ເປັນແປ້ນພິມຂອງທ່ານ",
+   "onb_lang_body": "ຄັ້ງດຽວ, %1$s MB. ຫຼັງຈາກນັ້ນທຸກຢ່າງເຮັດວຽກແບບອອບລາຍ.",
+   "onb_lang_title": "ດາວໂຫຼດພາສາ",
+   "onb_mic_body": "Voilà Speech ຟັງສະເພາະຕອນທີ່ທ່ານບອກໃຫ້ພິມ. ທຸກຢ່າງຢູ່ໃນອຸປະກອນຂອງທ່ານ.",
+   "onb_mic_title": "ອະນຸຍາດໄມໂຄຣໂຟນ",
+   "speak_now": "ເວົ້າໄດ້ເລີຍ…",
+   "start_listening": "ເລີ່ມຟັງ",
+   "status_error": "ມີບາງຢ່າງຜິດພາດ",
+   "status_no_permission": "ບໍ່ໄດ້ອະນຸຍາດໄມໂຄຣໂຟນ"
+  },
+  "emoji": {
+   "body": "ກົດ Enter ຄ້າງໄວ້ ແລ້ວເລືອກ. ຈາກນັ້ນເວົ້າຕໍ່.",
+   "title": "ອີໂມຈິ ກົດຄ້າງຄັ້ງດຽວ"
+  },
+  "everywhere": {
+   "body": "ເປີດຂຶ້ນມາ, ຟັງ ແລະ ສົ່ງຂໍ້ຄວາມຄືນ.",
+   "title": "ປ້ອນຂໍ້ມູນດ້ວຍສຽງ ສຳລັບແອັບຂອງທ່ານ"
+  },
+  "keyboard": {
+   "body": "ໃຊ້ Voilà Speech ເປັນແປ້ນພິມ ແລະ ບອກໃຫ້ພິມໃນຊ່ອງຂໍ້ຄວາມໃດກໍໄດ້.",
+   "title": "ແປ້ນພິມສຽງ"
+  },
+  "languages": {
+   "body": "ດາວໂຫຼດຄັ້ງດຽວ ແລ້ວບອກໃຫ້ຂຽນໄດ້ໂດຍບໍ່ມີເຄືອຂ່າຍ.",
+   "title": "ຫຼາຍກວ່າ 60 ພາສາ ທັງໝົດອອບລາຍ"
+  },
+  "private": {
+   "body": "ບໍ່ມີຄລາວ, ບໍ່ມີບັນຊີ, ບໍ່ມີການຕິດຕາມ.",
+   "title": "ສຽງຂອງທ່ານຢູ່ ໃນໂທລະສັບຂອງທ່ານ"
+  },
+  "sample": "ພວກເຮົາຍັງຕ້ອງການເຂົ້າຈີ່, ໝາກເລັ່ນ ແລະ ນ້ຳມັນໝາກກອກດີໆ. ຂ້ອຍຈະໄປເອົາເຄັກຕອນກັບບ້ານ.",
+  "speak": "ທ່ານເວົ້າ",
+  "summary": "ປ່ຽນສຽງເປັນຂໍ້ຄວາມແບບອອບລາຍ. ທັນທີ. ເປັນສ່ວນຕົວ",
+  "write": "ມັນ*ຂຽນ*"
+ },
+ "lt": {
+  "app": {
+   "cancel": "Atšaukti",
+   "done": "Atlikta",
+   "downloaded": "Atsisiųsta",
+   "downloading": "Atsisiunčiama… %1$d %%",
+   "installing": "Tikrinama ir diegiama…",
+   "languages": "Kalbos",
+   "onb_kb_title": "Naudokite „Voilà Speech“ kaip klaviatūrą",
+   "onb_lang_body": "Vieną kartą, %1$s MB. Po to viskas veikia be interneto.",
+   "onb_lang_title": "Atsisiųskite kalbą",
+   "onb_mic_body": "„Voilà Speech“ klausosi tik jums diktuojant. Viskas lieka jūsų įrenginyje.",
+   "onb_mic_title": "Leiskite mikrofoną",
+   "speak_now": "Kalbėkite dabar…",
+   "start_listening": "Pradėti klausytis",
+   "status_error": "Kažkas nepavyko",
+   "status_no_permission": "Mikrofonas neleidžiamas"
+  },
+  "emoji": {
+   "body": "Palaikykite „Enter“ ir pasirinkite. Tada kalbėkite toliau.",
+   "title": "Jaustukai vienu paspaudimu"
+  },
+  "everywhere": {
+   "body": "Atsidaro viršuje, klauso ir grąžina tekstą.",
+   "title": "Įvestis balsu jūsų programoms"
+  },
+  "keyboard": {
+   "body": "Naudokite „Voilà Speech“ kaip klaviatūrą ir diktuokite bet kuriame teksto lauke.",
+   "title": "Klaviatūra balsu"
+  },
+  "languages": {
+   "body": "Atsisiųskite kartą ir diktuokite be tinklo.",
+   "title": "Daugiau nei 60 kalbų, visos neprisijungus"
+  },
+  "private": {
+   "body": "Jokios debesijos, jokios paskyros, jokio sekimo.",
+   "title": "Jūsų balsas lieka jūsų telefone"
+  },
+  "sample": "Mums dar reikia duonos, pomidorų ir gero alyvuogių aliejaus. Tortą paimsiu pakeliui namo.",
+  "speak": "Jūs kalbate,",
+  "summary": "Kalba tekstu be interneto. Iškart. Privačiai",
+  "write": "jis *rašo*"
+ },
+ "lv": {
+  "app": {
+   "cancel": "Atcelt",
+   "done": "Gatavs",
+   "downloaded": "Lejupielādēta",
+   "downloading": "Lejupielādē… %1$d%%",
+   "installing": "Pārbauda un instalē…",
+   "languages": "Valodas",
+   "onb_kb_title": "Iestatiet Voilà Speech kā savu tastatūru",
+   "onb_lang_body": "Vienreiz, %1$s MB. Pēc tam viss darbojas bezsaistē.",
+   "onb_lang_title": "Lejupielādējiet valodu",
+   "onb_mic_body": "Voilà Speech klausās tikai diktēšanas laikā. Viss paliek jūsu ierīcē.",
+   "onb_mic_title": "Atļaujiet mikrofonu",
+   "speak_now": "Runājiet tagad…",
+   "start_listening": "Sākt klausīties",
+   "status_error": "Radās kļūda",
+   "status_no_permission": "Mikrofons nav atļauts"
+  },
+  "emoji": {
+   "body": "Turiet Enter un izvēlieties. Tad runājiet tālāk.",
+   "title": "Emocijzīmes ar vienu pieskārienu"
+  },
+  "everywhere": {
+   "body": "Atveras virspusē, klausās un atdod tekstu.",
+   "title": "Balss ievade jūsu lietotnēm"
+  },
+  "keyboard": {
+   "body": "Izmantojiet Voilà Speech kā tastatūru un diktējiet jebkurā teksta laukā.",
+   "title": "Balss tastatūra"
+  },
+  "languages": {
+   "body": "Lejupielādējiet vienreiz un diktējiet bez tīkla.",
+   "title": "Vairāk nekā 60 valodu, visas bezsaistē"
+  },
+  "private": {
+   "body": "Bez mākoņa, bez konta, bez izsekošanas.",
+   "title": "Jūsu balss paliek jūsu tālrunī"
+  },
+  "sample": "Mums vēl vajag maizi, tomātus un labu olīveļļu. Kūku paņemšu mājupceļā.",
+  "speak": "Jūs runājat,",
+  "summary": "Runa tekstā bezsaistē. Uzreiz. Privāti",
+  "write": "tas *raksta*"
+ },
+ "mk": {
+  "app": {
+   "cancel": "Откажи",
+   "done": "Готово",
+   "downloaded": "Преземени",
+   "downloading": "Се презема… %1$d %%",
+   "installing": "Се проверува и инсталира…",
+   "languages": "Јазици",
+   "onb_kb_title": "Нека Voilà Speech биде ваша тастатура",
+   "onb_lang_body": "Еднаш, %1$s MB. Потоа сè работи офлајн.",
+   "onb_lang_title": "Преземете јазик",
+   "onb_mic_body": "Voilà Speech слуша само додека диктирате. Сè останува на вашиот уред.",
+   "onb_mic_title": "Дозволете микрофон",
+   "speak_now": "Зборувајте…",
+   "start_listening": "Почни да слушаш",
+   "status_error": "Нешто тргна наопаку",
+   "status_no_permission": "Микрофонот не е дозволен"
+  },
+  "emoji": {
+   "body": "Задржете Enter и изберете. Потоа продолжете да зборувате.",
+   "title": "Емоџи со едно држење"
+  },
+  "everywhere": {
+   "body": "Се отвора одозгора, слуша и го враќа текстот.",
+   "title": "Гласовен внес за вашите апликации"
+  },
+  "keyboard": {
+   "body": "Користете Voilà Speech како тастатура и диктирајте во секое поле за текст.",
+   "title": "Гласовна тастатура"
+  },
+  "languages": {
+   "body": "Преземете еднаш, па диктирајте без мрежа.",
+   "title": "Над 60 јазици, сите офлајн"
+  },
+  "private": {
+   "body": "Без облак, без сметка, без следење.",
+   "title": "Вашиот глас останува на телефонот"
+  },
+  "sample": "Уште ни требаат леб, домати и добро маслиново масло. Тортата ќе ја земам на пат кон дома.",
+  "speak": "Вие зборувате,",
+  "summary": "Говор во текст офлајн. Веднаш. Приватно",
+  "write": "тој *пишува*"
+ },
+ "ml": {
+  "app": {
+   "cancel": "റദ്ദാക്കുക",
+   "done": "പൂർത്തിയായി",
+   "downloaded": "ഡൗൺലോഡ് ചെയ്തു",
+   "downloading": "ഡൗൺലോഡ് ചെയ്യുന്നു… %1$d%%",
+   "installing": "പരിശോധിച്ച് ഇൻസ്റ്റാൾ ചെയ്യുന്നു…",
+   "languages": "ഭാഷകൾ",
+   "onb_kb_title": "Voilà Speech നിങ്ങളുടെ കീബോർഡാക്കുക",
+   "onb_lang_body": "ഒരിക്കൽ മാത്രം, %1$s MB. അതിനുശേഷം എല്ലാം ഓഫ്‌ലൈനിൽ പ്രവർത്തിക്കും.",
+   "onb_lang_title": "ഒരു ഭാഷ ഡൗൺലോഡ് ചെയ്യുക",
+   "onb_mic_body": "നിങ്ങൾ പറഞ്ഞെഴുതുമ്പോൾ മാത്രമേ Voilà Speech കേൾക്കൂ. എല്ലാം നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ നിൽക്കും.",
+   "onb_mic_title": "മൈക്രോഫോൺ അനുവദിക്കുക",
+   "speak_now": "ഇപ്പോൾ സംസാരിക്കൂ…",
+   "start_listening": "കേൾക്കാൻ തുടങ്ങുക",
+   "status_error": "എന്തോ പിശക് സംഭവിച്ചു",
+   "status_no_permission": "മൈക്രോഫോൺ അനുവദിച്ചിട്ടില്ല"
+  },
+  "emoji": {
+   "body": "Enter അമർത്തിപ്പിടിച്ച് തിരഞ്ഞെടുക്കൂ. തുടർന്ന് സംസാരിക്കൂ.",
+   "title": "ഇമോജി, ഒറ്റ അമർത്തലിൽ"
+  },
+  "everywhere": {
+   "body": "മുകളിൽ തുറക്കും, കേൾക്കും, ടെക്സ്റ്റ് തിരികെ നൽകും.",
+   "title": "നിങ്ങളുടെ ആപ്പുകൾക്ക് വോയ്‌സ് ഇൻപുട്ട്"
+  },
+  "keyboard": {
+   "body": "Voilà Speech നിങ്ങളുടെ കീബോർഡായി ഉപയോഗിച്ച് ഏത് ടെക്സ്റ്റ് ഫീൽഡിലും പറഞ്ഞെഴുതുക.",
+   "title": "വോയ്‌സ് കീബോർഡ്"
+  },
+  "languages": {
+   "body": "ഒരിക്കൽ ഡൗൺലോഡ് ചെയ്യൂ, പിന്നെ നെറ്റ്‌വർക്ക് വേണ്ട.",
+   "title": "60+ ഭാഷകൾ, എല്ലാം ഓഫ്‌ലൈനിൽ"
+  },
+  "private": {
+   "body": "ക്ലൗഡില്ല, അക്കൗണ്ടില്ല, ട്രാക്കിംഗില്ല.",
+   "title": "നിങ്ങളുടെ ശബ്ദം ഫോണിൽ തന്നെ"
+  },
+  "sample": "നമുക്ക് ഇനിയും ബ്രെഡും തക്കാളിയും നല്ല ഒലിവ് ഓയിലും വേണം. വീട്ടിലേക്കുള്ള വഴിയിൽ ഞാൻ കേക്ക് വാങ്ങാം.",
+  "speak": "നിങ്ങൾ സംസാരിക്കൂ,",
+  "summary": "ഓഫ്‌ലൈനിൽ സംസാരത്തിൽ നിന്ന് ടെക്സ്റ്റ്. തൽക്ഷണം. സ്വകാര്യം",
+  "write": "അത് *എഴുതും*"
+ },
+ "mr": {
+  "app": {
+   "cancel": "रद्द करा",
+   "done": "झाले",
+   "downloaded": "डाउनलोड केलेल्या",
+   "downloading": "डाउनलोड होत आहे… %1$d%%",
+   "installing": "तपासत आहे आणि इंस्टॉल करत आहे…",
+   "languages": "भाषा",
+   "onb_kb_title": "Voilà Speech ला तुमचा कीबोर्ड बनवा",
+   "onb_lang_body": "फक्त एकदाच, %1$s MB. त्यानंतर सर्व काही ऑफलाइन चालते.",
+   "onb_lang_title": "एक भाषा डाउनलोड करा",
+   "onb_mic_body": "तुम्ही बोलून लिहिताना फक्त Voilà Speech ऐकते. सर्व काही तुमच्या डिव्हाइसवरच राहते.",
+   "onb_mic_title": "मायक्रोफोनला परवानगी द्या",
+   "speak_now": "आता बोला…",
+   "start_listening": "ऐकणे सुरू करा",
+   "status_error": "काहीतरी चुकले",
+   "status_no_permission": "मायक्रोफोनला परवानगी नाही"
+  },
+  "emoji": {
+   "body": "Enter दाबून ठेवा आणि निवडा. मग बोलत राहा.",
+   "title": "इमोजी, एका दाबात"
+  },
+  "everywhere": {
+   "body": "वर उघडते, ऐकते आणि मजकूर परत देते.",
+   "title": "तुमच्या ॲप्ससाठी व्हॉइस इनपुट"
+  },
+  "keyboard": {
+   "body": "Voilà Speech तुमचा कीबोर्ड म्हणून वापरा आणि कोणत्याही मजकूर फील्डमध्ये बोलून लिहा.",
+   "title": "व्हॉइस कीबोर्ड"
+  },
+  "languages": {
+   "body": "एकदा डाउनलोड करा, मग नेटवर्कशिवाय बोलून लिहा.",
+   "title": "60+ भाषा, सर्व ऑफलाइन"
+  },
+  "private": {
+   "body": "क्लाउड नाही, खाते नाही, ट्रॅकिंग नाही.",
+   "title": "तुमचा आवाज राहतो तुमच्या फोनमध्ये"
+  },
+  "sample": "आपल्याला अजून ब्रेड, टोमॅटो आणि चांगले ऑलिव्ह तेल हवे आहे. घरी येताना मी केक घेऊन येईन.",
+  "speak": "तुम्ही बोला,",
+  "summary": "ऑफलाइन बोलण्यातून मजकूर. झटपट. खाजगी",
+  "write": "ते *लिहील*"
+ },
+ "ms": {
+  "app": {
+   "cancel": "Batal",
+   "done": "Selesai",
+   "downloaded": "Dimuat turun",
+   "downloading": "Memuat turun… %1$d%%",
+   "installing": "Mengesahkan dan memasang…",
+   "languages": "Bahasa",
+   "onb_kb_title": "Jadikan Voilà Speech papan kekunci anda",
+   "onb_lang_body": "Sekali sahaja, %1$s MB. Selepas itu semuanya berfungsi luar talian.",
+   "onb_lang_title": "Muat turun bahasa",
+   "onb_mic_body": "Voilà Speech hanya mendengar semasa anda mengimlak. Semuanya kekal pada peranti anda.",
+   "onb_mic_title": "Benarkan mikrofon",
+   "speak_now": "Bercakap sekarang…",
+   "start_listening": "Mula mendengar",
+   "status_error": "Ada masalah berlaku",
+   "status_no_permission": "Mikrofon tidak dibenarkan"
+  },
+  "emoji": {
+   "body": "Tahan Enter dan pilih. Kemudian terus bercakap.",
+   "title": "Emoji dengan sekali tekan"
+  },
+  "everywhere": {
+   "body": "Dibuka di atas, mendengar, lalu memulangkan teks.",
+   "title": "Input suara untuk apl anda"
+  },
+  "keyboard": {
+   "body": "Gunakan Voilà Speech sebagai papan kekunci dan imlakan ke mana-mana medan teks.",
+   "title": "Papan kekunci suara"
+  },
+  "languages": {
+   "body": "Muat turun sekali, kemudian imlak tanpa rangkaian.",
+   "title": "60+ bahasa, semuanya luar talian"
+  },
+  "private": {
+   "body": "Tiada awan, tiada akaun, tiada penjejakan.",
+   "title": "Suara anda kekal dalam telefon anda"
+  },
+  "sample": "Kita masih perlukan roti, tomato dan minyak zaitun yang baik. Saya akan ambil kek dalam perjalanan pulang.",
+  "speak": "Anda bercakap,",
+  "summary": "Pertuturan ke teks luar talian. Serta-merta. Peribadi",
+  "write": "telefon *menulis*"
+ },
+ "my": {
+  "app": {
+   "cancel": "မလုပ်တော့",
+   "done": "ပြီးပါပြီ",
+   "downloaded": "ဒေါင်းလုဒ်လုပ်ပြီး",
+   "downloading": "ဒေါင်းလုဒ်လုပ်နေသည်… %1$d%%",
+   "installing": "စစ်ဆေးပြီး ထည့်သွင်းနေသည်…",
+   "languages": "ဘာသာစကားများ",
+   "onb_kb_title": "Voilà Speech ကို သင့်ကီးဘုတ်အဖြစ် သတ်မှတ်ပါ",
+   "onb_lang_body": "တစ်ကြိမ်တည်း၊ %1$s MB။ ထို့နောက် အားလုံး အော့ဖ်လိုင်း အလုပ်လုပ်ပါသည်။",
+   "onb_lang_title": "ဘာသာစကား ဒေါင်းလုဒ်လုပ်ပါ",
+   "onb_mic_body": "သင် နှုတ်တိုက်ရေးနေချိန်တွင်သာ Voilà Speech က နားထောင်ပါသည်။ အားလုံးသည် သင့်စက်ထဲတွင်သာ ရှိပါသည်။",
+   "onb_mic_title": "မိုက်ခရိုဖုန်းကို ခွင့်ပြုပါ",
+   "speak_now": "ယခု ပြောပါ…",
+   "start_listening": "နားထောင်ခြင်း စတင်ရန်",
+   "status_error": "တစ်ခုခု မှားယွင်းသွားသည်",
+   "status_no_permission": "မိုက်ခရိုဖုန်းကို ခွင့်မပြုထားပါ"
+  },
+  "emoji": {
+   "body": "Enter ကို ဖိထားပြီး ရွေးပါ။ ပြီးနောက် ဆက်ပြောပါ။",
+   "title": "အီမိုဂျီ၊ တစ်ချက်ဖိရုံ"
+  },
+  "everywhere": {
+   "body": "အပေါ်တွင်ဖွင့်၊ နားထောင်ပြီး စာသားပြန်ပေးသည်။",
+   "title": "သင့်အက်ပ်များအတွက် အသံဖြင့်ထည့်သွင်းမှု"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ကို ကီးဘုတ်အဖြစ် သုံးပြီး မည်သည့်စာသားအကွက်တွင်မဆို နှုတ်တိုက်ရေးပါ။",
+   "title": "အသံကီးဘုတ်"
+  },
+  "languages": {
+   "body": "တစ်ကြိမ်ဒေါင်းလုဒ်လုပ်ပြီး ကွန်ရက်မလိုဘဲ ပြောရေးပါ။",
+   "title": "ဘာသာစကား ၆၀ ကျော်၊ အားလုံး အော့ဖ်လိုင်း"
+  },
+  "private": {
+   "body": "ကလောက်မရှိ၊ အကောင့်မရှိ၊ ခြေရာခံခြင်းမရှိ။",
+   "title": "သင့်အသံသည် သင့်ဖုန်းထဲတွင်သာ"
+  },
+  "sample": "ပေါင်မုန့်၊ ခရမ်းချဉ်သီးနှင့် သံလွင်ဆီကောင်းကောင်း လိုသေးတယ်။ အိမ်အပြန်လမ်းမှာ ကိတ်မုန့် ဝင်ယူခဲ့မယ်။",
+  "speak": "သင်ပြောပါ၊",
+  "summary": "အော့ဖ်လိုင်း အသံမှ စာသို့။ ချက်ချင်း။ သီးသန့်",
+  "write": "၎င်းက *ရေးပေးမည်*"
+ },
+ "nl": {
+  "app": {
+   "cancel": "Annuleren",
+   "done": "Klaar",
+   "downloaded": "Gedownload",
+   "downloading": "Downloaden… %1$d%%",
+   "installing": "Controleren en installeren…",
+   "languages": "Talen",
+   "onb_kb_title": "Maak van Voilà Speech je toetsenbord",
+   "onb_lang_body": "Eenmalig %1$s MB. Daarna werkt alles offline.",
+   "onb_lang_title": "Taal downloaden",
+   "onb_mic_body": "Voilà Speech luistert alleen terwijl je dicteert. Alles blijft op je apparaat.",
+   "onb_mic_title": "Microfoon toestaan",
+   "speak_now": "Spreek nu…",
+   "start_listening": "Luisteren starten",
+   "status_error": "Er is iets misgegaan",
+   "status_no_permission": "Microfoon niet toegestaan"
+  },
+  "emoji": {
+   "body": "Houd Enter ingedrukt en kies. Praat dan verder.",
+   "title": "Emoji’s met één druk"
+  },
+  "everywhere": {
+   "body": "Opent erbovenop, luistert en geeft de tekst terug.",
+   "title": "Spraakinvoer voor jouw apps"
+  },
+  "keyboard": {
+   "body": "Gebruik Voilà Speech als toetsenbord en dicteer in elk tekstveld.",
+   "title": "Spraaktoetsenbord"
+  },
+  "languages": {
+   "body": "Eén keer downloaden, daarna dicteren zonder netwerk.",
+   "title": "Meer dan 60 talen, allemaal offline"
+  },
+  "private": {
+   "body": "Geen cloud, geen account, geen tracking.",
+   "title": "Je stem blijft op je telefoon"
+  },
+  "sample": "We hebben nog brood, tomaten en goede olijfolie nodig. Ik haal de taart op de terugweg op.",
+  "speak": "Jij praat,",
+  "summary": "Spraak naar tekst, offline. Direct. Privé",
+  "write": "je telefoon *schrijft*"
+ },
+ "no": {
+  "app": {
+   "cancel": "Avbryt",
+   "done": "Ferdig",
+   "downloaded": "Lastet ned",
+   "downloading": "Laster ned… %1$d %%",
+   "installing": "Kontrollerer og installerer…",
+   "languages": "Språk",
+   "onb_kb_title": "Gjør Voilà Speech til tastaturet ditt",
+   "onb_lang_body": "Én gang, %1$s MB. Deretter fungerer alt uten nett.",
+   "onb_lang_title": "Last ned et språk",
+   "onb_mic_body": "Voilà Speech lytter bare mens du dikterer. Alt blir på enheten din.",
+   "onb_mic_title": "Tillat mikrofonen",
+   "speak_now": "Snakk nå…",
+   "start_listening": "Begynn å lytte",
+   "status_error": "Noe gikk galt",
+   "status_no_permission": "Mikrofonen er ikke tillatt"
+  },
+  "emoji": {
+   "body": "Hold inne Enter og velg. Snakk så videre.",
+   "title": "Emojier med ett trykk"
+  },
+  "everywhere": {
+   "body": "Åpnes oppå, lytter og gir teksten tilbake.",
+   "title": "Taleinndata for appene dine"
+  },
+  "keyboard": {
+   "body": "Bruk Voilà Speech som tastatur og dikter i alle tekstfelt.",
+   "title": "Taletastatur"
+  },
+  "languages": {
+   "body": "Last ned én gang, og dikter uten nettverk.",
+   "title": "Over 60 språk, alle uten nett"
+  },
+  "private": {
+   "body": "Ingen sky, ingen konto, ingen sporing.",
+   "title": "Stemmen din blir på telefonen"
+  },
+  "sample": "Vi trenger fortsatt brød, tomater og god olivenolje. Jeg henter kaken på vei hjem.",
+  "speak": "Du snakker.",
+  "summary": "Tale til tekst uten nett. Straks. Privat",
+  "write": "Den *skriver*."
+ },
+ "or": {
+  "app": {
+   "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+   "done": "ହୋଇଗଲା",
+   "downloaded": "ଡାଉନଲୋଡ୍ ହୋଇଛି",
+   "downloading": "ଡାଉନଲୋଡ୍ ହେଉଛି… %1$d%%",
+   "installing": "ଯାଞ୍ଚ କରି ଇନଷ୍ଟଲ୍ କରାଯାଉଛି…",
+   "languages": "ଭାଷା",
+   "onb_kb_title": "Voilà Speech କୁ ଆପଣଙ୍କ କୀବୋର୍ଡ କରନ୍ତୁ",
+   "onb_lang_body": "କେବଳ ଥରେ, %1$s MB। ତା’ପରେ ସବୁକିଛି ଅଫଲାଇନରେ କାମ କରେ।",
+   "onb_lang_title": "ଏକ ଭାଷା ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+   "onb_mic_body": "ଆପଣ କହି ଲେଖୁଥିବା ବେଳେ ହିଁ Voilà Speech ଶୁଣେ। ସବୁକିଛି ଆପଣଙ୍କ ଡିଭାଇସରେ ରହେ।",
+   "onb_mic_title": "ମାଇକ୍ରୋଫୋନକୁ ଅନୁମତି ଦିଅନ୍ତୁ",
+   "speak_now": "ଏବେ କୁହନ୍ତୁ…",
+   "start_listening": "ଶୁଣିବା ଆରମ୍ଭ କରନ୍ତୁ",
+   "status_error": "କିଛି ଭୁଲ୍ ହୋଇଗଲା",
+   "status_no_permission": "ମାଇକ୍ରୋଫୋନର ଅନୁମତି ନାହିଁ"
+  },
+  "emoji": {
+   "body": "Enter ଦବାଇ ରଖି ବାଛନ୍ତୁ। ତାପରେ କହିଚାଲନ୍ତୁ।",
+   "title": "ଇମୋଜି, ଗୋଟିଏ ଦବାଇବାରେ"
+  },
+  "everywhere": {
+   "body": "ଉପରେ ଖୋଲେ, ଶୁଣେ ଏବଂ ଲେଖା ଫେରାଇଦିଏ।",
+   "title": "ଆପଣଙ୍କ ଆପ୍ ପାଇଁ ଭଏସ୍ ଇନପୁଟ୍"
+  },
+  "keyboard": {
+   "body": "Voilà Speech କୁ ଆପଣଙ୍କ କୀବୋର୍ଡ ଭାବେ ବ୍ୟବହାର କରି ଯେକୌଣସି ଟେକ୍ସଟ୍ ଫିଲ୍ଡରେ କହି ଲେଖନ୍ତୁ।",
+   "title": "ଭଏସ୍ କୀବୋର୍ଡ"
+  },
+  "languages": {
+   "body": "ଥରେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ, ତାପରେ ନେଟୱାର୍କ ବିନା କହି ଲେଖନ୍ତୁ।",
+   "title": "60+ ଭାଷା, ସବୁ ଅଫଲାଇନ୍"
+  },
+  "private": {
+   "body": "କ୍ଲାଉଡ୍ ନାହିଁ, ଖାତା ନାହିଁ, ଟ୍ରାକିଂ ନାହିଁ।",
+   "title": "ଆପଣଙ୍କ ସ୍ୱର ରହେ ଆପଣଙ୍କ ଫୋନରେ"
+  },
+  "sample": "ଆମକୁ ଆହୁରି ପାଉଁରୁଟି, ଟମାଟୋ ଏବଂ ଭଲ ଅଲିଭ୍ ତେଲ ଦରକାର। ଘରକୁ ଫେରିବା ବେଳେ ମୁଁ କେକ୍ ନେଇ ଆସିବି।",
+  "speak": "ଆପଣ କୁହନ୍ତୁ,",
+  "summary": "ଅଫଲାଇନରେ କଥାରୁ ଲେଖା। ସଙ୍ଗେ ସଙ୍ଗେ। ବ୍ୟକ୍ତିଗତ",
+  "write": "ଏହା *ଲେଖିବ*"
+ },
+ "pa": {
+  "app": {
+   "cancel": "ਰੱਦ ਕਰੋ",
+   "done": "ਹੋ ਗਿਆ",
+   "downloaded": "ਡਾਊਨਲੋਡ ਕੀਤੀ ਗਈ",
+   "downloading": "ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ… %1$d%%",
+   "installing": "ਜਾਂਚ ਕੇ ਸਥਾਪਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…",
+   "languages": "ਭਾਸ਼ਾਵਾਂ",
+   "onb_kb_title": "Voilà Speech ਨੂੰ ਆਪਣਾ ਕੀ-ਬੋਰਡ ਬਣਾਓ",
+   "onb_lang_body": "ਸਿਰਫ਼ ਇੱਕ ਵਾਰ, %1$s MB। ਉਸ ਤੋਂ ਬਾਅਦ ਸਭ ਕੁਝ ਆਫ਼ਲਾਈਨ ਚੱਲਦਾ ਹੈ।",
+   "onb_lang_title": "ਇੱਕ ਭਾਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ",
+   "onb_mic_body": "Voilà Speech ਸਿਰਫ਼ ਉਦੋਂ ਸੁਣਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਬੋਲ ਕੇ ਲਿਖਦੇ ਹੋ। ਸਭ ਕੁਝ ਤੁਹਾਡੇ ਡੀਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ।",
+   "onb_mic_title": "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ",
+   "speak_now": "ਹੁਣ ਬੋਲੋ…",
+   "start_listening": "ਸੁਣਨਾ ਸ਼ੁਰੂ ਕਰੋ",
+   "status_error": "ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ",
+   "status_no_permission": "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ"
+  },
+  "emoji": {
+   "body": "Enter ਦਬਾ ਕੇ ਰੱਖੋ ਅਤੇ ਚੁਣੋ। ਫਿਰ ਬੋਲਦੇ ਰਹੋ।",
+   "title": "ਇਮੋਜੀ, ਇੱਕ ਦਬਾਅ ਵਿੱਚ"
+  },
+  "everywhere": {
+   "body": "ਉੱਪਰ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਸੁਣਦਾ ਹੈ ਅਤੇ ਲਿਖਤ ਵਾਪਸ ਦਿੰਦਾ ਹੈ।",
+   "title": "ਤੁਹਾਡੀਆਂ ਐਪਾਂ ਲਈ ਵੌਇਸ ਇਨਪੁੱਟ"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ਨੂੰ ਆਪਣੇ ਕੀ-ਬੋਰਡ ਵਜੋਂ ਵਰਤੋ ਅਤੇ ਕਿਸੇ ਵੀ ਲਿਖਤ ਖੇਤਰ ਵਿੱਚ ਬੋਲ ਕੇ ਲਿਖੋ।",
+   "title": "ਵੌਇਸ ਕੀ-ਬੋਰਡ"
+  },
+  "languages": {
+   "body": "ਇੱਕ ਵਾਰ ਡਾਊਨਲੋਡ ਕਰੋ, ਫਿਰ ਬਿਨਾਂ ਨੈੱਟਵਰਕ ਬੋਲ ਕੇ ਲਿਖੋ।",
+   "title": "60+ ਭਾਸ਼ਾਵਾਂ, ਸਭ ਆਫ਼ਲਾਈਨ"
+  },
+  "private": {
+   "body": "ਨਾ ਕਲਾਊਡ, ਨਾ ਖਾਤਾ, ਨਾ ਟ੍ਰੈਕਿੰਗ।",
+   "title": "ਤੁਹਾਡੀ ਆਵਾਜ਼ ਰਹਿੰਦੀ ਹੈ ਤੁਹਾਡੇ ਫ਼ੋਨ ਵਿੱਚ"
+  },
+  "sample": "ਸਾਨੂੰ ਅਜੇ ਬ੍ਰੈੱਡ, ਟਮਾਟਰ ਅਤੇ ਚੰਗਾ ਜੈਤੂਨ ਦਾ ਤੇਲ ਚਾਹੀਦਾ ਹੈ। ਘਰ ਆਉਂਦਿਆਂ ਮੈਂ ਕੇਕ ਲੈ ਆਵਾਂਗਾ।",
+  "speak": "ਤੁਸੀਂ ਬੋਲੋ,",
+  "summary": "ਆਫ਼ਲਾਈਨ ਬੋਲੀ ਤੋਂ ਲਿਖਤ। ਤੁਰੰਤ। ਨਿੱਜੀ",
+  "write": "ਇਹ *ਲਿਖੇਗਾ*"
+ },
+ "pl": {
+  "app": {
+   "cancel": "Anuluj",
+   "done": "Gotowe",
+   "downloaded": "Pobrane",
+   "downloading": "Pobieranie… %1$d %%",
+   "installing": "Sprawdzanie i instalowanie…",
+   "languages": "Języki",
+   "onb_kb_title": "Ustaw Voilà Speech jako klawiaturę",
+   "onb_lang_body": "Jednorazowo %1$s MB. Potem wszystko działa offline.",
+   "onb_lang_title": "Pobierz język",
+   "onb_mic_body": "Voilà Speech słucha tylko podczas dyktowania. Wszystko zostaje na Twoim urządzeniu.",
+   "onb_mic_title": "Zezwól na mikrofon",
+   "speak_now": "Mów teraz…",
+   "start_listening": "Zacznij słuchać",
+   "status_error": "Coś poszło nie tak",
+   "status_no_permission": "Mikrofon niedozwolony"
+  },
+  "emoji": {
+   "body": "Przytrzymaj Enter i wybierz. Potem mów dalej.",
+   "title": "Emoji jednym przytrzymaniem"
+  },
+  "everywhere": {
+   "body": "Otwiera się na wierzchu, słucha i oddaje tekst.",
+   "title": "Wprowadzanie głosowe w Twoich aplikacjach"
+  },
+  "keyboard": {
+   "body": "Używaj Voilà Speech jako klawiatury i dyktuj w dowolnym polu tekstowym.",
+   "title": "Klawiatura głosowa"
+  },
+  "languages": {
+   "body": "Pobierz raz, potem dyktuj bez sieci.",
+   "title": "Ponad 60 języków, wszystkie offline"
+  },
+  "private": {
+   "body": "Bez chmury, bez konta, bez śledzenia.",
+   "title": "Twój głos zostaje w Twoim telefonie"
+  },
+  "sample": "Potrzebujemy jeszcze chleba, pomidorów i dobrej oliwy. Tort odbiorę w drodze do domu.",
+  "speak": "Ty mówisz,",
+  "summary": "Mowa na tekst offline. Natychmiast. Prywatnie",
+  "write": "telefon *pisze*"
+ },
+ "pt": {
+  "app": {
+   "cancel": "Cancelar",
+   "done": "Concluído",
+   "downloaded": "Baixados",
+   "downloading": "Baixando… %1$d %%",
+   "installing": "Verificando e instalando…",
+   "languages": "Idiomas",
+   "onb_kb_title": "Use o Voilà Speech como teclado",
+   "onb_lang_body": "Uma única vez, %1$s MB. Depois tudo funciona offline.",
+   "onb_lang_title": "Baixar um idioma",
+   "onb_mic_body": "O Voilà Speech só ouve enquanto você dita. Tudo fica no seu dispositivo.",
+   "onb_mic_title": "Permitir o microfone",
+   "speak_now": "Fale agora…",
+   "start_listening": "Começar a ouvir",
+   "status_error": "Algo deu errado",
+   "status_no_permission": "Microfone não permitido"
+  },
+  "emoji": {
+   "body": "Segure Enter e escolha. Depois continue falando.",
+   "title": "Emojis com um toque longo"
+  },
+  "everywhere": {
+   "body": "Abre por cima, ouve e devolve o texto.",
+   "title": "Entrada de voz para os seus apps"
+  },
+  "keyboard": {
+   "body": "Use o Voilà Speech como teclado e dite em qualquer campo de texto.",
+   "title": "Teclado de voz"
+  },
+  "languages": {
+   "body": "Baixe uma vez e dite sem rede.",
+   "title": "Mais de 60 idiomas, todos offline"
+  },
+  "private": {
+   "body": "Sem nuvem, sem conta, sem rastreamento.",
+   "title": "Sua voz fica no seu celular"
+  },
+  "sample": "Ainda precisamos de pão, tomates e um bom azeite. Vou buscar o bolo no caminho de casa.",
+  "speak": "Você fala,",
+  "summary": "Voz para texto offline. Instantâneo. Privado",
+  "write": "o celular *escreve*"
+ },
+ "ro": {
+  "app": {
+   "cancel": "Anulează",
+   "done": "Gata",
+   "downloaded": "Descărcată",
+   "downloading": "Se descarcă… %1$d%%",
+   "installing": "Se verifică și se instalează…",
+   "languages": "Limbi",
+   "onb_kb_title": "Setează Voilà Speech ca tastatură",
+   "onb_lang_body": "O singură dată, %1$s MB. Apoi totul funcționează offline.",
+   "onb_lang_title": "Descarcă o limbă",
+   "onb_mic_body": "Voilà Speech ascultă doar cât timp dictezi. Totul rămâne pe dispozitivul tău.",
+   "onb_mic_title": "Permite microfonul",
+   "speak_now": "Vorbește acum…",
+   "start_listening": "Începe ascultarea",
+   "status_error": "Ceva nu a mers bine",
+   "status_no_permission": "Microfonul nu este permis"
+  },
+  "emoji": {
+   "body": "Ține apăsat Enter și alege. Apoi vorbește mai departe.",
+   "title": "Emoji dintr-o apăsare"
+  },
+  "everywhere": {
+   "body": "Se deschide deasupra, ascultă și returnează textul.",
+   "title": "Introducere vocală în aplicațiile tale"
+  },
+  "keyboard": {
+   "body": "Folosește Voilà Speech ca tastatură și dictează în orice câmp de text.",
+   "title": "Tastatură vocală"
+  },
+  "languages": {
+   "body": "Descarcă o dată, apoi dictează fără rețea.",
+   "title": "Peste 60 de limbi, toate offline"
+  },
+  "private": {
+   "body": "Fără cloud, fără cont, fără urmărire.",
+   "title": "Vocea ta rămâne pe telefonul tău"
+  },
+  "sample": "Mai avem nevoie de pâine, roșii și un ulei de măsline bun. Iau tortul în drum spre casă.",
+  "speak": "Tu vorbești,",
+  "summary": "Vorbire în text, offline. Instant. Privat",
+  "write": "telefonul *scrie*"
+ },
+ "ru": {
+  "app": {
+   "cancel": "Отмена",
+   "done": "Готово",
+   "downloaded": "Скачанные",
+   "downloading": "Загрузка… %1$d %%",
+   "installing": "Проверка и установка…",
+   "languages": "Языки",
+   "onb_kb_title": "Сделайте Voilà Speech клавиатурой",
+   "onb_lang_body": "Один раз, %1$s МБ. Дальше всё работает офлайн.",
+   "onb_lang_title": "Скачайте язык",
+   "onb_mic_body": "Voilà Speech слушает только во время диктовки. Всё остаётся на вашем устройстве.",
+   "onb_mic_title": "Разрешите микрофон",
+   "speak_now": "Говорите…",
+   "start_listening": "Начать слушать",
+   "status_error": "Что-то пошло не так",
+   "status_no_permission": "Микрофон не разрешён"
+  },
+  "emoji": {
+   "body": "Удерживайте Enter и выбирайте. Затем говорите дальше.",
+   "title": "Эмодзи одним нажатием"
+  },
+  "everywhere": {
+   "body": "Открывается поверх, слушает и возвращает текст.",
+   "title": "Голосовой ввод для ваших приложений"
+  },
+  "keyboard": {
+   "body": "Используйте Voilà Speech как клавиатуру и диктуйте в любое текстовое поле.",
+   "title": "Голосовая клавиатура"
+  },
+  "languages": {
+   "body": "Скачайте один раз и диктуйте без сети.",
+   "title": "Более 60 языков, и все офлайн"
+  },
+  "private": {
+   "body": "Без облака, без аккаунта, без слежки.",
+   "title": "Ваш голос остаётся в телефоне"
+  },
+  "sample": "Нам ещё нужны хлеб, помидоры и хорошее оливковое масло. Торт заберу по дороге домой.",
+  "speak": "Вы говорите —",
+  "summary": "Распознавание речи офлайн. Мгновенно. Приватно",
+  "write": "он *пишет*"
+ },
+ "si": {
+  "app": {
+   "cancel": "අවලංගු කරන්න",
+   "done": "නිමයි",
+   "downloaded": "බාගත කළා",
+   "downloading": "බාගනිමින්… %1$d%%",
+   "installing": "සත්‍යාපනය කර ස්ථාපනය කරමින්…",
+   "languages": "භාෂා",
+   "onb_kb_title": "Voilà Speech ඔබේ යතුරුපුවරුව කරගන්න",
+   "onb_lang_body": "එක් වරක් පමණි, %1$s MB. ඉන්පසු සියල්ල නොබැඳිව ක්‍රියා කරයි.",
+   "onb_lang_title": "භාෂාවක් බාගන්න",
+   "onb_mic_body": "Voilà Speech සවන් දෙන්නේ ඔබ කියා ලියන විට පමණි. සියල්ල ඔබේ උපාංගයේම පවතී.",
+   "onb_mic_title": "මයික්‍රෆෝනයට අවසර දෙන්න",
+   "speak_now": "දැන් කතා කරන්න…",
+   "start_listening": "සවන් දීම අරඹන්න",
+   "status_error": "යමක් වැරදී ඇත",
+   "status_no_permission": "මයික්‍රෆෝනයට අවසර නැත"
+  },
+  "emoji": {
+   "body": "Enter ඔබාගෙන තෝරන්න. ඉන්පසු දිගටම කතා කරන්න.",
+   "title": "ඉමොජි, එක් එබීමකින්"
+  },
+  "everywhere": {
+   "body": "උඩින් විවෘත වී, සවන් දී, පෙළ ආපසු දෙයි.",
+   "title": "ඔබේ යෙදුම් සඳහා හඬ ආදානය"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ඔබේ යතුරුපුවරුව ලෙස භාවිත කර ඕනෑම පෙළ ක්ෂේත්‍රයක කියා ලියන්න.",
+   "title": "හඬ යතුරුපුවරුව"
+  },
+  "languages": {
+   "body": "එක් වරක් බාගන්න, ඉන්පසු ජාලයක් නැතිව කියන්න.",
+   "title": "භාෂා 60කට වැඩියි, සියල්ල නොබැඳිව"
+  },
+  "private": {
+   "body": "ක්ලවුඩ් නැත, ගිණුම් නැත, ලුහුබැඳීම් නැත.",
+   "title": "ඔබේ හඬ රැඳෙන්නේ ඔබේ දුරකථනයේමයි"
+  },
+  "sample": "අපට තව පාන්, තක්කාලි සහ හොඳ ඔලිව් තෙල් ඕනෑ. ගෙදර යන ගමන් මම කේක් එක ගන්නම්.",
+  "speak": "ඔබ කතා කරන්න,",
+  "summary": "නොබැඳිව කථනය පෙළට. ක්ෂණිකව. පෞද්ගලිකව",
+  "write": "එය *ලියයි*"
+ },
+ "sk": {
+  "app": {
+   "cancel": "Zrušiť",
+   "done": "Hotovo",
+   "downloaded": "Stiahnuté",
+   "downloading": "Sťahuje sa… %1$d %%",
+   "installing": "Overuje sa a inštaluje…",
+   "languages": "Jazyky",
+   "onb_kb_title": "Nastavte Voilà Speech ako klávesnicu",
+   "onb_lang_body": "Jednorazovo %1$s MB. Potom všetko funguje offline.",
+   "onb_lang_title": "Stiahnite jazyk",
+   "onb_mic_body": "Voilà Speech počúva len počas diktovania. Všetko zostáva vo vašom zariadení.",
+   "onb_mic_title": "Povoľte mikrofón",
+   "speak_now": "Hovorte…",
+   "start_listening": "Začať počúvať",
+   "status_error": "Niečo sa pokazilo",
+   "status_no_permission": "Mikrofón nie je povolený"
+  },
+  "emoji": {
+   "body": "Podržte Enter a vyberte. Potom hovorte ďalej.",
+   "title": "Emoji jedným podržaním"
+  },
+  "everywhere": {
+   "body": "Otvorí sa navrchu, počúva a vráti text.",
+   "title": "Hlasové zadávanie pre vaše aplikácie"
+  },
+  "keyboard": {
+   "body": "Používajte Voilà Speech ako klávesnicu a diktujte do ľubovoľného textového poľa.",
+   "title": "Hlasová klávesnica"
+  },
+  "languages": {
+   "body": "Raz stiahnete, potom diktujete bez siete.",
+   "title": "Viac ako 60 jazykov, všetky offline"
+  },
+  "private": {
+   "body": "Žiadny cloud, žiadny účet, žiadne sledovanie.",
+   "title": "Váš hlas zostáva v telefóne"
+  },
+  "sample": "Ešte potrebujeme chlieb, paradajky a dobrý olivový olej. Tortu vyzdvihnem cestou domov.",
+  "speak": "Vy hovoríte,",
+  "summary": "Prevod reči na text offline. Okamžite. Súkromne",
+  "write": "telefón *píše*"
+ },
+ "sl": {
+  "app": {
+   "cancel": "Prekliči",
+   "done": "Končano",
+   "downloaded": "Preneseno",
+   "downloading": "Prenašanje… %1$d %%",
+   "installing": "Preverjanje in nameščanje…",
+   "languages": "Jeziki",
+   "onb_kb_title": "Nastavite Voilà Speech kot tipkovnico",
+   "onb_lang_body": "Enkrat, %1$s MB. Nato vse deluje brez povezave.",
+   "onb_lang_title": "Prenesite jezik",
+   "onb_mic_body": "Voilà Speech posluša samo med narekovanjem. Vse ostane v vaši napravi.",
+   "onb_mic_title": "Dovolite mikrofon",
+   "speak_now": "Govorite…",
+   "start_listening": "Začni poslušati",
+   "status_error": "Nekaj je šlo narobe",
+   "status_no_permission": "Mikrofon ni dovoljen"
+  },
+  "emoji": {
+   "body": "Pridržite Enter in izberite. Nato govorite naprej.",
+   "title": "Emodžiji z enim pritiskom"
+  },
+  "everywhere": {
+   "body": "Odpre se na vrhu, posluša in vrne besedilo.",
+   "title": "Glasovni vnos za vaše aplikacije"
+  },
+  "keyboard": {
+   "body": "Uporabljajte Voilà Speech kot tipkovnico in narekujte v katero koli besedilno polje.",
+   "title": "Glasovna tipkovnica"
+  },
+  "languages": {
+   "body": "Prenesite enkrat, nato narekujte brez omrežja.",
+   "title": "Več kot 60 jezikov, vsi brez povezave"
+  },
+  "private": {
+   "body": "Brez oblaka, brez računa, brez sledenja.",
+   "title": "Vaš glas ostane v telefonu"
+  },
+  "sample": "Potrebujemo še kruh, paradižnik in dobro oljčno olje. Torto bom prevzel na poti domov.",
+  "speak": "Vi govorite,",
+  "summary": "Govor v besedilo brez povezave. Takoj. Zasebno",
+  "write": "telefon *piše*"
+ },
+ "sq": {
+  "app": {
+   "cancel": "Anulo",
+   "done": "U krye",
+   "downloaded": "E shkarkuar",
+   "downloading": "Po shkarkohet… %1$d%%",
+   "installing": "Po verifikohet dhe instalohet…",
+   "languages": "Gjuhët",
+   "onb_kb_title": "Bëje Voilà Speech tastierën tënde",
+   "onb_lang_body": "Vetëm një herë, %1$s MB. Pastaj gjithçka punon pa internet.",
+   "onb_lang_title": "Shkarko një gjuhë",
+   "onb_mic_body": "Voilà Speech dëgjon vetëm ndërsa dikton. Gjithçka mbetet në pajisjen tënde.",
+   "onb_mic_title": "Lejo mikrofonin",
+   "speak_now": "Fol tani…",
+   "start_listening": "Fillo dëgjimin",
+   "status_error": "Diçka shkoi keq",
+   "status_no_permission": "Mikrofoni nuk lejohet"
+  },
+  "emoji": {
+   "body": "Mbani shtypur Enter dhe zgjidhni. Pastaj vazhdoni të flisni.",
+   "title": "Emoji me një shtypje"
+  },
+  "everywhere": {
+   "body": "Hapet sipër, dëgjon dhe kthen tekstin.",
+   "title": "Hyrje me zë për aplikacionet tuaja"
+  },
+  "keyboard": {
+   "body": "Përdor Voilà Speech si tastierë dhe dikto në çdo fushë teksti.",
+   "title": "Tastierë me zë"
+  },
+  "languages": {
+   "body": "Shkarkoni një herë, pastaj diktoni pa rrjet.",
+   "title": "Mbi 60 gjuhë, të gjitha pa internet"
+  },
+  "private": {
+   "body": "Pa re, pa llogari, pa gjurmim.",
+   "title": "Zëri juaj mbetet në telefonin tuaj"
+  },
+  "sample": "Na duhen ende bukë, domate dhe vaj ulliri i mirë. Tortën do ta marr rrugës për në shtëpi.",
+  "speak": "Ju flisni,",
+  "summary": "Të folurit në tekst, pa internet. Menjëherë. Privat",
+  "write": "ai *shkruan*"
+ },
+ "sr": {
+  "app": {
+   "cancel": "Откажи",
+   "done": "Готово",
+   "downloaded": "Преузето",
+   "downloading": "Преузимање… %1$d %%",
+   "installing": "Провера и инсталирање…",
+   "languages": "Језици",
+   "onb_kb_title": "Нека Voilà Speech буде ваша тастатура",
+   "onb_lang_body": "Једном, %1$s MB. Након тога све ради офлајн.",
+   "onb_lang_title": "Преузмите језик",
+   "onb_mic_body": "Voilà Speech слуша само док диктирате. Све остаје на вашем уређају.",
+   "onb_mic_title": "Дозволите микрофон",
+   "speak_now": "Говорите…",
+   "start_listening": "Почни слушање",
+   "status_error": "Нешто није у реду",
+   "status_no_permission": "Микрофон није дозвољен"
+  },
+  "emoji": {
+   "body": "Задржите Enter и изаберите. Затим наставите да говорите.",
+   "title": "Емоџи једним притиском"
+  },
+  "everywhere": {
+   "body": "Отвара се изнад, слуша и враћа текст.",
+   "title": "Гласовни унос за ваше апликације"
+  },
+  "keyboard": {
+   "body": "Користите Voilà Speech као тастатуру и диктирајте у било које поље за текст.",
+   "title": "Гласовна тастатура"
+  },
+  "languages": {
+   "body": "Преузмите једном, па диктирајте без мреже.",
+   "title": "Преко 60 језика, сви офлајн"
+  },
+  "private": {
+   "body": "Без облака, без налога, без праћења.",
+   "title": "Ваш глас остаје на телефону"
+  },
+  "sample": "Још нам требају хлеб, парадајз и добро маслиново уље. Торту ћу узети на путу кући.",
+  "speak": "Ви говорите,",
+  "summary": "Говор у текст офлајн. Тренутно. Приватно",
+  "write": "он *пише*"
+ },
+ "sv": {
+  "app": {
+   "cancel": "Avbryt",
+   "done": "Klar",
+   "downloaded": "Nedladdat",
+   "downloading": "Laddar ner… %1$d %%",
+   "installing": "Kontrollerar och installerar…",
+   "languages": "Språk",
+   "onb_kb_title": "Gör Voilà Speech till ditt tangentbord",
+   "onb_lang_body": "En gång, %1$s MB. Sedan fungerar allt offline.",
+   "onb_lang_title": "Ladda ner ett språk",
+   "onb_mic_body": "Voilà Speech lyssnar bara medan du dikterar. Allt stannar på din enhet.",
+   "onb_mic_title": "Tillåt mikrofonen",
+   "speak_now": "Tala nu…",
+   "start_listening": "Börja lyssna",
+   "status_error": "Något gick fel",
+   "status_no_permission": "Mikrofonen är inte tillåten"
+  },
+  "emoji": {
+   "body": "Håll in Enter och välj. Prata sedan vidare.",
+   "title": "Emojier med ett tryck"
+  },
+  "everywhere": {
+   "body": "Öppnas ovanpå, lyssnar och ger tillbaka texten.",
+   "title": "Röstinmatning för dina appar"
+  },
+  "keyboard": {
+   "body": "Använd Voilà Speech som tangentbord och diktera i alla textfält.",
+   "title": "Rösttangentbord"
+  },
+  "languages": {
+   "body": "Ladda ner en gång och diktera utan nätverk.",
+   "title": "Över 60 språk, alla offline"
+  },
+  "private": {
+   "body": "Inget moln, inget konto, ingen spårning.",
+   "title": "Din röst stannar i din telefon"
+  },
+  "sample": "Vi behöver fortfarande bröd, tomater och bra olivolja. Jag hämtar tårtan på vägen hem.",
+  "speak": "Du pratar.",
+  "summary": "Tal till text offline. Direkt. Privat",
+  "write": "Den *skriver*."
+ },
+ "ta": {
+  "app": {
+   "cancel": "ரத்துசெய்",
+   "done": "முடிந்தது",
+   "downloaded": "பதிவிறக்கப்பட்டது",
+   "downloading": "பதிவிறக்குகிறது… %1$d%%",
+   "installing": "சரிபார்த்து நிறுவுகிறது…",
+   "languages": "மொழிகள்",
+   "onb_kb_title": "Voilà Speech ஐ உங்கள் கீபோர்டாக்குங்கள்",
+   "onb_lang_body": "ஒருமுறை மட்டும், %1$s MB. அதன்பின் அனைத்தும் ஆஃப்லைனில் இயங்கும்.",
+   "onb_lang_title": "ஒரு மொழியைப் பதிவிறக்கவும்",
+   "onb_mic_body": "நீங்கள் சொல்லி எழுதும்போது மட்டுமே Voilà Speech கேட்கும். அனைத்தும் உங்கள் சாதனத்திலேயே இருக்கும்.",
+   "onb_mic_title": "மைக்ரோஃபோனை அனுமதிக்கவும்",
+   "speak_now": "இப்போது பேசுங்கள்…",
+   "start_listening": "கேட்கத் தொடங்கு",
+   "status_error": "ஏதோ தவறாகிவிட்டது",
+   "status_no_permission": "மைக்ரோஃபோனுக்கு அனுமதி இல்லை"
+  },
+  "emoji": {
+   "body": "Enter-ஐ அழுத்திப் பிடித்துத் தேர்ந்தெடுங்கள். பிறகு தொடர்ந்து பேசுங்கள்.",
+   "title": "எமோஜி, ஒரே அழுத்தத்தில்"
+  },
+  "everywhere": {
+   "body": "மேலே திறந்து, கேட்டு, உரையைத் திருப்பித் தரும்.",
+   "title": "உங்கள் ஆப்ஸுக்கு குரல் உள்ளீடு"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ஐ உங்கள் கீபோர்டாகப் பயன்படுத்தி எந்த உரைப் புலத்திலும் சொல்லி எழுதலாம்.",
+   "title": "குரல் கீபோர்டு"
+  },
+  "languages": {
+   "body": "ஒருமுறை பதிவிறக்குங்கள், பிறகு நெட்வொர்க் தேவையில்லை.",
+   "title": "60+ மொழிகள், அனைத்தும் ஆஃப்லைனில்"
+  },
+  "private": {
+   "body": "கிளவுட் இல்லை, கணக்கு இல்லை, கண்காணிப்பு இல்லை.",
+   "title": "உங்கள் குரல் உங்கள் ஃபோனிலேயே"
+  },
+  "sample": "நமக்கு இன்னும் ரொட்டி, தக்காளி, நல்ல ஆலிவ் எண்ணெய் தேவை. வீட்டிற்கு வரும் வழியில் கேக்கை வாங்கி வருகிறேன்.",
+  "speak": "நீங்கள் பேசுங்கள்,",
+  "summary": "ஆஃப்லைனில் பேச்சிலிருந்து உரை. உடனடி. தனிப்பட்டது",
+  "write": "அது *எழுதும்*"
+ },
+ "te": {
+  "app": {
+   "cancel": "రద్దు చేయి",
+   "done": "పూర్తయింది",
+   "downloaded": "డౌన్‌లోడ్ అయింది",
+   "downloading": "డౌన్‌లోడ్ అవుతోంది… %1$d%%",
+   "installing": "ధృవీకరించి ఇన్‌స్టాల్ చేస్తోంది…",
+   "languages": "భాషలు",
+   "onb_kb_title": "Voilà Speech ని మీ కీబోర్డ్‌గా చేసుకోండి",
+   "onb_lang_body": "ఒక్కసారి, %1$s MB. ఆ తర్వాత అంతా ఆఫ్‌లైన్‌లో పనిచేస్తుంది.",
+   "onb_lang_title": "ఒక భాషను డౌన్‌లోడ్ చేయండి",
+   "onb_mic_body": "మీరు డిక్టేట్ చేస్తున్నప్పుడు మాత్రమే Voilà Speech వింటుంది. అంతా మీ పరికరంలోనే ఉంటుంది.",
+   "onb_mic_title": "మైక్రోఫోన్‌ను అనుమతించండి",
+   "speak_now": "ఇప్పుడు మాట్లాడండి…",
+   "start_listening": "వినడం ప్రారంభించు",
+   "status_error": "ఏదో తప్పు జరిగింది",
+   "status_no_permission": "మైక్రోఫోన్‌కు అనుమతి లేదు"
+  },
+  "emoji": {
+   "body": "Enter నొక్కి పట్టుకుని ఎంచుకోండి. తర్వాత మాట్లాడుతూ ఉండండి.",
+   "title": "ఎమోజీలు, ఒక్క నొక్కుతో"
+  },
+  "everywhere": {
+   "body": "పైన తెరుచుకుని, విని, టెక్స్ట్ తిరిగి ఇస్తుంది.",
+   "title": "మీ యాప్‌ల కోసం వాయిస్ ఇన్‌పుట్"
+  },
+  "keyboard": {
+   "body": "Voilà Speech ని మీ కీబోర్డ్‌గా ఉపయోగించి ఏ వచన ఫీల్డ్‌లోనైనా డిక్టేట్ చేయండి.",
+   "title": "వాయిస్ కీబోర్డ్"
+  },
+  "languages": {
+   "body": "ఒకసారి డౌన్‌లోడ్ చేయండి, తర్వాత నెట్‌వర్క్ అవసరం లేదు.",
+   "title": "60+ భాషలు, అన్నీ ఆఫ్‌లైన్"
+  },
+  "private": {
+   "body": "క్లౌడ్ లేదు, ఖాతా లేదు, ట్రాకింగ్ లేదు.",
+   "title": "మీ స్వరం మీ ఫోన్‌లోనే"
+  },
+  "sample": "మనకు ఇంకా బ్రెడ్, టమాటాలు, మంచి ఆలివ్ నూనె కావాలి. ఇంటికి వచ్చే దారిలో నేను కేక్ తీసుకొస్తాను.",
+  "speak": "మీరు మాట్లాడండి,",
+  "summary": "ఆఫ్‌లైన్‌లో మాట నుండి వచనం. తక్షణం. గోప్యం",
+  "write": "అది *రాస్తుంది*"
+ },
+ "th": {
+  "app": {
+   "cancel": "ยกเลิก",
+   "done": "เสร็จสิ้น",
+   "downloaded": "ดาวน์โหลดแล้ว",
+   "downloading": "กำลังดาวน์โหลด… %1$d%%",
+   "installing": "กำลังตรวจสอบและติดตั้ง…",
+   "languages": "ภาษา",
+   "onb_kb_title": "ตั้ง Voilà Speech เป็นแป้นพิมพ์ของคุณ",
+   "onb_lang_body": "ครั้งเดียว %1$s MB หลังจากนั้นทุกอย่างทำงานแบบออฟไลน์",
+   "onb_lang_title": "ดาวน์โหลดภาษา",
+   "onb_mic_body": "Voilà Speech จะฟังเฉพาะขณะที่คุณป้อนตามคำบอก ทุกอย่างอยู่ในอุปกรณ์ของคุณ",
+   "onb_mic_title": "อนุญาตไมโครโฟน",
+   "speak_now": "พูดได้เลย…",
+   "start_listening": "เริ่มฟัง",
+   "status_error": "เกิดข้อผิดพลาด",
+   "status_no_permission": "ไม่ได้รับอนุญาตให้ใช้ไมโครโฟน"
+  },
+  "emoji": {
+   "body": "กด Enter ค้างไว้แล้วเลือก จากนั้นพูดต่อได้เลย",
+   "title": "อีโมจิ แค่กดค้าง"
+  },
+  "everywhere": {
+   "body": "เปิดขึ้นด้านบน ฟัง แล้วส่งข้อความกลับ",
+   "title": "ป้อนข้อมูลด้วยเสียง ในแอปของคุณ"
+  },
+  "keyboard": {
+   "body": "ใช้ Voilà Speech เป็นแป้นพิมพ์และป้อนข้อความตามคำบอกในช่องข้อความใดก็ได้",
+   "title": "แป้นพิมพ์เสียง"
+  },
+  "languages": {
+   "body": "ดาวน์โหลดครั้งเดียว แล้วพูดพิมพ์ได้โดยไม่ต้องใช้เน็ต",
+   "title": "กว่า 60 ภาษา ใช้ได้แบบออฟไลน์"
+  },
+  "private": {
+   "body": "ไม่มีคลาวด์ ไม่มีบัญชี ไม่มีการติดตาม",
+   "title": "เสียงของคุณอยู่ ในโทรศัพท์ของคุณ"
+  },
+  "sample": "เรายังต้องซื้อขนมปัง มะเขือเทศ และน้ำมันมะกอกดี ๆ เดี๋ยวฉันแวะรับเค้กระหว่างทางกลับบ้าน",
+  "speak": "คุณพูด",
+  "summary": "แปลงเสียงเป็นข้อความแบบออฟไลน์ ทันที เป็นส่วนตัว",
+  "write": "แอป*เขียนให้*"
+ },
+ "tr": {
+  "app": {
+   "cancel": "İptal",
+   "done": "Bitti",
+   "downloaded": "İndirilenler",
+   "downloading": "İndiriliyor… %%%1$d",
+   "installing": "Doğrulanıyor ve yükleniyor…",
+   "languages": "Diller",
+   "onb_kb_title": "Voilà Speech'i klavyeniz yapın",
+   "onb_lang_body": "Bir kez, %1$s MB. Sonrasında her şey çevrimdışı çalışır.",
+   "onb_lang_title": "Bir dil indirin",
+   "onb_mic_body": "Voilà Speech yalnızca siz dikte ederken dinler. Her şey cihazınızda kalır.",
+   "onb_mic_title": "Mikrofona izin verin",
+   "speak_now": "Şimdi konuşun…",
+   "start_listening": "Dinlemeye başla",
+   "status_error": "Bir şeyler ters gitti",
+   "status_no_permission": "Mikrofona izin verilmedi"
+  },
+  "emoji": {
+   "body": "Enter’ı basılı tutup seçin. Sonra konuşmaya devam edin.",
+   "title": "Emojiler tek basışta"
+  },
+  "everywhere": {
+   "body": "Üstte açılır, dinler ve metni geri verir.",
+   "title": "Uygulamalarınız için sesli giriş"
+  },
+  "keyboard": {
+   "body": "Voilà Speech'i klavyeniz olarak kullanın ve her metin alanına dikte edin.",
+   "title": "Sesli klavye"
+  },
+  "languages": {
+   "body": "Bir kez indirin, sonra ağ olmadan dikte edin.",
+   "title": "60’tan fazla dil, hepsi çevrimdışı"
+  },
+  "private": {
+   "body": "Bulut yok, hesap yok, izleme yok.",
+   "title": "Sesiniz kalır telefonunuzda"
+  },
+  "sample": "Hâlâ ekmek, domates ve iyi bir zeytinyağı lazım. Pastayı eve dönerken alırım.",
+  "speak": "Siz konuşun,",
+  "summary": "Çevrimdışı konuşmadan metne. Anında. Gizli",
+  "write": "o *yazsın*"
+ },
+ "uk": {
+  "app": {
+   "cancel": "Скасувати",
+   "done": "Готово",
+   "downloaded": "Завантажені",
+   "downloading": "Завантаження… %1$d %%",
+   "installing": "Перевірка та встановлення…",
+   "languages": "Мови",
+   "onb_kb_title": "Зробіть Voilà Speech клавіатурою",
+   "onb_lang_body": "Один раз, %1$s МБ. Далі все працює офлайн.",
+   "onb_lang_title": "Завантажте мову",
+   "onb_mic_body": "Voilà Speech слухає лише під час диктування. Усе залишається на вашому пристрої.",
+   "onb_mic_title": "Дозвольте мікрофон",
+   "speak_now": "Говоріть…",
+   "start_listening": "Почати слухати",
+   "status_error": "Щось пішло не так",
+   "status_no_permission": "Мікрофон не дозволено"
+  },
+  "emoji": {
+   "body": "Утримуйте Enter і вибирайте. Потім говоріть далі.",
+   "title": "Емодзі одним натисканням"
+  },
+  "everywhere": {
+   "body": "Відкривається поверх, слухає й повертає текст.",
+   "title": "Голосове введення для ваших застосунків"
+  },
+  "keyboard": {
+   "body": "Використовуйте Voilà Speech як клавіатуру й диктуйте в будь-яке текстове поле.",
+   "title": "Голосова клавіатура"
+  },
+  "languages": {
+   "body": "Завантажте один раз і диктуйте без мережі.",
+   "title": "Понад 60 мов, і всі офлайн"
+  },
+  "private": {
+   "body": "Без хмари, без облікового запису, без стеження.",
+   "title": "Ваш голос лишається у телефоні"
+  },
+  "sample": "Нам ще потрібні хліб, помідори й добра оливкова олія. Торт заберу дорогою додому.",
+  "speak": "Ви говорите —",
+  "summary": "Розпізнавання мовлення офлайн. Миттєво. Приватно",
+  "write": "він *пише*"
+ },
+ "ur": {
+  "app": {
+   "cancel": "منسوخ کریں",
+   "done": "ہو گیا",
+   "downloaded": "ڈاؤن لوڈ شدہ",
+   "downloading": "ڈاؤن لوڈ ہو رہا ہے… %1$d%%",
+   "installing": "تصدیق اور انسٹال ہو رہا ہے…",
+   "languages": "زبانیں",
+   "onb_kb_title": "Voilà Speech کو اپنا کی بورڈ بنائیں",
+   "onb_lang_body": "صرف ایک بار، %1$s MB۔ اس کے بعد سب کچھ آف لائن کام کرتا ہے۔",
+   "onb_lang_title": "ایک زبان ڈاؤن لوڈ کریں",
+   "onb_mic_body": "Voilà Speech صرف اسی وقت سنتا ہے جب آپ بول کر لکھتے ہیں۔ سب کچھ آپ کے آلے پر ہی رہتا ہے۔",
+   "onb_mic_title": "مائیکروفون کی اجازت دیں",
+   "speak_now": "اب بولیں…",
+   "start_listening": "سننا شروع کریں",
+   "status_error": "کچھ غلط ہو گیا",
+   "status_no_permission": "مائیکروفون کی اجازت نہیں"
+  },
+  "emoji": {
+   "body": "Enter دبائے رکھیں اور چنیں۔ پھر بولتے رہیں۔",
+   "title": "ایموجی، بس ایک دباؤ پر"
+  },
+  "everywhere": {
+   "body": "اوپر کھلتا ہے، سنتا ہے اور متن واپس دیتا ہے۔",
+   "title": "آپ کی ایپس کے لیے وائس ان پٹ"
+  },
+  "keyboard": {
+   "body": "Voilà Speech کو اپنے کی بورڈ کے طور پر استعمال کریں اور کسی بھی متن کے خانے میں بول کر لکھیں۔",
+   "title": "صوتی کی بورڈ"
+  },
+  "languages": {
+   "body": "ایک بار ڈاؤن لوڈ کریں، پھر نیٹ ورک کے بغیر بول کر لکھیں۔",
+   "title": "60 سے زائد زبانیں، سب آف لائن"
+  },
+  "private": {
+   "body": "نہ کلاؤڈ، نہ اکاؤنٹ، نہ ٹریکنگ۔",
+   "title": "آپ کی آواز رہتی ہے آپ کے فون میں"
+  },
+  "sample": "ہمیں ابھی روٹی، ٹماٹر اور اچھا زیتون کا تیل چاہیے۔ کیک میں گھر آتے ہوئے لے لوں گا۔",
+  "speak": "آپ بولیں،",
+  "summary": "آف لائن تقریر سے متن۔ فوری۔ نجی۔",
+  "write": "یہ *لکھے گا*"
+ },
+ "uz": {
+  "app": {
+   "cancel": "Bekor qilish",
+   "done": "Tayyor",
+   "downloaded": "Yuklab olinganlar",
+   "downloading": "Yuklanmoqda… %1$d %%",
+   "installing": "Tekshirilmoqda va o‘rnatilmoqda…",
+   "languages": "Tillar",
+   "onb_kb_title": "Voilà Speech-ni klaviaturangiz qiling",
+   "onb_lang_body": "Bir marta, %1$s MB. Keyin hammasi oflayn ishlaydi.",
+   "onb_lang_title": "Til yuklab oling",
+   "onb_mic_body": "Voilà Speech faqat siz aytib yozayotganda tinglaydi. Hammasi qurilmangizda qoladi.",
+   "onb_mic_title": "Mikrofonga ruxsat bering",
+   "speak_now": "Gapiring…",
+   "start_listening": "Tinglashni boshlash",
+   "status_error": "Nimadir xato ketdi",
+   "status_no_permission": "Mikrofonga ruxsat berilmagan"
+  },
+  "emoji": {
+   "body": "Enter tugmasini bosib turib tanlang. Keyin gapiravering.",
+   "title": "Emojilar bitta bosishda"
+  },
+  "everywhere": {
+   "body": "Ustida ochiladi, tinglaydi va matnni qaytaradi.",
+   "title": "Ilovalaringiz uchun ovozli kiritish"
+  },
+  "keyboard": {
+   "body": "Voilà Speech-dan klaviatura sifatida foydalaning va istalgan matn maydoniga aytib yozing.",
+   "title": "Ovozli klaviatura"
+  },
+  "languages": {
+   "body": "Bir marta yuklab oling, keyin tarmoqsiz ayting.",
+   "title": "60 dan ortiq til, hammasi oflayn"
+  },
+  "private": {
+   "body": "Bulut yo‘q, hisob yo‘q, kuzatuv yo‘q.",
+   "title": "Ovozingiz qoladi telefoningizda"
+  },
+  "sample": "Bizga hali non, pomidor va yaxshi zaytun moyi kerak. Tortni uyga qaytayotib olib ketaman.",
+  "speak": "Siz gapirasiz,",
+  "summary": "Oflayn nutqni matnga. Darhol. Maxfiy",
+  "write": "u *yozadi*"
+ },
+ "vi": {
+  "app": {
+   "cancel": "Hủy",
+   "done": "Xong",
+   "downloaded": "Đã tải xuống",
+   "downloading": "Đang tải xuống… %1$d%%",
+   "installing": "Đang xác minh và cài đặt…",
+   "languages": "Ngôn ngữ",
+   "onb_kb_title": "Đặt Voilà Speech làm bàn phím",
+   "onb_lang_body": "Chỉ một lần, %1$s MB. Sau đó mọi thứ hoạt động ngoại tuyến.",
+   "onb_lang_title": "Tải xuống một ngôn ngữ",
+   "onb_mic_body": "Voilà Speech chỉ nghe khi bạn đọc chính tả. Mọi thứ đều ở trên thiết bị của bạn.",
+   "onb_mic_title": "Cho phép micrô",
+   "speak_now": "Hãy nói…",
+   "start_listening": "Bắt đầu nghe",
+   "status_error": "Đã xảy ra lỗi",
+   "status_no_permission": "Chưa cho phép micrô"
+  },
+  "emoji": {
+   "body": "Giữ Enter rồi chọn. Sau đó nói tiếp.",
+   "title": "Emoji chỉ với một lần giữ"
+  },
+  "everywhere": {
+   "body": "Mở phía trên, lắng nghe và trả lại văn bản.",
+   "title": "Nhập bằng giọng nói cho ứng dụng của bạn"
+  },
+  "keyboard": {
+   "body": "Dùng Voilà Speech làm bàn phím và đọc chính tả vào mọi ô văn bản.",
+   "title": "Bàn phím giọng nói"
+  },
+  "languages": {
+   "body": "Tải một lần, rồi đọc chính tả không cần mạng.",
+   "title": "Hơn 60 ngôn ngữ, tất cả ngoại tuyến"
+  },
+  "private": {
+   "body": "Không đám mây, không tài khoản, không theo dõi.",
+   "title": "Giọng nói của bạn ở lại trên điện thoại"
+  },
+  "sample": "Chúng ta vẫn cần bánh mì, cà chua và dầu ô liu ngon. Tôi sẽ lấy bánh kem trên đường về nhà.",
+  "speak": "Bạn nói,",
+  "summary": "Chuyển giọng nói thành văn bản ngoại tuyến. Tức thì. Riêng tư",
+  "write": "máy *viết*"
+ },
+ "yue": {
+  "app": {
+   "cancel": "取消",
+   "done": "完成",
+   "downloaded": "已下載",
+   "downloading": "下載緊… %1$d%%",
+   "installing": "驗證同安裝緊…",
+   "languages": "語言",
+   "onb_kb_title": "將 Voilà Speech 設為你嘅鍵盤",
+   "onb_lang_body": "只需一次，%1$s MB。之後全部都可以離線使用。",
+   "onb_lang_title": "下載語言",
+   "onb_mic_body": "Voilà Speech 只會喺你口述嗰陣聆聽。所有內容都留喺你部機入面。",
+   "onb_mic_title": "允許使用咪高峰",
+   "speak_now": "而家講嘢…",
+   "start_listening": "開始聆聽",
+   "status_error": "出咗啲問題",
+   "status_no_permission": "未允許使用咪高峰"
+  },
+  "emoji": {
+   "body": "長按 Enter 揀選，然後繼續講。",
+   "title": "表情符號，一撳就有"
+  },
+  "everywhere": {
+   "body": "喺上面打開，聆聽，再交返文字。",
+   "title": "喺你嘅 App 入面語音輸入"
+  },
+  "keyboard": {
+   "body": "將 Voilà Speech 當做鍵盤，喺任何文字欄都可以口述輸入。",
+   "title": "語音鍵盤"
+  },
+  "languages": {
+   "body": "下載一次，之後冇網絡都可以口述。",
+   "title": "60 幾種語言，全部離線"
+  },
+  "private": {
+   "body": "冇雲端、冇帳戶、冇追蹤。",
+   "title": "你把聲留喺你部電話"
+  },
+  "sample": "我哋仲要買麵包、番茄同好嘅橄欖油。我返屋企嗰陣順路攞個蛋糕。",
+  "speak": "你講，",
+  "summary": "離線語音轉文字。即時。私隱有保障",
+  "write": "佢就*寫*"
+ },
+ "zh": {
+  "app": {
+   "cancel": "取消",
+   "done": "完成",
+   "downloaded": "已下载",
+   "downloading": "正在下载… %1$d%%",
+   "installing": "正在验证并安装…",
+   "languages": "语言",
+   "onb_kb_title": "将 Voilà Speech 设为键盘",
+   "onb_lang_body": "仅需一次，%1$s MB。之后一切均可离线使用。",
+   "onb_lang_title": "下载一种语言",
+   "onb_mic_body": "Voilà Speech 只在你听写时聆听。所有内容都保留在你的设备上。",
+   "onb_mic_title": "允许使用麦克风",
+   "speak_now": "请说话…",
+   "start_listening": "开始聆听",
+   "status_error": "出了点问题",
+   "status_no_permission": "未授予麦克风权限"
+  },
+  "emoji": {
+   "body": "长按 Enter 选择，然后继续说。",
+   "title": "表情符号，一按即来"
+  },
+  "everywhere": {
+   "body": "在上层打开，聆听，然后返回文字。",
+   "title": "在你的应用中语音输入"
+  },
+  "keyboard": {
+   "body": "将 Voilà Speech 用作键盘，在任何文本框中听写。",
+   "title": "语音键盘"
+  },
+  "languages": {
+   "body": "下载一次，之后无需网络即可听写。",
+   "title": "60 多种语言，全部离线"
+  },
+  "private": {
+   "body": "没有云端，没有账号，没有跟踪。",
+   "title": "你的声音留在你的手机上"
+  },
+  "sample": "我们还需要面包、番茄和好的橄榄油。我回家路上去取蛋糕。",
+  "speak": "你来说，",
+  "summary": "离线语音转文字。即时。私密",
+  "write": "它来*写*"
+ }
+}

@@ -4,7 +4,6 @@ interface Props {
   t: Copy;
 }
 const { t } = Astro.props;
-const p = t.private;
 // the voice: a wave that swells twice, then runs flat into the phone
 let wave = "M0 200";
 for (let x = 6; x <= 560; x += 6) {
@@ -16,24 +15,18 @@ const lines = ["M596 120 H738", "M596 160 H702", "M596 200 H728", "M596 240 H650
 ---
 
 <section class="private">
-  <h2>{p.title}</h2>
-  <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label={p.picture}>
-    <rect class="case" x="560" y="6" width="214" height="388" rx="40" />
-    <path class="wave" pathLength="1" d={wave} />
-    {lines.map((d, i) => <path class="line" pathLength="1" style={`--i:${i}`} d={d} />)}
-    <text x="812" y="210">{p.edge}</text>
-  </svg>
+  <h2>{t.private.title}</h2>
+  <div class="way">
+    <svg viewBox="-4 0 780 400" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <rect class="case" x="560" y="6" width="214" height="388" rx="40" />
+      <path class="wave" pathLength="1" d={wave} />
+      {lines.map((d, i) => <path class="line" pathLength="1" style={`--i:${i}`} d={d} />)}
+    </svg>
+    <p>{t.edge}</p>
+  </div>
   <div class="points">
-    {
-      p.points.map((q) => (
-        <div>
-          <h3>{q.title}</h3>
-          <p>
-            {q.body}
-            {"link" in q && <a href="https://github.com/AlphaMiro9/Voila-Speech">{q.link as string}</a>}
-          </p>
-        </div>
-      ))
-    }
+    <div><h3>{t.private.body}</h3><p>{t.cloud}</p></div>
+    <div><h3>{t.mic}</h3><p>{t.net}</p></div>
+    <div><h3>{t.trust}</h3><p>{t.open} <a href="https://github.com/AlphaMiro9/Voila-Speech">{t.look}</a></p></div>
   </div>
 </section>

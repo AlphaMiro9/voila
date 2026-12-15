@@ -38,7 +38,10 @@ for (const it of items) {
   const data = `data:audio/any;base64,${readFileSync(`${dir}/${it.file}`).toString("base64")}`;
   const r = await page.evaluate((a) => bench(...a), [it.lang, data, !!live, +threads, !!save]);
   const ref = words(it.ref);
-  const e = edits(ref, words(r.text));
+  // languages written without spaces are compared letter by letter
+  if (/^(zh|yue|ja|th|lo|km|my)$/.test(it.lang)) ref.splice(0, ref.length, ...ref.join(""));
+  const said = /^(zh|yue|ja|th|lo|km|my)$/.test(it.lang) ? [...words(r.text).join("")] : words(r.text);
+  const e = edits(ref, said);
   const s = (sum[it.lang + (it.file.includes("tel") ? " phone line" : "")] ??= { e: 0, n: 0, sec: 0, busy: 0, worst: 0, behind: 0, first: 0, k: 0, threads: r.threads });
   s.e += e; s.n += ref.length; s.sec += r.sec; s.busy += r.load * r.sec; s.k++;
   s.worst = Math.max(s.worst, r.worst); s.behind = Math.max(s.behind, r.behind); s.first += r.first;

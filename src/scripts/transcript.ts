@@ -39,6 +39,7 @@ export class Loudness {
   }
 }
 
+// a font without the in-between weights picks the nearest it has
 const weight = (loud: number) => Math.round(220 + 760 * loud ** 0.9);
 
 export class Page {
@@ -90,7 +91,7 @@ export class Page {
   private fit() {
     const { clientHeight: h, clientWidth: w } = this.box;
     if (!h || !this.spans.length) return;
-    const max = Math.min(w * 0.135, h * 0.42, 148);
+    const max = Math.min(w * 0.135, h * 0.34, 148);
     const min = Math.max(26, Math.min(40, w * 0.07));
     let size = max;
     for (; size > min; size *= 0.9) {

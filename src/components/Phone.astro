@@ -1,5 +1,6 @@
 ---
-// Real captures of the app. On wide screens one phone stays while the stories pass by; otherwise every story has its own.
+// Real captures of the app in the language of the page. On wide screens one phone stays while the stories pass by;
+// otherwise every story has its own.
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import type { Copy } from "../i18n";
@@ -8,21 +9,23 @@ interface Props {
 }
 const { t } = Astro.props;
 const shots = import.meta.glob<{ default: ImageMetadata }>("../assets/shots/*.webp", { eager: true });
-const shot = (name: string) => shots[`../assets/shots/${t.lang}-${name}.webp`].default;
+const stories = (["keyboard", "everywhere", "emoji"] as const).map((name) => ({
+  ...t[name],
+  shot: shots[`../assets/shots/${t.code}-${name}.webp`].default,
+}));
 ---
 
 <section class="phone" id="app">
-  <h2>{t.phone.title}</h2>
   <div class="tour">
     <div class="device" aria-hidden="true">
-      {t.phone.stories.map((s, i) => <Image src={shot(s.shot)} alt="" widths={[420, 720]} sizes="360px" class:list={{ on: !i }} />)}
+      {stories.map((s, i) => <Image src={s.shot} alt="" widths={[420, 720]} sizes="360px" class:list={{ on: !i }} />)}
     </div>
     <div class="stories">
       {
-        t.phone.stories.map((s) => (
+        stories.map((s) => (
           <article>
-            <Image src={shot(s.shot)} alt={s.alt} widths={[420, 720, 1080]} sizes="(max-width: 480px) 88vw, 420px" />
-            <h3>{s.title}</h3>
+            <Image src={s.shot} alt="" widths={[420, 720]} sizes="(max-width: 480px) 88vw, 420px" />
+            <h2>{s.title}</h2>
             <p>{s.body}</p>
           </article>
         ))

@@ -72,13 +72,15 @@ export class Aurora {
 
   // Without a proper graphics chip the lights would slow the whole page down. After a second of stutter they get
   // coarser, after another one they end and the still picture stays. "?lights" keeps them on, for taking pictures.
+  busy = false;
   private coarse = 1;
   private slow = 0;
   private keep = new URLSearchParams(location.search).has("lights");
 
   private spare(gap: number) {
-    this.slow = gap > 85 ? this.slow + gap : 0;
-    if (this.slow < 1000 || this.keep) return;
+    // one long stop, as when the browser asks for the microphone, is not stutter: frames count, not time
+    this.slow = this.busy || gap < 85 ? 0 : this.slow + 1;
+    if (this.slow < 12 || this.keep) return;
     this.slow = 0;
     if (this.coarse === 1) {
       this.coarse = 0.4;

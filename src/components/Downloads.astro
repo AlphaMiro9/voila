@@ -6,15 +6,14 @@ interface Props {
 }
 const { t } = Astro.props;
 const release = await latestRelease();
-const meta = t.apkMeta.replace("{version}", release.version).replace("{size}", megabytes(release.bytes, t.lang));
 ---
 
 <div class="downloads">
-  <a class="zapstore" href="https://zapstore.dev/apps/app.voilaspeech" aria-label={t.zapstore}>
+  <a class="zapstore" href="https://zapstore.dev/apps/app.voilaspeech" aria-label="Zapstore">
     <img src={`${import.meta.env.BASE_URL}/get-it-on-zapstore.svg`} width="374" height="114" alt="" />
   </a>
-  <a class="apk" href={release.url} data-apk data-meta={t.apkMeta}>
+  <a class="apk" href={release.url} aria-label={t.apk} data-apk>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5.2-5.2M12 15l5.2-5.2M4.5 20h15" /></svg>
-    <span><b class="long">{t.apk}</b><b class="short">{t.apkShort}</b><small>{meta}</small></span>
+    <span><b class="long">{t.apk}</b><b class="short">APK</b><small dir="ltr">v{release.version}, {megabytes(release.bytes, t.tag)} MB</small></span>
   </a>
 </div>

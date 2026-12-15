@@ -33,20 +33,10 @@ export function initSections() {
   for (const ul of all("ul", wall)) {
     const copy = ul.cloneNode(true) as HTMLElement;
     copy.setAttribute("aria-hidden", "true");
-    all("button", copy).forEach((b) => b.setAttribute("tabindex", "-1"));
+    all("a", copy).forEach((a) => a.setAttribute("tabindex", "-1"));
     ul.after(copy);
   }
   new IntersectionObserver(([e]) => wall.classList.toggle("run", e.isIntersecting)).observe(wall);
-  const big = document.querySelector<HTMLElement>("[data-big]")!;
-  wall.addEventListener("click", (ev) => {
-    const b = (ev.target as Element).closest("button");
-    if (!b) return;
-    big.lang = b.lang;
-    big.dir = b.dir;
-    big.querySelector("[data-phrase]")!.innerHTML = b.innerHTML;
-    big.querySelector("[data-name]")!.textContent = b.dataset.here!;
-    big.animate?.({ opacity: [0, 1] }, 250);
-  });
 
   // on phones both buttons stay within reach, unless they are on screen anyway or the stage needs the room
   const bar = document.querySelector<HTMLElement>("[data-bar]")!;

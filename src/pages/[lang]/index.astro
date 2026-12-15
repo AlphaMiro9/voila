@@ -1,0 +1,7 @@
+---
+import { codes, copy } from "../../i18n";
+import Landing from "../../components/Landing.astro";
+export const getStaticPaths = () => codes.filter((c) => c !== "en").map((lang) => ({ params: { lang }, props: { t: copy[lang] } }));
+---
+
+<Landing t={Astro.props.t} />

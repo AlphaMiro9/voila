@@ -1,6 +1,6 @@
 // The whole demo with a pretended microphone, against the built site (npm run build && npm run preview):
 // consent, download, live writing, then without a network, and nothing but GitHub's files on the wire.
-// node tests/demo.mjs <folder with index.json> <de|en> [url] [pictures]
+// node tests/demo.mjs <folder with index.json> <language> [url] [pictures]
 import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { chromium } from "playwright";
@@ -43,7 +43,7 @@ const shot = (n) => out && page.screenshot({ path: `${out}/live-${lang}-${n}.png
 
 let broken = 0;
 await ctx.route(/raw\.githubusercontent\.com.*tzf/, (r) => (broken++ ? r.continue() : r.abort("connectionreset")));
-await page.goto(`${url}/${lang === "de" ? "de/" : ""}`);
+await page.goto(`${url}/${lang === "en" ? "" : lang + "/"}`);
 await page.waitForTimeout(2500);
 const before = wire.filter((w) => !w.u.startsWith(url));
 check(!before.some((w) => w.u.includes("raw.githubusercontent")), "no model is loaded before the visitor asks");
